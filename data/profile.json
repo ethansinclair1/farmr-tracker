@@ -7,13 +7,13 @@
  },
  "flex": {
   "tier": "Emerald 4",
-  "lp": 7,
-  "wins": 35,
+  "lp": 37,
+  "wins": 36,
   "losses": 26
  },
- "ladderRank": "2,513",
- "ladderPct": "0.1487",
+ "ladderRank": "2,512",
+ "ladderPct": "0.1485",
  "icon": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon2076.jpg",
- "level": "91",
- "scrapedAt": "2026-11-28T05:02:09.254Z"
+ "level": "92",
+ "scrapedAt": "2026-11-28T20:47:53.810Z"
 }

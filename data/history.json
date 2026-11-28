@@ -54637,6 +54637,300 @@
    "roast": "13/4/14 on Skarner, 61% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_7840142e95.jpg",
    "firstSeen": 1795832471315
+  },
+  "Ranked Flex|11/28/2026, 3:44 PM|Diana|23m 13s": {
+   "id": "Ranked Flex|11/28/2026, 3:44 PM|Diana|23m 13s",
+   "queue": "Ranked Flex",
+   "date": "11/28/2026, 3:44 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Diana",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Diana.png"
+   },
+   "level": 16,
+   "duration": "23m 13s",
+   "minutes": 23.216666666666665,
+   "k": 11,
+   "d": 4,
+   "a": 13,
+   "kda": "6.00",
+   "kp": 69,
+   "cs": 211,
+   "csm": 9.1,
+   "laning": [
+    54,
+    46
+   ],
+   "avgTier": "Gold 2",
+   "lp": 30,
+   "items": [
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/4633.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3157.png"
+    },
+    {
+     "n": "Dusk and Dawn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2510.png"
+    },
+    {
+     "n": "Haunting Guise",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3147.png"
+    },
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1082.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Darth Farquaad",
+     "h": "/lol/summoners/na/Darth%20Farquaad-NA1",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Malphite.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Diana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Diana.png"
+    },
+    {
+     "n": "trapnest",
+     "h": "/lol/summoners/na/trapnest-wish",
+     "c": "Akali",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Akali.png"
+    },
+    {
+     "n": "yor",
+     "h": "/lol/summoners/na/yor-111",
+     "c": "Yasuo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yasuo.png"
+    },
+    {
+     "n": "cat",
+     "h": "/lol/summoners/na/cat-%E3%82%A2%E3%83%B3%E3%82%BF%E3%82%B4%E3%83%8B",
+     "c": "Janna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Janna.png"
+    },
+    {
+     "n": "CrystalPplBanMe",
+     "h": "/lol/summoners/na/CrystalPplBanMe-NA1",
+     "c": "Volibear",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Volibear.png"
+    },
+    {
+     "n": "Alwick",
+     "h": "/lol/summoners/na/Alwick-1227",
+     "c": "Warwick",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Warwick.png"
+    },
+    {
+     "n": "Karma",
+     "h": "/lol/summoners/na/Karma-UK00",
+     "c": "Locke",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Locke.png"
+    },
+    {
+     "n": "无事小神仙",
+     "h": "/lol/summoners/na/%E6%97%A0%E4%BA%8B%E5%B0%8F%E7%A5%9E%E4%BB%99-AICKM",
+     "c": "Kalista",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kalista.png"
+    },
+    {
+     "n": "Cold Harrt",
+     "h": "/lol/summoners/na/Cold%20Harrt-NA1",
+     "c": "Renata Glasc",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Renata.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1795898640000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Darth Farquaad",
+        "h": "/lol/summoners/na/Darth%20Farquaad-NA1",
+        "t": "Silver 2",
+        "op": 5.6,
+        "opr": "5th",
+        "dmg": 12172,
+        "taken": 21482,
+        "cw": 0,
+        "wards": "4 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Emerald 4",
+        "op": 9.2,
+        "opr": "MVP",
+        "dmg": 26137,
+        "taken": 19511,
+        "cw": 1,
+        "wards": "3 / 0"
+       },
+       {
+        "n": "trapnest",
+        "h": "/lol/summoners/na/trapnest-wish",
+        "t": "Bronze 1",
+        "op": 9.1,
+        "opr": "2nd",
+        "dmg": 30444,
+        "taken": 18282,
+        "cw": 1,
+        "wards": "6 / 0"
+       },
+       {
+        "n": "yor",
+        "h": "/lol/summoners/na/yor-111",
+        "t": "Platinum 3",
+        "op": 7.1,
+        "opr": "4th",
+        "dmg": 16507,
+        "taken": 17729,
+        "cw": 0,
+        "wards": "4 / 0"
+       },
+       {
+        "n": "cat",
+        "h": "/lol/summoners/na/cat-%E3%82%A2%E3%83%B3%E3%82%BF%E3%82%B4%E3%83%8B",
+        "t": "Bronze 3",
+        "op": 8.3,
+        "opr": "3rd",
+        "dmg": 4385,
+        "taken": 8588,
+        "cw": 8,
+        "wards": "23 / 6"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "CrystalPplBanMe",
+        "h": "/lol/summoners/na/CrystalPplBanMe-NA1",
+        "t": "Gold 3",
+        "op": 4.4,
+        "opr": "ACE",
+        "dmg": 20392,
+        "taken": 22697,
+        "cw": 1,
+        "wards": "9 / 0"
+       },
+       {
+        "n": "Alwick",
+        "h": "/lol/summoners/na/Alwick-1227",
+        "t": "Platinum 2",
+        "op": 4.2,
+        "opr": "8th",
+        "dmg": 11225,
+        "taken": 24487,
+        "cw": 3,
+        "wards": "2 / 2"
+       },
+       {
+        "n": "Karma",
+        "h": "/lol/summoners/na/Karma-UK00",
+        "t": "Diamond 1",
+        "op": 4.2,
+        "opr": "7th",
+        "dmg": 21824,
+        "taken": 24677,
+        "cw": 0,
+        "wards": "7 / 2"
+       },
+       {
+        "n": "无事小神仙",
+        "h": "/lol/summoners/na/%E6%97%A0%E4%BA%8B%E5%B0%8F%E7%A5%9E%E4%BB%99-AICKM",
+        "t": "Silver 3",
+        "op": 3.1,
+        "opr": "10th",
+        "dmg": 17532,
+        "taken": 25503,
+        "cw": 0,
+        "wards": "2 / 1"
+       },
+       {
+        "n": "Cold Harrt",
+        "h": "/lol/summoners/na/Cold%20Harrt-NA1",
+        "t": "Platinum 4",
+        "op": 3.9,
+        "opr": "9th",
+        "dmg": 6004,
+        "taken": 12523,
+        "cw": 0,
+        "wards": "10 / 2"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 4,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 4,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 3,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1795898899414,
+   "shot": "g_9470e5addc.jpg",
+   "lpCalc": true,
+   "roast": "11/4/13 on Diana, 69% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
