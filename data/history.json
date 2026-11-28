@@ -55513,10 +55513,302 @@
      }
     ]
    },
-   "firstSeen": 1795903512271,
+   "roast": "15/1/11 on Jhin, 62% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_3f8505daff.jpg",
-   "lpCalc": true,
-   "roast": "15/1/11 on Jhin, 62% KP. Decent, but the team did half the work. Don't let it go to your head."
+   "firstSeen": 1795903512271
+  },
+  "Ranked 5s|11/28/2026, 6:22 PM|Graves|28m 19s": {
+   "id": "Ranked 5s|11/28/2026, 6:22 PM|Graves|28m 19s",
+   "queue": "Ranked 5s",
+   "date": "11/28/2026, 6:22 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Graves",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Graves.png"
+   },
+   "level": 17,
+   "duration": "28m 19s",
+   "minutes": 28.316666666666666,
+   "k": 4,
+   "d": 7,
+   "a": 4,
+   "kda": "1.14",
+   "kp": 67,
+   "cs": 242,
+   "csm": 8.5,
+   "laning": [
+    48,
+    52
+   ],
+   "avgTier": "Emerald 4",
+   "lp": null,
+   "items": [
+    {
+     "n": "The Collector",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6676.png"
+    },
+    {
+     "n": "Youmuu's Ghostblade",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3142.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Lord Dominik's Regards",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3036.png"
+    },
+    {
+     "n": "B. F. Sword",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1038.png"
+    },
+    {
+     "n": "Pickaxe",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1037.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Dr. Mundo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/DrMundo.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Graves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Graves.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Ryze",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ryze.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Kog'Maw",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/KogMaw.png"
+    },
+    {
+     "n": "IAreNoob",
+     "h": "/lol/summoners/na/IAreNoob-NA1",
+     "c": "Leona",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Leona.png"
+    },
+    {
+     "n": "KING SAGAT",
+     "h": "/lol/summoners/na/KING%20SAGAT-TIGER",
+     "c": "Darius",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Darius.png"
+    },
+    {
+     "n": "Rune Drake",
+     "h": "/lol/summoners/na/Rune%20Drake-Cripp",
+     "c": "Wukong",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/MonkeyKing.png"
+    },
+    {
+     "n": "Questionablygood",
+     "h": "/lol/summoners/na/Questionablygood-Grumy",
+     "c": "Vladimir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Vladimir.png"
+    },
+    {
+     "n": "virgin",
+     "h": "/lol/summoners/na/virgin-irl",
+     "c": "Ashe",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ashe.png"
+    },
+    {
+     "n": "CARRY THE BOAT",
+     "h": "/lol/summoners/na/CARRY%20THE%20BOAT-HUGE",
+     "c": "Zilean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Zilean.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1795908120000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 3.1,
+        "opr": "8th",
+        "dmg": 19775,
+        "taken": 47991,
+        "cw": 0,
+        "wards": "6 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 832",
+        "op": 4.1,
+        "opr": "ACE",
+        "dmg": 16041,
+        "taken": 23273,
+        "cw": 0,
+        "wards": "1 / 7"
+       },
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 3.6,
+        "opr": "7th",
+        "dmg": 26974,
+        "taken": 25168,
+        "cw": 0,
+        "wards": "11 / 2"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 2.5,
+        "opr": "10th",
+        "dmg": 11526,
+        "taken": 17785,
+        "cw": 3,
+        "wards": "12 / 4"
+       },
+       {
+        "n": "IAreNoob",
+        "h": "/lol/summoners/na/IAreNoob-NA1",
+        "t": "Diamond 4",
+        "op": 2.6,
+        "opr": "9th",
+        "dmg": 3807,
+        "taken": 19675,
+        "cw": 7,
+        "wards": "27 / 7"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "KING SAGAT",
+        "h": "/lol/summoners/na/KING%20SAGAT-TIGER",
+        "t": "Gold 1",
+        "op": 7.3,
+        "opr": "4th",
+        "dmg": 34043,
+        "taken": 28723,
+        "cw": 0,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "Rune Drake",
+        "h": "/lol/summoners/na/Rune%20Drake-Cripp",
+        "t": "Emerald 2",
+        "op": 8.9,
+        "opr": "3rd",
+        "dmg": 18627,
+        "taken": 27897,
+        "cw": 5,
+        "wards": "6 / 3"
+       },
+       {
+        "n": "Questionablygood",
+        "h": "/lol/summoners/na/Questionablygood-Grumy",
+        "t": "Platinum 2",
+        "op": 5.9,
+        "opr": "5th",
+        "dmg": 21546,
+        "taken": 29330,
+        "cw": 1,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "virgin",
+        "h": "/lol/summoners/na/virgin-irl",
+        "t": "Gold 2",
+        "op": 9.8,
+        "opr": "2nd",
+        "dmg": 31582,
+        "taken": 11559,
+        "cw": 0,
+        "wards": "4 / 2"
+       },
+       {
+        "n": "CARRY THE BOAT",
+        "h": "/lol/summoners/na/CARRY%20THE%20BOAT-HUGE",
+        "t": "Diamond 4",
+        "op": 9.9,
+        "opr": "MVP",
+        "dmg": 10676,
+        "taken": 12918,
+        "cw": 8,
+        "wards": "29 / 7"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 4,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 2,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 10,
+      "Inhibitor": 2
+     }
+    ]
+   },
+   "firstSeen": 1795908355710,
+   "shot": "g_d3c3ed785c.jpg",
+   "roast": "Lost on Graves (4/7/4). He'll blame the team. The op.gg says otherwise."
   }
  },
  "tz": "America/Toronto"
