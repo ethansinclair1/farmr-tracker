@@ -1,7 +1,7 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "d04318f735",
+ "sig": "25e4e98428",
  "rank": {
   "solo": {
    "tier": "Master",
@@ -11,9 +11,9 @@
   },
   "flex": {
    "tier": "Emerald 4",
-   "lp": 37,
+   "lp": 27,
    "wins": 36,
-   "losses": 26
+   "losses": 27
   }
  },
  "pendingLp": {
