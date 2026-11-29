@@ -56970,9 +56970,302 @@
      }
     ]
    },
-   "firstSeen": 1795917601298,
+   "roast": "13/0/7 deathless on Ambessa. Annoyingly clean. Screenshot it, it won't happen again.",
    "shot": "g_f1e7ef2ba8.jpg",
-   "roast": "13/0/7 deathless on Ambessa. Annoyingly clean. Screenshot it, it won't happen again."
+   "firstSeen": 1795917601298
+  },
+  "Ranked 5s|11/28/2026, 9:38 PM|Ekko|34m 08s": {
+   "id": "Ranked 5s|11/28/2026, 9:38 PM|Ekko|34m 08s",
+   "queue": "Ranked 5s",
+   "date": "11/28/2026, 9:38 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Ekko",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ekko.png"
+   },
+   "level": 18,
+   "duration": "34m 08s",
+   "minutes": 34.13333333333333,
+   "k": 13,
+   "d": 6,
+   "a": 12,
+   "kda": "4.17",
+   "kp": 56,
+   "cs": 275,
+   "csm": 8.1,
+   "laning": [
+    53,
+    47
+   ],
+   "avgTier": "Emerald 4",
+   "lp": null,
+   "items": [
+    {
+     "n": "Sorcerer's Shoes",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3020.png"
+    },
+    {
+     "n": "Mejai's Soulstealer",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3041.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3157.png"
+    },
+    {
+     "n": "Shadowflame",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/4645.png"
+    },
+    {
+     "n": "Rabadon's Deathcap",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3089.png"
+    },
+    {
+     "n": "Dusk and Dawn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2510.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Hail of Blades",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/9923.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Renekton",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Renekton.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ekko.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kennen.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Caitlyn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Caitlyn.png"
+    },
+    {
+     "n": "IAreNoob",
+     "h": "/lol/summoners/na/IAreNoob-NA1",
+     "c": "Xerath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Xerath.png"
+    },
+    {
+     "n": "Mackabermags",
+     "h": "/lol/summoners/na/Mackabermags-NA1",
+     "c": "Ambessa",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ambessa.png"
+    },
+    {
+     "n": "BRAIN ATROPHY",
+     "h": "/lol/summoners/na/BRAIN%20ATROPHY-NA1",
+     "c": "Lee Sin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/LeeSin.png"
+    },
+    {
+     "n": "Bronk",
+     "h": "/lol/summoners/na/Bronk-bron",
+     "c": "Aurelion Sol",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/AurelionSol.png"
+    },
+    {
+     "n": "DaddyBrooks",
+     "h": "/lol/summoners/na/DaddyBrooks-0000",
+     "c": "Zed",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Zed.png"
+    },
+    {
+     "n": "Panoolis",
+     "h": "/lol/summoners/na/Panoolis-NA1",
+     "c": "Senna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Senna.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1795919880000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 5.1,
+        "opr": "5th",
+        "dmg": 21630,
+        "taken": 47500,
+        "cw": 0,
+        "wards": "11 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 832",
+        "op": 8.7,
+        "opr": "MVP",
+        "dmg": 47300,
+        "taken": 55109,
+        "cw": 0,
+        "wards": "1 / 10"
+       },
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 7,
+        "opr": "3rd",
+        "dmg": 36624,
+        "taken": 28706,
+        "cw": 0,
+        "wards": "14 / 0"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 5,
+        "opr": "6th",
+        "dmg": 21643,
+        "taken": 20060,
+        "cw": 4,
+        "wards": "14 / 3"
+       },
+       {
+        "n": "IAreNoob",
+        "h": "/lol/summoners/na/IAreNoob-NA1",
+        "t": "Emerald 1",
+        "op": 7.9,
+        "opr": "2nd",
+        "dmg": 23729,
+        "taken": 19580,
+        "cw": 7,
+        "wards": "39 / 4"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Mackabermags",
+        "h": "/lol/summoners/na/Mackabermags-NA1",
+        "t": "",
+        "op": 4.8,
+        "opr": "8th",
+        "dmg": 21077,
+        "taken": 35030,
+        "cw": 0,
+        "wards": "13 / 1"
+       },
+       {
+        "n": "BRAIN ATROPHY",
+        "h": "/lol/summoners/na/BRAIN%20ATROPHY-NA1",
+        "t": "Gold 4",
+        "op": 3.8,
+        "opr": "9th",
+        "dmg": 23503,
+        "taken": 38621,
+        "cw": 0,
+        "wards": "11 / 0"
+       },
+       {
+        "n": "Bronk",
+        "h": "/lol/summoners/na/Bronk-bron",
+        "t": "Emerald 3",
+        "op": 4.9,
+        "opr": "7th",
+        "dmg": 28261,
+        "taken": 29916,
+        "cw": 0,
+        "wards": "9 / 2"
+       },
+       {
+        "n": "DaddyBrooks",
+        "h": "/lol/summoners/na/DaddyBrooks-0000",
+        "t": "Diamond 4",
+        "op": 6.3,
+        "opr": "ACE",
+        "dmg": 35076,
+        "taken": 38285,
+        "cw": 0,
+        "wards": "6 / 3"
+       },
+       {
+        "n": "Panoolis",
+        "h": "/lol/summoners/na/Panoolis-NA1",
+        "t": "",
+        "op": 3.7,
+        "opr": "10th",
+        "dmg": 20347,
+        "taken": 37223,
+        "cw": 3,
+        "wards": "34 / 6"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 2,
+      "Tower": 11,
+      "Inhibitor": 3
+     },
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 1,
+      "Tower": 2,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1795920032717,
+   "shot": "g_85979f1e94.jpg",
+   "roast": "13/6/12 win on Ekko. Ugly, lucky, and he'll still call it a carry."
   }
  },
  "tz": "America/Toronto"
