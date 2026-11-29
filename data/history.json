@@ -57263,9 +57263,298 @@
      }
     ]
    },
-   "firstSeen": 1795993484900,
+   "roast": "Win on Vi (12/6/9). Got carried and the 6.2 CS/min proves it.",
    "shot": "g_a86845ee97.jpg",
-   "roast": "Win on Vi (12/6/9). Got carried and the 6.2 CS/min proves it."
+   "firstSeen": 1795993484900
+  },
+  "Ranked 5s|11/29/2026, 6:41 PM|Cho'Gath|29m 08s": {
+   "id": "Ranked 5s|11/29/2026, 6:41 PM|Cho'Gath|29m 08s",
+   "queue": "Ranked 5s",
+   "date": "11/29/2026, 6:41 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Cho'Gath",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Chogath.png"
+   },
+   "level": 16,
+   "duration": "29m 08s",
+   "minutes": 29.133333333333333,
+   "k": 6,
+   "d": 7,
+   "a": 5,
+   "kda": "1.57",
+   "kp": 61,
+   "cs": 202,
+   "csm": 6.9,
+   "laning": [
+    40,
+    60
+   ],
+   "avgTier": "Emerald 3",
+   "lp": null,
+   "items": [
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3152.png"
+    },
+    {
+     "n": "Dead Man's Plate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3742.png"
+    },
+    {
+     "n": "Jak'Sho, The Protean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6665.png"
+    },
+    {
+     "n": "Frozen Heart",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3110.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Hail of Blades",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/9923.png"
+    },
+    {
+     "n": "Sorcery",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8200.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Olaf",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Olaf.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Cho'Gath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Chogath.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Gnar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Gnar.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Corki",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Corki.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Nautilus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Nautilus.png"
+    },
+    {
+     "n": "The Gathering",
+     "h": "/lol/summoners/na/The%20Gathering-Magic",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Malphite.png"
+    },
+    {
+     "n": "Sam",
+     "h": "/lol/summoners/na/Sam-4419",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Hecarim.png"
+    },
+    {
+     "n": "SawadaKTK",
+     "h": "/lol/summoners/na/SawadaKTK-Luka",
+     "c": "Twisted Fate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/TwistedFate.png"
+    },
+    {
+     "n": "Nose",
+     "h": "/lol/summoners/na/Nose-Fiend",
+     "c": "Kalista",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kalista.png"
+    },
+    {
+     "n": "Sendo",
+     "h": "/lol/summoners/na/Sendo-47s",
+     "c": "Neeko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Neeko.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1795995660000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 2.7,
+        "opr": "8th",
+        "dmg": 21504,
+        "taken": 30906,
+        "cw": 0,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 832",
+        "op": 4.2,
+        "opr": "ACE",
+        "dmg": 25667,
+        "taken": 38759,
+        "cw": 0,
+        "wards": "1 / 3"
+       },
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 2.7,
+        "opr": "9th",
+        "dmg": 15789,
+        "taken": 31276,
+        "cw": 0,
+        "wards": "11 / 4"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 3.9,
+        "opr": "7th",
+        "dmg": 20989,
+        "taken": 18841,
+        "cw": 2,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 4",
+        "op": 2.5,
+        "opr": "10th",
+        "dmg": 6191,
+        "taken": 21051,
+        "cw": 0,
+        "wards": "23 / 5"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "The Gathering",
+        "h": "/lol/summoners/na/The%20Gathering-Magic",
+        "t": "Platinum 2",
+        "op": 5.8,
+        "opr": "5th",
+        "dmg": 15845,
+        "taken": 23992,
+        "cw": 0,
+        "wards": "10 / 0"
+       },
+       {
+        "n": "Sam",
+        "h": "/lol/summoners/na/Sam-4419",
+        "t": "Master 84",
+        "op": 7.9,
+        "opr": "4th",
+        "dmg": 17525,
+        "taken": 28929,
+        "cw": 0,
+        "wards": "5 / 2"
+       },
+       {
+        "n": "SawadaKTK",
+        "h": "/lol/summoners/na/SawadaKTK-Luka",
+        "t": "Emerald 1",
+        "op": 8,
+        "opr": "3rd",
+        "dmg": 24009,
+        "taken": 21186,
+        "cw": 1,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "Nose",
+        "h": "/lol/summoners/na/Nose-Fiend",
+        "t": "Master 465",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 41434,
+        "taken": 24690,
+        "cw": 1,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "Sendo",
+        "h": "/lol/summoners/na/Sendo-47s",
+        "t": "Emerald 1",
+        "op": 9.2,
+        "opr": "2nd",
+        "dmg": 16995,
+        "taken": 21483,
+        "cw": 5,
+        "wards": "23 / 5"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 3,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 3,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 1,
+      "Dragon": 1,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 7,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1795995922361,
+   "shot": "g_a54972eddb.jpg",
+   "roast": "Lost on Cho'Gath (6/7/5). He'll blame the team. The op.gg says otherwise."
   }
  },
  "tz": "America/Toronto"
