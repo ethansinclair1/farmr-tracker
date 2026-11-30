@@ -1,24 +1,24 @@
 {
- "sig": "f93b24b4c9",
+ "sig": "026b5ee414",
  "report": {
-  "roast": "0W 2L, -62 LP. The enemy team should be paying him.",
+  "roast": "1W 0L, +29 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (1.0 vs 2.5 drakes a game). Be there before they spawn.",
-   "Low kill participation (55%). Stop farming while your team fights.",
-   "Stop dying - 5.0 deaths a game. Ward before face-checking."
+   "Low kill participation (50%). Stop farming while your team fights.",
+   "Buy control wards - 1.0 a game is nothing.",
+   "Losing the early game - plan the first clear and gank the winning lane."
   ],
   "ai": false,
-  "wins": 0,
-  "losses": 2,
-  "k": 6,
-  "d": 5,
-  "a": 3,
-  "kda": 1.8,
-  "csm": 6.883963494132986,
-  "kp": 54.5,
-  "lpNet": -62,
+  "wins": 1,
+  "losses": 0,
+  "k": 7,
+  "d": 2,
+  "a": 4,
+  "kda": 5.5,
+  "csm": 8.83352208380521,
+  "kp": 50,
+  "lpNet": 29,
   "ints": 0,
-  "games": 2
+  "games": 1
  },
  "v": 3
 }

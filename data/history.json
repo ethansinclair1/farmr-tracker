@@ -57266,6 +57266,292 @@
    "roast": "5.7 CS/min on Rengar. The camps respawned out of boredom. L.",
    "shot": "g_7642b46dd3.jpg",
    "firstSeen": 1796008290201
+  },
+  "Ranked Solo/Duo|11/30/2026, 3:47 PM|Olaf|29m 26s": {
+   "id": "Ranked Solo/Duo|11/30/2026, 3:47 PM|Olaf|29m 26s",
+   "queue": "Ranked Solo/Duo",
+   "date": "11/30/2026, 3:47 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Olaf",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Olaf.png"
+   },
+   "level": 16,
+   "duration": "29m 26s",
+   "minutes": 29.433333333333334,
+   "k": 7,
+   "d": 2,
+   "a": 4,
+   "kda": "5.50",
+   "kp": 50,
+   "cs": 260,
+   "csm": 8.8,
+   "laning": [
+    48,
+    52
+   ],
+   "avgTier": "Master 990",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Sterak's Gage",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3053.png"
+    },
+    {
+     "n": "Stridebreaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6631.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6333.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Timelined",
+     "h": "/lol/summoners/na/Timelined-NA1",
+     "c": "Galio",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Galio.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Olaf",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Olaf.png"
+    },
+    {
+     "n": "ARIVEN SOLOQGOAT",
+     "h": "/lol/summoners/na/ARIVEN%20SOLOQGOAT-jinja",
+     "c": "Vayne",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Vayne.png"
+    },
+    {
+     "n": "G2 Reckless",
+     "h": "/lol/summoners/na/G2%20Reckless-EUNE",
+     "c": "Caitlyn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Caitlyn.png"
+    },
+    {
+     "n": "QG Plouf",
+     "h": "/lol/summoners/na/QG%20Plouf-NA2",
+     "c": "Milio",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Milio.png"
+    },
+    {
+     "n": "Grunkles",
+     "h": "/lol/summoners/na/Grunkles-Falls",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Malphite.png"
+    },
+    {
+     "n": "TG Zenith",
+     "h": "/lol/summoners/na/TG%20Zenith%20-NA1",
+     "c": "Fiddlesticks",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Fiddlesticks.png"
+    },
+    {
+     "n": "Peyches00",
+     "h": "/lol/summoners/na/Peyches00-NA1",
+     "c": "Sion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sion.png"
+    },
+    {
+     "n": "爱喝百事可乐",
+     "h": "/lol/summoners/na/%E7%88%B1%E5%96%9D%E7%99%BE%E4%BA%8B%E5%8F%AF%E4%B9%90-408",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Jinx.png"
+    },
+    {
+     "n": "ztechie",
+     "h": "/lol/summoners/na/ztechie-0925",
+     "c": "Amumu",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Amumu.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1796071620000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Timelined",
+        "h": "/lol/summoners/na/Timelined-NA1",
+        "t": "Master 866",
+        "op": 3.8,
+        "opr": "9th",
+        "dmg": 22501,
+        "taken": 31374,
+        "cw": 0,
+        "wards": "9 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 770",
+        "op": 5.2,
+        "opr": "4th",
+        "dmg": 22669,
+        "taken": 19336,
+        "cw": 1,
+        "wards": "2 / 4"
+       },
+       {
+        "n": "ARIVEN SOLOQGOAT",
+        "h": "/lol/summoners/na/ARIVEN%20SOLOQGOAT-jinja",
+        "t": "Master 1,116",
+        "op": 2,
+        "opr": "10th",
+        "dmg": 25303,
+        "taken": 23550,
+        "cw": 0,
+        "wards": "9 / 2"
+       },
+       {
+        "n": "G2 Reckless",
+        "h": "/lol/summoners/na/G2%20Reckless-EUNE",
+        "t": "Master 1,404",
+        "op": 5.1,
+        "opr": "5th",
+        "dmg": 31362,
+        "taken": 18379,
+        "cw": 2,
+        "wards": "11 / 5"
+       },
+       {
+        "n": "QG Plouf",
+        "h": "/lol/summoners/na/QG%20Plouf-NA2",
+        "t": "Master 1,036",
+        "op": 5.4,
+        "opr": "MVP",
+        "dmg": 3949,
+        "taken": 17900,
+        "cw": 12,
+        "wards": "42 / 7"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Grunkles",
+        "h": "/lol/summoners/na/Grunkles-Falls",
+        "t": "Master 1,060",
+        "op": 5.3,
+        "opr": "3rd",
+        "dmg": 22690,
+        "taken": 28517,
+        "cw": 0,
+        "wards": "6 / 2"
+       },
+       {
+        "n": "TG Zenith",
+        "h": "/lol/summoners/na/TG%20Zenith%20-NA1",
+        "t": "Master 658",
+        "op": 7.5,
+        "opr": "ACE",
+        "dmg": 23790,
+        "taken": 33526,
+        "cw": 0,
+        "wards": "0 / 2"
+       },
+       {
+        "n": "Peyches00",
+        "h": "/lol/summoners/na/Peyches00-NA1",
+        "t": "Master 974",
+        "op": 4.9,
+        "opr": "6th",
+        "dmg": 13846,
+        "taken": 30225,
+        "cw": 0,
+        "wards": "6 / 2"
+       },
+       {
+        "n": "爱喝百事可乐",
+        "h": "/lol/summoners/na/%E7%88%B1%E5%96%9D%E7%99%BE%E4%BA%8B%E5%8F%AF%E4%B9%90-408",
+        "t": "Grandmaster 1,394",
+        "op": 4.7,
+        "opr": "7th",
+        "dmg": 20392,
+        "taken": 17621,
+        "cw": 0,
+        "wards": "8 / 4"
+       },
+       {
+        "n": "ztechie",
+        "h": "/lol/summoners/na/ztechie-0925",
+        "t": "Master 619",
+        "op": 4.7,
+        "opr": "8th",
+        "dmg": 9769,
+        "taken": 18389,
+        "cw": 0,
+        "wards": "30 / 6"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 8,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 4,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1796071771037,
+   "shot": "g_47ff2c5150.jpg",
+   "lpCalc": true,
+   "roast": "Win on Olaf (7/2/4). Got carried and the 8.8 CS/min proves it."
   }
  },
  "tz": "America/Toronto"
