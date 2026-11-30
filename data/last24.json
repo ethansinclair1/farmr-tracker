@@ -1,24 +1,24 @@
 {
- "sig": "a39ace874c",
+ "sig": "9fe10c189f",
  "report": {
-  "roast": "2W 1L, +26 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
+  "roast": "0W 1L, -31 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Low kill participation (54%). Stop farming while your team fights.",
-   "Buy control wards - 0.7 a game is nothing.",
+   "Buy control wards - 1.0 a game is nothing.",
+   "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 2,
+  "wins": 0,
   "losses": 1,
-  "k": 8,
-  "d": 4.666666666666667,
-  "a": 5.666666666666667,
-  "kda": 2.928571428571429,
-  "csm": 7.7168332883004584,
-  "kp": 54,
-  "lpNet": 26,
+  "k": 7,
+  "d": 3,
+  "a": 2,
+  "kda": 3,
+  "csm": 8.172623061362104,
+  "kp": 64,
+  "lpNet": -31,
   "ints": 0,
-  "games": 3
+  "games": 1
  },
  "v": 3
 }
