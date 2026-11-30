@@ -57552,9 +57552,302 @@
      }
     ]
    },
-   "firstSeen": 1795995922361,
+   "roast": "Lost on Cho'Gath (6/7/5). He'll blame the team. The op.gg says otherwise.",
    "shot": "g_a54972eddb.jpg",
-   "roast": "Lost on Cho'Gath (6/7/5). He'll blame the team. The op.gg says otherwise."
+   "firstSeen": 1795995922361
+  },
+  "Ranked 5s|11/29/2026, 7:22 PM|Trundle|29m 56s": {
+   "id": "Ranked 5s|11/29/2026, 7:22 PM|Trundle|29m 56s",
+   "queue": "Ranked 5s",
+   "date": "11/29/2026, 7:22 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Trundle",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Trundle.png"
+   },
+   "level": 18,
+   "duration": "29m 56s",
+   "minutes": 29.933333333333334,
+   "k": 13,
+   "d": 4,
+   "a": 9,
+   "kda": "5.50",
+   "kp": 61,
+   "cs": 241,
+   "csm": 8.1,
+   "laning": [
+    59,
+    41
+   ],
+   "avgTier": "Platinum 2",
+   "lp": null,
+   "items": [
+    {
+     "n": "Trinity Force",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3078.png"
+    },
+    {
+     "n": "Titanic Hydra",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3748.png"
+    },
+    {
+     "n": "Randuin's Omen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3143.png"
+    },
+    {
+     "n": "Dead Man's Plate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3742.png"
+    },
+    {
+     "n": "Spirit Visage",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3065.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Press the Attack",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8005.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "ChaosJudgment",
+     "h": "/lol/summoners/na/ChaosJudgment-NA1",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kennen.png"
+    },
+    {
+     "n": "Sharp CS",
+     "h": "/lol/summoners/na/Sharp%20CS-PBGO",
+     "c": "Xin Zhao",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/XinZhao.png"
+    },
+    {
+     "n": "Pillar",
+     "h": "/lol/summoners/na/Pillar-Giyu",
+     "c": "Ezreal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ezreal.png"
+    },
+    {
+     "n": "ZGM Penguin",
+     "h": "/lol/summoners/na/ZGM%20Penguin-NA1",
+     "c": "Kalista",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kalista.png"
+    },
+    {
+     "n": "OddsEye",
+     "h": "/lol/summoners/na/OddsEye-NA1",
+     "c": "Renata Glasc",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Renata.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Garen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Garen.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Trundle",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Trundle.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Gnar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Gnar.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Kog'Maw",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/KogMaw.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Nautilus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Nautilus.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1795998120000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "ChaosJudgment",
+        "h": "/lol/summoners/na/ChaosJudgment-NA1",
+        "t": "Emerald 1",
+        "op": 5.7,
+        "opr": "4th",
+        "dmg": 32668,
+        "taken": 26242,
+        "cw": 0,
+        "wards": "14 / 2"
+       },
+       {
+        "n": "Sharp CS",
+        "h": "/lol/summoners/na/Sharp%20CS-PBGO",
+        "t": "",
+        "op": 4,
+        "opr": "8th",
+        "dmg": 15253,
+        "taken": 37786,
+        "cw": 3,
+        "wards": "5 / 2"
+       },
+       {
+        "n": "Pillar",
+        "h": "/lol/summoners/na/Pillar-Giyu",
+        "t": "Emerald 4",
+        "op": 4.3,
+        "opr": "7th",
+        "dmg": 32474,
+        "taken": 23562,
+        "cw": 0,
+        "wards": "5 / 1"
+       },
+       {
+        "n": "ZGM Penguin",
+        "h": "/lol/summoners/na/ZGM%20Penguin-NA1",
+        "t": "Emerald 3",
+        "op": 6.6,
+        "opr": "ACE",
+        "dmg": 42977,
+        "taken": 32295,
+        "cw": 0,
+        "wards": "11 / 4"
+       },
+       {
+        "n": "OddsEye",
+        "h": "/lol/summoners/na/OddsEye-NA1",
+        "t": "Platinum 2",
+        "op": 4.6,
+        "opr": "6th",
+        "dmg": 8301,
+        "taken": 19839,
+        "cw": 8,
+        "wards": "39 / 9"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 3.8,
+        "opr": "9th",
+        "dmg": 21282,
+        "taken": 36779,
+        "cw": 0,
+        "wards": "9 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 832",
+        "op": 8,
+        "opr": "MVP",
+        "dmg": 31810,
+        "taken": 50001,
+        "cw": 0,
+        "wards": "2 / 4"
+       },
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 5.8,
+        "opr": "3rd",
+        "dmg": 28075,
+        "taken": 30806,
+        "cw": 0,
+        "wards": "10 / 0"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 5.4,
+        "opr": "5th",
+        "dmg": 24764,
+        "taken": 21141,
+        "cw": 1,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 4",
+        "op": 2.1,
+        "opr": "10th",
+        "dmg": 3184,
+        "taken": 20950,
+        "cw": 0,
+        "wards": "37 / 10"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 2,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 11,
+      "Inhibitor": 3
+     }
+    ]
+   },
+   "firstSeen": 1795998351167,
+   "shot": "g_04dc272a07.jpg",
+   "roast": "13/4/9 on Trundle, 61% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
