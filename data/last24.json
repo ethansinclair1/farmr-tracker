@@ -1,24 +1,24 @@
 {
- "sig": "1fd687c576",
+ "sig": "508eb3484c",
  "report": {
-  "roast": "2W 0L, +58 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
+  "roast": "1W 0L, +29 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Losing the early game - plan the first clear and gank the winning lane.",
+   "Buy control wards - 1.0 a game is nothing.",
    "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 2,
+  "wins": 1,
   "losses": 0,
-  "k": 8,
-  "d": 3.5,
-  "a": 9,
-  "kda": 4.857142857142857,
-  "csm": 8.124141719307882,
-  "kp": 60,
-  "lpNet": 58,
+  "k": 10,
+  "d": 1,
+  "a": 10,
+  "kda": 20,
+  "csm": 8.813559322033898,
+  "kp": 63,
+  "lpNet": 29,
   "ints": 0,
-  "games": 2
+  "games": 1
  },
  "v": 3
 }
