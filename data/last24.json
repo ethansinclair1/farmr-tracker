@@ -1,24 +1,24 @@
 {
- "sig": "1c90ae9234",
+ "sig": "c0119d2511",
  "report": {
-  "roast": "1W 0L, +29 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
+  "roast": "2W 0L, +58 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Low kill participation (33%). Stop farming while your team fights.",
+   "Low kill participation (42%). Stop farming while your team fights.",
    "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 0,
-  "k": 5,
+  "k": 6.5,
   "d": 1,
-  "a": 5,
+  "a": 3.5,
   "kda": 10,
-  "csm": 8.18353236957888,
-  "kp": 33,
-  "lpNet": 29,
+  "csm": 8.597285067873303,
+  "kp": 41.5,
+  "lpNet": 58,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
