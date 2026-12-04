@@ -51319,6 +51319,299 @@
    "detail": null,
    "shot": "g_07cecff824.jpg",
    "firstSeen": 1796335343602
+  },
+  "Ranked 5s|12/4/2026, 6:36 PM|Sion|35m 08s": {
+   "id": "Ranked 5s|12/4/2026, 6:36 PM|Sion|35m 08s",
+   "queue": "Ranked 5s",
+   "date": "12/4/2026, 6:36 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Sion",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sion.png"
+   },
+   "level": 18,
+   "duration": "35m 08s",
+   "minutes": 35.13333333333333,
+   "k": 12,
+   "d": 5,
+   "a": 15,
+   "kda": "5.40",
+   "kp": 71,
+   "cs": 253,
+   "csm": 7.2,
+   "laning": [
+    62,
+    38
+   ],
+   "avgTier": "Emerald 4",
+   "lp": null,
+   "items": [
+    {
+     "n": "Kaenic Rookern",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2504.png"
+    },
+    {
+     "n": "Sunfire Aegis",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3068.png"
+    },
+    {
+     "n": "Jak'Sho, The Protean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6665.png"
+    },
+    {
+     "n": "Boots of Swiftness",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3009.png"
+    },
+    {
+     "n": "Unending Despair",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2502.png"
+    },
+    {
+     "n": "Spirit Visage",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3065.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Grasp of the Undying",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8437.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Akali",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Akali.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sion.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Veigar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Veigar.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Yunara",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yunara.png"
+    },
+    {
+     "n": "Go Beyond SR",
+     "h": "/lol/summoners/na/Go%20Beyond%20SR-NA1",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Alistar.png"
+    },
+    {
+     "n": "fangs",
+     "h": "/lol/summoners/na/fangs-ilycq",
+     "c": "Heimerdinger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Heimerdinger.png"
+    },
+    {
+     "n": "Zoenobia",
+     "h": "/lol/summoners/na/Zoenobia-Palm",
+     "c": "Quinn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Quinn.png"
+    },
+    {
+     "n": "SozXD",
+     "h": "/lol/summoners/na/SozXD-SOZXD",
+     "c": "Anivia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Anivia.png"
+    },
+    {
+     "n": "Endril",
+     "h": "/lol/summoners/na/Endril-ilycl",
+     "c": "Xayah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Xayah.png"
+    },
+    {
+     "n": "SyzXD",
+     "h": "/lol/summoners/na/SyzXD-Cow",
+     "c": "Janna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Janna.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1796427360000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 7.1,
+        "opr": "2nd",
+        "dmg": 39396,
+        "taken": 29573,
+        "cw": 0,
+        "wards": "8 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 944",
+        "op": 8.2,
+        "opr": "MVP",
+        "dmg": 40346,
+        "taken": 59958,
+        "cw": 0,
+        "wards": "8 / 5"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 4",
+        "op": 2.7,
+        "opr": "10th",
+        "dmg": 14945,
+        "taken": 29643,
+        "cw": 0,
+        "wards": "12 / 1"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 5,
+        "opr": "6th",
+        "dmg": 33803,
+        "taken": 24721,
+        "cw": 2,
+        "wards": "11 / 5"
+       },
+       {
+        "n": "Go Beyond SR",
+        "h": "/lol/summoners/na/Go%20Beyond%20SR-NA1",
+        "t": "Platinum 2",
+        "op": 5.9,
+        "opr": "4th",
+        "dmg": 12092,
+        "taken": 36090,
+        "cw": 17,
+        "wards": "39 / 11"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "fangs",
+        "h": "/lol/summoners/na/fangs-ilycq",
+        "t": "Diamond 1",
+        "op": 3.2,
+        "opr": "9th",
+        "dmg": 30532,
+        "taken": 30417,
+        "cw": 2,
+        "wards": "14 / 3"
+       },
+       {
+        "n": "Zoenobia",
+        "h": "/lol/summoners/na/Zoenobia-Palm",
+        "t": "Emerald 4",
+        "op": 4.6,
+        "opr": "8th",
+        "dmg": 26916,
+        "taken": 34357,
+        "cw": 1,
+        "wards": "6 / 6"
+       },
+       {
+        "n": "SozXD",
+        "h": "/lol/summoners/na/SozXD-SOZXD",
+        "t": "Master 285",
+        "op": 7,
+        "opr": "ACE",
+        "dmg": 45091,
+        "taken": 41656,
+        "cw": 0,
+        "wards": "15 / 2"
+       },
+       {
+        "n": "Endril",
+        "h": "/lol/summoners/na/Endril-ilycl",
+        "t": "Emerald 4",
+        "op": 5,
+        "opr": "5th",
+        "dmg": 43273,
+        "taken": 32692,
+        "cw": 0,
+        "wards": "9 / 0"
+       },
+       {
+        "n": "SyzXD",
+        "h": "/lol/summoners/na/SyzXD-Cow",
+        "t": "Emerald 4",
+        "op": 4.7,
+        "opr": "7th",
+        "dmg": 11449,
+        "taken": 19161,
+        "cw": 11,
+        "wards": "39 / 18"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 5,
+      "Rift Herald": 0,
+      "Void Grub": 1,
+      "Tower": 9,
+      "Inhibitor": 2
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 2,
+      "Tower": 4,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1796427515131,
+   "shot": "g_ec7708cf24.jpg",
+   "roast": "12/5/15 on Sion, 71% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
