@@ -51461,8 +51461,301 @@
    "team": 1,
    "ts": 1796505900000,
    "detail": null,
-   "firstSeen": 1796506117120,
-   "shot": "g_1116b99547.jpg"
+   "shot": "g_1116b99547.jpg",
+   "firstSeen": 1796506117120
+  },
+  "Ranked 5s|12/5/2026, 6:12 PM|Skarner|37m 04s": {
+   "id": "Ranked 5s|12/5/2026, 6:12 PM|Skarner|37m 04s",
+   "queue": "Ranked 5s",
+   "date": "12/5/2026, 6:12 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Skarner",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Skarner.png"
+   },
+   "level": 18,
+   "duration": "37m 04s",
+   "minutes": 37.06666666666667,
+   "k": 8,
+   "d": 5,
+   "a": 14,
+   "kda": "4.40",
+   "kp": 71,
+   "cs": 229,
+   "csm": 6.2,
+   "laning": [
+    61,
+    39
+   ],
+   "avgTier": "Platinum 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Unending Despair",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2502.png"
+    },
+    {
+     "n": "Heartsteel",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3084.png"
+    },
+    {
+     "n": "Spirit Visage",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3065.png"
+    },
+    {
+     "n": "Sterak's Gage",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3053.png"
+    },
+    {
+     "n": "Ruby Crystal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1028.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Grasp of the Undying",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8437.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Sett",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sett.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Skarner",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Skarner.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kennen.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Kog'Maw",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/KogMaw.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Nautilus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Nautilus.png"
+    },
+    {
+     "n": "Hong Solo",
+     "h": "/lol/summoners/na/Hong%20Solo-NA1",
+     "c": "Mordekaiser",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Mordekaiser.png"
+    },
+    {
+     "n": "MrSteal Yo Camps",
+     "h": "/lol/summoners/na/MrSteal%20Yo%20Camps-Shhh",
+     "c": "Cho'Gath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Chogath.png"
+    },
+    {
+     "n": "SUN GOD WING",
+     "h": "/lol/summoners/na/SUN%20GOD%20WING-lol",
+     "c": "Ahri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ahri.png"
+    },
+    {
+     "n": "Khmer Diff",
+     "h": "/lol/summoners/na/Khmer%20Diff-208",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Jinx.png"
+    },
+    {
+     "n": "MrMew",
+     "h": "/lol/summoners/na/MrMew-NA1",
+     "c": "Janna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Janna.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1796512320000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 4",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 58818,
+        "taken": 53610,
+        "cw": 0,
+        "wards": "12 / 3"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 942",
+        "op": 8.5,
+        "opr": "2nd",
+        "dmg": 32229,
+        "taken": 51825,
+        "cw": 1,
+        "wards": "10 / 3"
+       },
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 4.6,
+        "opr": "8th",
+        "dmg": 19842,
+        "taken": 25468,
+        "cw": 0,
+        "wards": "15 / 3"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 4.6,
+        "opr": "7th",
+        "dmg": 21791,
+        "taken": 22485,
+        "cw": 1,
+        "wards": "12 / 1"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 4",
+        "op": 4.4,
+        "opr": "10th",
+        "dmg": 3738,
+        "taken": 19606,
+        "cw": 0,
+        "wards": "41 / 15"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Hong Solo",
+        "h": "/lol/summoners/na/Hong%20Solo-NA1",
+        "t": "Gold 1",
+        "op": 4.5,
+        "opr": "9th",
+        "dmg": 34137,
+        "taken": 48910,
+        "cw": 0,
+        "wards": "6 / 1"
+       },
+       {
+        "n": "MrSteal Yo Camps",
+        "h": "/lol/summoners/na/MrSteal%20Yo%20Camps-Shhh",
+        "t": "Platinum 4",
+        "op": 5.1,
+        "opr": "5th",
+        "dmg": 21878,
+        "taken": 56520,
+        "cw": 2,
+        "wards": "3 / 9"
+       },
+       {
+        "n": "SUN GOD WING",
+        "h": "/lol/summoners/na/SUN%20GOD%20WING-lol",
+        "t": "Diamond 1",
+        "op": 7.7,
+        "opr": "ACE",
+        "dmg": 40017,
+        "taken": 23590,
+        "cw": 0,
+        "wards": "5 / 7"
+       },
+       {
+        "n": "Khmer Diff",
+        "h": "/lol/summoners/na/Khmer%20Diff-208",
+        "t": "Diamond 4",
+        "op": 7.5,
+        "opr": "4th",
+        "dmg": 39213,
+        "taken": 23297,
+        "cw": 2,
+        "wards": "10 / 3"
+       },
+       {
+        "n": "MrMew",
+        "h": "/lol/summoners/na/MrMew-NA1",
+        "t": "",
+        "op": 4.9,
+        "opr": "6th",
+        "dmg": 6269,
+        "taken": 19928,
+        "cw": 13,
+        "wards": "45 / 9"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 1,
+      "Rift Herald": 1,
+      "Void Grub": 2,
+      "Tower": 9,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 4,
+      "Rift Herald": 0,
+      "Void Grub": 1,
+      "Tower": 4,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1796512423212,
+   "shot": "g_7791261abd.jpg",
+   "roast": "8/5/14 on Skarner, 71% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
