@@ -51902,9 +51902,302 @@
      }
     ]
    },
-   "firstSeen": 1796430428560,
+   "roast": "6/6/12 win on Sion. Ugly, lucky, and he'll still call it a carry.",
    "shot": "g_898a6010d3.jpg",
-   "roast": "6/6/12 win on Sion. Ugly, lucky, and he'll still call it a carry."
+   "firstSeen": 1796430428560
+  },
+  "Ranked 5s|12/4/2026, 8:02 PM|Skarner|27m 14s": {
+   "id": "Ranked 5s|12/4/2026, 8:02 PM|Skarner|27m 14s",
+   "queue": "Ranked 5s",
+   "date": "12/4/2026, 8:02 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Skarner",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Skarner.png"
+   },
+   "level": 17,
+   "duration": "27m 14s",
+   "minutes": 27.233333333333334,
+   "k": 8,
+   "d": 0,
+   "a": 24,
+   "kda": "",
+   "kp": 82,
+   "cs": 196,
+   "csm": 7.2,
+   "laning": [
+    54,
+    46
+   ],
+   "avgTier": "Platinum 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Unending Despair",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2502.png"
+    },
+    {
+     "n": "Protoplasm Harness",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2525.png"
+    },
+    {
+     "n": "Randuin's Omen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3143.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Spectre's Cowl",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3211.png"
+    },
+    {
+     "n": "Kindlegem",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3067.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Grasp of the Undying",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8437.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Olaf",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Olaf.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Skarner",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Skarner.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Veigar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Veigar.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Yunara",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yunara.png"
+    },
+    {
+     "n": "Go Beyond SR",
+     "h": "/lol/summoners/na/Go%20Beyond%20SR-NA1",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Alistar.png"
+    },
+    {
+     "n": "beastatorigins",
+     "h": "/lol/summoners/na/beastatorigins-1188",
+     "c": "Kled",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kled.png"
+    },
+    {
+     "n": "Galaxy1",
+     "h": "/lol/summoners/na/Galaxy1-7893",
+     "c": "Warwick",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Warwick.png"
+    },
+    {
+     "n": "Juuzou",
+     "h": "/lol/summoners/na/Juuzou-2457",
+     "c": "Ryze",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ryze.png"
+    },
+    {
+     "n": "Kimberling",
+     "h": "/lol/summoners/na/Kimberling-f33t",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Jinx.png"
+    },
+    {
+     "n": "FiveFishies",
+     "h": "/lol/summoners/na/FiveFishies-2486",
+     "c": "Hwei",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Hwei.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1796432520000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 8.5,
+        "opr": "4th",
+        "dmg": 34841,
+        "taken": 33791,
+        "cw": 0,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 944",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 26187,
+        "taken": 31664,
+        "cw": 0,
+        "wards": "1 / 4"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 4",
+        "op": 5.2,
+        "opr": "5th",
+        "dmg": 10787,
+        "taken": 14328,
+        "cw": 0,
+        "wards": "8 / 0"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 9.9,
+        "opr": "3rd",
+        "dmg": 29003,
+        "taken": 15704,
+        "cw": 0,
+        "wards": "10 / 6"
+       },
+       {
+        "n": "Go Beyond SR",
+        "h": "/lol/summoners/na/Go%20Beyond%20SR-NA1",
+        "t": "Platinum 2",
+        "op": 10,
+        "opr": "2nd",
+        "dmg": 9185,
+        "taken": 30845,
+        "cw": 12,
+        "wards": "25 / 3"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "beastatorigins",
+        "h": "/lol/summoners/na/beastatorigins-1188",
+        "t": "Platinum 4",
+        "op": 3.7,
+        "opr": "9th",
+        "dmg": 16675,
+        "taken": 33154,
+        "cw": 0,
+        "wards": "6 / 2"
+       },
+       {
+        "n": "Galaxy1",
+        "h": "/lol/summoners/na/Galaxy1-7893",
+        "t": "Emerald 1",
+        "op": 4.8,
+        "opr": "ACE",
+        "dmg": 13105,
+        "taken": 30324,
+        "cw": 0,
+        "wards": "9 / 2"
+       },
+       {
+        "n": "Juuzou",
+        "h": "/lol/summoners/na/Juuzou-2457",
+        "t": "Platinum 3",
+        "op": 4.1,
+        "opr": "8th",
+        "dmg": 20670,
+        "taken": 31203,
+        "cw": 0,
+        "wards": "9 / 1"
+       },
+       {
+        "n": "Kimberling",
+        "h": "/lol/summoners/na/Kimberling-f33t",
+        "t": "Master 31",
+        "op": 4.4,
+        "opr": "7th",
+        "dmg": 23275,
+        "taken": 19012,
+        "cw": 0,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "FiveFishies",
+        "h": "/lol/summoners/na/FiveFishies-2486",
+        "t": "Platinum 2",
+        "op": 3.2,
+        "opr": "10th",
+        "dmg": 22652,
+        "taken": 18397,
+        "cw": 7,
+        "wards": "20 / 5"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 11,
+      "Inhibitor": 3
+     },
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 2,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1796432828662,
+   "shot": "g_aac98bbb39.jpg",
+   "roast": "8/0/24 deathless on Skarner. Annoyingly clean. Screenshot it, it won't happen again."
   }
  },
  "tz": "America/Toronto"
