@@ -51327,6 +51327,142 @@
    "roast": "3/1/12 win on Twisted Fate. Ugly, lucky, and he'll still call it a carry.",
    "shot": "g_9547d86046.jpg",
    "firstSeen": 1796446004066
+  },
+  "Arena|12/5/2026, 4:25 PM|Shaco|25m 38s": {
+   "id": "Arena|12/5/2026, 4:25 PM|Shaco|25m 38s",
+   "queue": "Arena",
+   "date": "12/5/2026, 4:25 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Shaco",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Shaco.png"
+   },
+   "level": 18,
+   "duration": "25m 38s",
+   "minutes": 25.633333333333333,
+   "k": 6,
+   "d": 5,
+   "a": 28,
+   "kda": "6.80",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "",
+   "lp": null,
+   "items": [
+    {
+     "n": "Rabadon's Deathcap",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223089.png"
+    },
+    {
+     "n": "Runecarver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/447108.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223157.png"
+    },
+    {
+     "n": "Blackfire Torch",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/222503.png"
+    },
+    {
+     "n": "Liandry's Anguish",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/226653.png"
+    },
+    {
+     "n": "Pyromancer's Cloak",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/447118.png"
+    },
+    {
+     "n": "Arcane Sweeper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3348.png"
+    }
+   ],
+   "spells": [],
+   "runes": [],
+   "players": [
+    {
+     "n": "The Dogfather",
+     "h": "/lol/summoners/na/The%20Dogfather-Corgi",
+     "c": "Teemo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Teemo.png"
+    },
+    {
+     "n": "Wubeluaneni",
+     "h": "/lol/summoners/na/Wubeluaneni-NA1",
+     "c": "Ezreal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ezreal.png"
+    },
+    {
+     "n": "21sOvO",
+     "h": "/lol/summoners/na/21sOvO-cccn1",
+     "c": "Bel'Veth",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Belveth.png"
+    },
+    {
+     "n": "Dennis Nedry",
+     "h": "/lol/summoners/na/Dennis%20Nedry-NA1",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yone.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sylas.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Shaco",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Shaco.png"
+    },
+    {
+     "n": "Trevertoe",
+     "h": "/lol/summoners/na/Trevertoe-Zero",
+     "c": "Vladimir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Vladimir.png"
+    },
+    {
+     "n": "Antonitops",
+     "h": "/lol/summoners/na/Antonitops-NA1",
+     "c": "Darius",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Darius.png"
+    },
+    {
+     "n": "LegallyBlind",
+     "h": "/lol/summoners/na/LegallyBlind-1589",
+     "c": "Sion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sion.png"
+    },
+    {
+     "n": "Gnarbox",
+     "h": "/lol/summoners/na/Gnarbox-NA1",
+     "c": "Ambessa",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ambessa.png"
+    },
+    {
+     "n": "BubbaOats",
+     "h": "/lol/summoners/na/BubbaOats-Dope",
+     "c": "Volibear",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Volibear.png"
+    },
+    {
+     "n": "BubbaBAker",
+     "h": "/lol/summoners/na/BubbaBAker-Dope",
+     "c": "Soraka",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Soraka.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1796505900000,
+   "detail": null,
+   "firstSeen": 1796506117120,
+   "shot": "g_1116b99547.jpg"
   }
  },
  "tz": "America/Toronto"
