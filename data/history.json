@@ -51354,7 +51354,7 @@
     51
    ],
    "avgTier": "Master 863",
-   "lp": null,
+   "lp": 29,
    "items": [
     {
      "n": "Doran's Ring",
@@ -51617,9 +51617,10 @@
      }
     ]
    },
-   "firstSeen": 1796446004066,
+   "roast": "3/1/12 win on Twisted Fate. Ugly, lucky, and he'll still call it a carry.",
    "shot": "g_9547d86046.jpg",
-   "roast": "3/1/12 win on Twisted Fate. Ugly, lucky, and he'll still call it a carry."
+   "firstSeen": 1796446004066,
+   "lpCalc": true
   }
  },
  "tz": "America/Toronto"

@@ -1,12 +1,12 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "142e54e1e6",
+ "sig": "eccaeded54",
  "rank": {
   "solo": {
    "tier": "Master",
-   "lp": 913,
-   "wins": 244,
+   "lp": 942,
+   "wins": 245,
    "losses": 206
   },
   "flex": {
@@ -17,7 +17,7 @@
   }
  },
  "pendingLp": {
-  "solo": "Ranked Solo/Duo|12/4/2026, 11:42 PM|Twisted Fate|25m 49s",
+  "solo": null,
   "flex": null
  }
 }
