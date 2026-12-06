@@ -51456,8 +51456,144 @@
    "team": 1,
    "ts": 1796579100000,
    "detail": null,
-   "firstSeen": 1796579651575,
-   "shot": "g_c40f4f52ea.jpg"
+   "shot": "g_c40f4f52ea.jpg",
+   "firstSeen": 1796579651575
+  },
+  "Arena|12/6/2026, 1:11 PM|Aurelion Sol|21m 05s": {
+   "id": "Arena|12/6/2026, 1:11 PM|Aurelion Sol|21m 05s",
+   "queue": "Arena",
+   "date": "12/6/2026, 1:11 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Aurelion Sol",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/AurelionSol.png"
+   },
+   "level": 18,
+   "duration": "21m 05s",
+   "minutes": 21.083333333333332,
+   "k": 12,
+   "d": 6,
+   "a": 19,
+   "kda": "5.17",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "",
+   "lp": null,
+   "items": [
+    {
+     "n": "Sorcerer's Shoes",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223020.png"
+    },
+    {
+     "n": "Night Harvester",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/444636.png"
+    },
+    {
+     "n": "Liandry's Anguish",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/226653.png"
+    },
+    {
+     "n": "Rylai's Crystal Scepter",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223116.png"
+    },
+    {
+     "n": "Blackfire Torch",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/222503.png"
+    },
+    {
+     "n": "Rabadon's Deathcap",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223089.png"
+    },
+    {
+     "n": "Arcane Sweeper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3348.png"
+    }
+   ],
+   "spells": [],
+   "runes": [],
+   "players": [
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Qiyana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Qiyana.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Quinn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Quinn.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Aurelion Sol",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/AurelionSol.png"
+    },
+    {
+     "n": "Honest John",
+     "h": "/lol/summoners/na/Honest%20John-7020",
+     "c": "Lulu",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Lulu.png"
+    },
+    {
+     "n": "ff15x9BotGG",
+     "h": "/lol/summoners/na/ff15x9BotGG-CHAD",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Jinx.png"
+    },
+    {
+     "n": "Koledabull2312",
+     "h": "/lol/summoners/na/Koledabull2312-420",
+     "c": "Sett",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sett.png"
+    },
+    {
+     "n": "Thomas Amorim",
+     "h": "/lol/summoners/na/Thomas%20Amorim-NA1",
+     "c": "Caitlyn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Caitlyn.png"
+    },
+    {
+     "n": "killa2",
+     "h": "/lol/summoners/na/killa2-0001",
+     "c": "Lillia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Lillia.png"
+    },
+    {
+     "n": "Slade",
+     "h": "/lol/summoners/na/Slade-osama",
+     "c": "Cassiopeia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Cassiopeia.png"
+    },
+    {
+     "n": "1 am dictator",
+     "h": "/lol/summoners/na/1%20am%20dictator-4545",
+     "c": "K'Sante",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/KSante.png"
+    },
+    {
+     "n": "its mundo baby",
+     "h": "/lol/summoners/na/its%20mundo%20baby-NA1",
+     "c": "Smolder",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Smolder.png"
+    },
+    {
+     "n": "TheLastB0ngHit",
+     "h": "/lol/summoners/na/TheLastB0ngHit-b0ng",
+     "c": "Karma",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Karma.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1796580660000,
+   "detail": null,
+   "firstSeen": 1796580853626,
+   "shot": "g_32a1521144.jpg"
   }
  },
  "tz": "America/Toronto"
