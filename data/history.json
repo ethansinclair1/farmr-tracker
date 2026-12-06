@@ -51320,8 +51320,144 @@
    "team": 1,
    "ts": 1796577300000,
    "detail": null,
-   "firstSeen": 1796577469738,
-   "shot": "g_d7cc0b3269.jpg"
+   "shot": "g_d7cc0b3269.jpg",
+   "firstSeen": 1796577469738
+  },
+  "Arena|12/6/2026, 12:45 PM|Rengar|27m 14s": {
+   "id": "Arena|12/6/2026, 12:45 PM|Rengar|27m 14s",
+   "queue": "Arena",
+   "date": "12/6/2026, 12:45 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Rengar",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Rengar.png"
+   },
+   "level": 18,
+   "duration": "27m 14s",
+   "minutes": 27.233333333333334,
+   "k": 13,
+   "d": 8,
+   "a": 11,
+   "kda": "3.00",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "",
+   "lp": null,
+   "items": [
+    {
+     "n": "Flesheater",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/447112.png"
+    },
+    {
+     "n": "Goredrinker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/226630.png"
+    },
+    {
+     "n": "Eclipse",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/226692.png"
+    },
+    {
+     "n": "Duskblade of Draktharr",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/446691.png"
+    },
+    {
+     "n": "Hellfire Hatchet",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/4017.png"
+    },
+    {
+     "n": "Lord Dominik's Regards",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223036.png"
+    },
+    {
+     "n": "Arcane Sweeper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3348.png"
+    }
+   ],
+   "spells": [],
+   "runes": [],
+   "players": [
+    {
+     "n": "Frida Kahoe",
+     "h": "/lol/summoners/na/Frida%20Kahoe-DMV",
+     "c": "Nami",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Nami.png"
+    },
+    {
+     "n": "Sundried Cow",
+     "h": "/lol/summoners/na/Sundried%20Cow-NA1",
+     "c": "Renekton",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Renekton.png"
+    },
+    {
+     "n": "BobTheSleder",
+     "h": "/lol/summoners/na/BobTheSleder-NA1",
+     "c": "Galio",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Galio.png"
+    },
+    {
+     "n": "Tilting Tyrone",
+     "h": "/lol/summoners/na/Tilting%20Tyrone-NA1",
+     "c": "Heimerdinger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Heimerdinger.png"
+    },
+    {
+     "n": "T1 Big Country",
+     "h": "/lol/summoners/na/T1%20Big%20Country-NA1",
+     "c": "Rek'Sai",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/RekSai.png"
+    },
+    {
+     "n": "HecateCrusher32",
+     "h": "/lol/summoners/na/HecateCrusher32-9445",
+     "c": "Sion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sion.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Zaahen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Zaahen.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Yorick",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yorick.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Rengar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Rengar.png"
+    },
+    {
+     "n": "Swapnil",
+     "h": "/lol/summoners/na/Swapnil-NA1",
+     "c": "Neeko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Neeko.png"
+    },
+    {
+     "n": "DivineWrathX",
+     "h": "/lol/summoners/na/DivineWrathX-NA1",
+     "c": "Heimerdinger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Heimerdinger.png"
+    },
+    {
+     "n": "star",
+     "h": "/lol/summoners/na/star-NA111",
+     "c": "Nilah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Nilah.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1796579100000,
+   "detail": null,
+   "firstSeen": 1796579651575,
+   "shot": "g_c40f4f52ea.jpg"
   }
  },
  "tz": "America/Toronto"
