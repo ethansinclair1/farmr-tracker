@@ -51756,6 +51756,299 @@
    "roast": "9/9/1 on Rengar. That's not a KDA, that's a donation receipt.",
    "shot": "g_d36b72e861.jpg",
    "firstSeen": 1796519926324
+  },
+  "Ranked 5s|12/5/2026, 9:19 PM|Rengar|28m 45s": {
+   "id": "Ranked 5s|12/5/2026, 9:19 PM|Rengar|28m 45s",
+   "queue": "Ranked 5s",
+   "date": "12/5/2026, 9:19 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Rengar",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Rengar.png"
+   },
+   "level": 16,
+   "duration": "28m 45s",
+   "minutes": 28.75,
+   "k": 17,
+   "d": 10,
+   "a": 3,
+   "kda": "2.00",
+   "kp": 71,
+   "cs": 189,
+   "csm": 6.6,
+   "laning": [
+    55,
+    45
+   ],
+   "avgTier": "Platinum 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2517.png"
+    },
+    {
+     "n": "Tiamat",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3077.png"
+    },
+    {
+     "n": "Edge of Night",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3814.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3047.png"
+    },
+    {
+     "n": "Lord Dominik's Regards",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3036.png"
+    },
+    {
+     "n": "Umbral Glaive",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3179.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8010.png"
+    },
+    {
+     "n": "Domination",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8100.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Malko the Tree",
+     "h": "/lol/summoners/na/Malko%20the%20Tree-NA1",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Malphite.png"
+    },
+    {
+     "n": "Micro",
+     "h": "/lol/summoners/na/Micro-2217",
+     "c": "Qiyana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Qiyana.png"
+    },
+    {
+     "n": "Kishou Arima",
+     "h": "/lol/summoners/na/Kishou%20Arima-noah",
+     "c": "Locke",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Locke.png"
+    },
+    {
+     "n": "abusive insomnia",
+     "h": "/lol/summoners/na/abusive%20insomnia-NA1",
+     "c": "Vayne",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Vayne.png"
+    },
+    {
+     "n": "daifuku",
+     "h": "/lol/summoners/na/daifuku-roll",
+     "c": "Nami",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Nami.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Ornn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Ornn.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Rengar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Rengar.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Malzahar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Malzahar.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Zeri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Zeri.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Yuumi",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yuumi.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1796523540000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 4",
+        "op": 4.1,
+        "opr": "8th",
+        "dmg": 18968,
+        "taken": 34380,
+        "cw": 0,
+        "wards": "5 / 1"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 942",
+        "op": 5.9,
+        "opr": "ACE",
+        "dmg": 33005,
+        "taken": 36805,
+        "cw": 1,
+        "wards": "7 / 5"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 4",
+        "op": 2.7,
+        "opr": "10th",
+        "dmg": 19255,
+        "taken": 20489,
+        "cw": 0,
+        "wards": "11 / 0"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 4,
+        "opr": "9th",
+        "dmg": 19254,
+        "taken": 20739,
+        "cw": 1,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 4.4,
+        "opr": "7th",
+        "dmg": 6519,
+        "taken": 14959,
+        "cw": 4,
+        "wards": "19 / 5"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Malko the Tree",
+        "h": "/lol/summoners/na/Malko%20the%20Tree-NA1",
+        "t": "Platinum 4",
+        "op": 4.5,
+        "opr": "6th",
+        "dmg": 21260,
+        "taken": 24367,
+        "cw": 0,
+        "wards": "11 / 0"
+       },
+       {
+        "n": "Micro",
+        "h": "/lol/summoners/na/Micro-2217",
+        "t": "Diamond 2",
+        "op": 5.5,
+        "opr": "5th",
+        "dmg": 21214,
+        "taken": 30800,
+        "cw": 1,
+        "wards": "0 / 5"
+       },
+       {
+        "n": "Kishou Arima",
+        "h": "/lol/summoners/na/Kishou%20Arima-noah",
+        "t": "Emerald 4",
+        "op": 6,
+        "opr": "3rd",
+        "dmg": 26867,
+        "taken": 26500,
+        "cw": 1,
+        "wards": "12 / 1"
+       },
+       {
+        "n": "abusive insomnia",
+        "h": "/lol/summoners/na/abusive%20insomnia-NA1",
+        "t": "Diamond 4",
+        "op": 7,
+        "opr": "2nd",
+        "dmg": 33026,
+        "taken": 30589,
+        "cw": 3,
+        "wards": "11 / 3"
+       },
+       {
+        "n": "daifuku",
+        "h": "/lol/summoners/na/daifuku-roll",
+        "t": "Platinum 3",
+        "op": 7.3,
+        "opr": "MVP",
+        "dmg": 8847,
+        "taken": 17737,
+        "cw": 8,
+        "wards": "28 / 7"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 2,
+      "Tower": 2,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 1,
+      "Dragon": 4,
+      "Rift Herald": 0,
+      "Void Grub": 1,
+      "Tower": 8,
+      "Inhibitor": 2
+     }
+    ]
+   },
+   "firstSeen": 1796523817641,
+   "shot": "g_3a1f1448a1.jpg",
+   "roast": "10 deaths. The enemy team should be paying 10 cents in rent for living in this player's jungle."
   }
  },
  "tz": "America/Toronto"
