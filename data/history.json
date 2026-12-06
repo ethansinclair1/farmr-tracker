@@ -51186,6 +51186,142 @@
    "roast": "11/0/16 deathless on Skarner. Annoyingly clean. Screenshot it, it won't happen again.",
    "shot": "g_779c21adad.jpg",
    "firstSeen": 1796526013793
+  },
+  "Arena|12/6/2026, 12:15 PM|Kayle|25m 30s": {
+   "id": "Arena|12/6/2026, 12:15 PM|Kayle|25m 30s",
+   "queue": "Arena",
+   "date": "12/6/2026, 12:15 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Kayle",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kayle.png"
+   },
+   "level": 18,
+   "duration": "25m 30s",
+   "minutes": 25.5,
+   "k": 8,
+   "d": 9,
+   "a": 17,
+   "kda": "2.78",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "",
+   "lp": null,
+   "items": [
+    {
+     "n": "Berserker's Greaves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223006.png"
+    },
+    {
+     "n": "Hexbolt Companion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/443081.png"
+    },
+    {
+     "n": "Nashor's Tooth",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223115.png"
+    },
+    {
+     "n": "Fulmination",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/443055.png"
+    },
+    {
+     "n": "Reaper's Toll",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/443090.png"
+    },
+    {
+     "n": "Guinsoo's Rageblade",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/223124.png"
+    },
+    {
+     "n": "Arcane Sweeper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3348.png"
+    }
+   ],
+   "spells": [],
+   "runes": [],
+   "players": [
+    {
+     "n": "Login27",
+     "h": "/lol/summoners/na/Login27-1234",
+     "c": "Annie",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Annie.png"
+    },
+    {
+     "n": "Baked Snake",
+     "h": "/lol/summoners/na/Baked%20Snake-NA1",
+     "c": "Vayne",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Vayne.png"
+    },
+    {
+     "n": "Mofegren",
+     "h": "/lol/summoners/na/Mofegren-NA1",
+     "c": "Heimerdinger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Heimerdinger.png"
+    },
+    {
+     "n": "k1ae",
+     "h": "/lol/summoners/na/k1ae-5634",
+     "c": "Fiora",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Fiora.png"
+    },
+    {
+     "n": "RoiHeenokk",
+     "h": "/lol/summoners/na/RoiHeenokk-NA1",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yone.png"
+    },
+    {
+     "n": "KC 9z",
+     "h": "/lol/summoners/na/KC%209z-KCB",
+     "c": "Elise",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Elise.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Xayah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Xayah.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Gnar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Gnar.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Kayle",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kayle.png"
+    },
+    {
+     "n": "Verity",
+     "h": "/lol/summoners/na/Verity-NA1",
+     "c": "Olaf",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Olaf.png"
+    },
+    {
+     "n": "Bee Nasty",
+     "h": "/lol/summoners/na/Bee%20Nasty-NA1",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Jinx.png"
+    },
+    {
+     "n": "TTViWin",
+     "h": "/lol/summoners/na/TTViWin-NA1",
+     "c": "Tristana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Tristana.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1796577300000,
+   "detail": null,
+   "firstSeen": 1796577469738,
+   "shot": "g_d7cc0b3269.jpg"
   }
  },
  "tz": "America/Toronto"
