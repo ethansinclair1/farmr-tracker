@@ -1,24 +1,24 @@
 {
- "sig": "7e4402f2bf",
+ "sig": "a20a47cbae",
  "report": {
-  "roast": "1W 1L, -31 LP. Bleeding LP like it's a hobby.",
+  "roast": "0W 1L, -31 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
-   "Buy control wards - 0.5 a game is nothing.",
-   "Track objective timers and set up vision a minute early.",
+   "Stop dying - 9.0 deaths a game. Ward before face-checking.",
+   "Farm more: 6.1 CS/min. Clear camps between fights.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 0,
   "losses": 1,
-  "k": 2,
-  "d": 1.5,
-  "a": 9,
-  "kda": 7.333333333333333,
-  "csm": 7.636363636363637,
-  "kp": 59,
+  "k": 9,
+  "d": 9,
+  "a": 29,
+  "kda": 4.222222222222222,
+  "csm": 6.1329187718616405,
+  "kp": 68,
   "lpNet": -31,
   "ints": 0,
-  "games": 2
+  "games": 1
  },
  "v": 3
 }
