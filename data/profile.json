@@ -1,9 +1,9 @@
 {
  "solo": {
   "tier": "Master",
-  "lp": 911,
+  "lp": 942,
   "wins": 245,
-  "losses": 207
+  "losses": 206
  },
  "flex": {
   "tier": "Emerald 4",
@@ -11,9 +11,9 @@
   "wins": 37,
   "losses": 27
  },
- "ladderRank": "2,258",
- "ladderPct": "0.1322",
+ "ladderRank": "2,131",
+ "ladderPct": "0.1248",
  "icon": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon2076.jpg",
  "level": "95",
- "scrapedAt": "2026-12-07T00:06:07.669Z"
+ "scrapedAt": "2026-12-07T00:14:09.015Z"
 }
