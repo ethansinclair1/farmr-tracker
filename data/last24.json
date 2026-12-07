@@ -1,24 +1,24 @@
 {
- "sig": "0e9df444f6",
+ "sig": "0bc49c1c2c",
  "report": {
-  "roast": "1W 1L, -2 LP. Bleeding LP like it's a hobby.",
+  "roast": "2W 1L, +27 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
   "fixes": [
-   "Stop dying - 5.0 deaths a game. Ward before face-checking.",
-   "Buy control wards - 1.0 a game is nothing.",
+   "Buy control wards - 0.7 a game is nothing.",
+   "Farm more: 6.8 CS/min. Clear camps between fights.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
-  "k": 8,
-  "d": 5,
-  "a": 16,
-  "kda": 4.8,
-  "csm": 7.028717657094115,
-  "kp": 63.5,
-  "lpNet": -2,
+  "k": 6.333333333333333,
+  "d": 4.333333333333333,
+  "a": 14.666666666666666,
+  "kda": 4.846153846153847,
+  "csm": 6.836795252225519,
+  "kp": 56.666666666666664,
+  "lpNet": 27,
   "ints": 0,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }
