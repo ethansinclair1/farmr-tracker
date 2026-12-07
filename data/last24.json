@@ -1,24 +1,24 @@
 {
- "sig": "a20a47cbae",
+ "sig": "0e9df444f6",
  "report": {
-  "roast": "0W 1L, -31 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "1W 1L, -2 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Stop dying - 9.0 deaths a game. Ward before face-checking.",
-   "Farm more: 6.1 CS/min. Clear camps between fights.",
+   "Stop dying - 5.0 deaths a game. Ward before face-checking.",
+   "Buy control wards - 1.0 a game is nothing.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 0,
+  "wins": 1,
   "losses": 1,
-  "k": 9,
-  "d": 9,
-  "a": 29,
-  "kda": 4.222222222222222,
-  "csm": 6.1329187718616405,
-  "kp": 68,
-  "lpNet": -31,
+  "k": 8,
+  "d": 5,
+  "a": 16,
+  "kda": 4.8,
+  "csm": 7.028717657094115,
+  "kp": 63.5,
+  "lpNet": -2,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
