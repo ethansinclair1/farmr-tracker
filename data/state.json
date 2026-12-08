@@ -1,12 +1,12 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "9e87afd770",
+ "sig": "02b39d65d0",
  "rank": {
   "solo": {
    "tier": "Master",
-   "lp": 1027,
-   "wins": 249,
+   "lp": 1056,
+   "wins": 250,
    "losses": 207
   },
   "flex": {
@@ -17,7 +17,7 @@
   }
  },
  "pendingLp": {
-  "solo": "Ranked Solo/Duo|12/8/2026, 3:52 PM|Sion|26m 59s",
+  "solo": null,
   "flex": null
  }
 }

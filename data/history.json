@@ -44108,7 +44108,7 @@
     31
    ],
    "avgTier": "Master 1,014",
-   "lp": null,
+   "lp": 29,
    "items": [
     {
      "n": "Unending Despair",
@@ -44371,9 +44371,10 @@
      }
     ]
    },
-   "firstSeen": 1796763420715,
+   "roast": "10/2/14 on Sion, 56% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_8929c8f565.jpg",
-   "roast": "10/2/14 on Sion, 56% KP. Decent, but the team did half the work. Don't let it go to your head."
+   "firstSeen": 1796763420715,
+   "lpCalc": true
   }
  },
  "tz": "America/Toronto"
