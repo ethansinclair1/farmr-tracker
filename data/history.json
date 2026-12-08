@@ -44081,6 +44081,300 @@
    "roast": "10/2/14 on Sion, 56% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_8929c8f565.jpg",
    "firstSeen": 1796763420715
+  },
+  "Ranked Solo/Duo|12/8/2026, 4:29 PM|Hecarim|22m 58s": {
+   "id": "Ranked Solo/Duo|12/8/2026, 4:29 PM|Hecarim|22m 58s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/8/2026, 4:29 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Hecarim.png"
+   },
+   "level": 16,
+   "duration": "22m 58s",
+   "minutes": 22.966666666666665,
+   "k": 14,
+   "d": 1,
+   "a": 10,
+   "kda": "24.00",
+   "kp": 67,
+   "cs": 223,
+   "csm": 9.7,
+   "laning": [
+    72,
+    28
+   ],
+   "avgTier": "Master 812",
+   "lp": 30,
+   "items": [
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/2517.png"
+    },
+    {
+     "n": "Gluttonous Greaves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3008.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6333.png"
+    },
+    {
+     "n": "Serpent's Fang",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6695.png"
+    },
+    {
+     "n": "Long Sword",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1036.png"
+    },
+    {
+     "n": "Long Sword",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1036.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "spiritbr8ker",
+     "h": "/lol/summoners/na/spiritbr8ker-NA1",
+     "c": "Volibear",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Volibear.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Hecarim.png"
+    },
+    {
+     "n": "ivantill",
+     "h": "/lol/summoners/na/ivantill-mae",
+     "c": "Swain",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Swain.png"
+    },
+    {
+     "n": "moka",
+     "h": "/lol/summoners/na/moka-NA11",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Jhin.png"
+    },
+    {
+     "n": "P\nMUSTACHEmanFIGHT",
+     "h": "/lol/summoners/na/MUSTACHEmanFIGHT-FIGHT",
+     "c": "Soraka",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Soraka.png"
+    },
+    {
+     "n": "Tian",
+     "h": "/lol/summoners/na/Tian-ill",
+     "c": "Riven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Riven.png"
+    },
+    {
+     "n": "Blackberry",
+     "h": "/lol/summoners/na/Blackberry-NA1",
+     "c": "Lillia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Lillia.png"
+    },
+    {
+     "n": "Curas",
+     "h": "/lol/summoners/na/Curas-xdd",
+     "c": "Xerath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Xerath.png"
+    },
+    {
+     "n": "Dragon longsword",
+     "h": "/lol/summoners/na/Dragon%20longsword-2621",
+     "c": "Tristana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Tristana.png"
+    },
+    {
+     "n": "WarriorOfChrist2",
+     "h": "/lol/summoners/na/WarriorOfChrist2-Lord",
+     "c": "Tahm Kench",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/TahmKench.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1796765340000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "spiritbr8ker",
+        "h": "/lol/summoners/na/spiritbr8ker-NA1",
+        "t": "Master 532",
+        "op": 5.5,
+        "opr": "5th",
+        "dmg": 14740,
+        "taken": 20469,
+        "cw": 0,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,056",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 25227,
+        "taken": 26501,
+        "cw": 0,
+        "wards": "1 / 2"
+       },
+       {
+        "n": "ivantill",
+        "h": "/lol/summoners/na/ivantill-mae",
+        "t": "Master 1,118",
+        "op": 8.5,
+        "opr": "4th",
+        "dmg": 20697,
+        "taken": 17906,
+        "cw": 0,
+        "wards": "7 / 1"
+       },
+       {
+        "n": "moka",
+        "h": "/lol/summoners/na/moka-NA11",
+        "t": "Master 882",
+        "op": 9.8,
+        "opr": "3rd",
+        "dmg": 17646,
+        "taken": 18542,
+        "cw": 0,
+        "wards": "6 / 0"
+       },
+       {
+        "n": "MUSTACHEmanFIGHT",
+        "h": "/lol/summoners/na/MUSTACHEmanFIGHT-FIGHT",
+        "t": "Master 270",
+        "op": 10,
+        "opr": "2nd",
+        "dmg": 11376,
+        "taken": 17312,
+        "cw": 3,
+        "wards": "26 / 11"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Tian",
+        "h": "/lol/summoners/na/Tian-ill",
+        "t": "Master 867",
+        "op": 4.5,
+        "opr": "ACE",
+        "dmg": 17351,
+        "taken": 16890,
+        "cw": 0,
+        "wards": "5 / 2"
+       },
+       {
+        "n": "Blackberry",
+        "h": "/lol/summoners/na/Blackberry-NA1",
+        "t": "Master 472",
+        "op": 2.1,
+        "opr": "10th",
+        "dmg": 15118,
+        "taken": 28089,
+        "cw": 0,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "Curas",
+        "h": "/lol/summoners/na/Curas-xdd",
+        "t": "Master 1,094",
+        "op": 2.5,
+        "opr": "7th",
+        "dmg": 20402,
+        "taken": 18686,
+        "cw": 0,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "Dragon longsword",
+        "h": "/lol/summoners/na/Dragon%20longsword-2621",
+        "t": "Master 416",
+        "op": 2.4,
+        "opr": "8th",
+        "dmg": 8547,
+        "taken": 12695,
+        "cw": 2,
+        "wards": "9 / 3"
+       },
+       {
+        "n": "WarriorOfChrist2",
+        "h": "/lol/summoners/na/WarriorOfChrist2-Lord",
+        "t": "Grandmaster 1,413",
+        "op": 2.1,
+        "opr": "9th",
+        "dmg": 12599,
+        "taken": 28916,
+        "cw": 6,
+        "wards": "34 / 2"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 2,
+      "Tower": 7,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 0,
+      "Dragon": 1,
+      "Rift Herald": 0,
+      "Void Grub": 1,
+      "Tower": 1,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1796765612844,
+   "shot": "g_dd86faa43f.jpg",
+   "lpCalc": true,
+   "roast": "14/1/10 on Hecarim, 67% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
