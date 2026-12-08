@@ -1,24 +1,24 @@
 {
- "sig": "cf72609906",
+ "sig": "5abc4ae2fa",
  "report": {
-  "roast": "4W 1L, +85 LP. Even a broken clock wins sometimes - don't get used to it.",
+  "roast": "1W 0L, +0 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Buy control wards - 0.6 a game is nothing.",
+   "Buy control wards - 0.0 a game is nothing.",
    "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 4,
-  "losses": 1,
-  "k": 7,
-  "d": 3.2,
-  "a": 13,
-  "kda": 6.25,
-  "csm": 7.43350107836089,
-  "kp": 57.4,
-  "lpNet": 85,
+  "wins": 1,
+  "losses": 0,
+  "k": 10,
+  "d": 2,
+  "a": 14,
+  "kda": 12,
+  "csm": 7.967881408276714,
+  "kp": 56,
+  "lpNet": 0,
   "ints": 0,
-  "games": 5
+  "games": 1
  },
  "v": 3
 }
