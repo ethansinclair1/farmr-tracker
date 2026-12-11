@@ -35850,8 +35850,144 @@
    "team": 1,
    "ts": 1797019560000,
    "detail": null,
-   "firstSeen": 1797019965608,
-   "shot": "g_b6713d77c2.jpg"
+   "shot": "g_b6713d77c2.jpg",
+   "firstSeen": 1797019965608
+  },
+  "Arena|12/11/2026, 3:29 PM|Kayn|20m 55s": {
+   "id": "Arena|12/11/2026, 3:29 PM|Kayn|20m 55s",
+   "queue": "Arena",
+   "date": "12/11/2026, 3:29 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Kayn",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kayn.png"
+   },
+   "level": 16,
+   "duration": "20m 55s",
+   "minutes": 20.916666666666668,
+   "k": 8,
+   "d": 8,
+   "a": 8,
+   "kda": "2.00",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "",
+   "lp": null,
+   "items": [
+    {
+     "n": "Gluttonous Greaves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223008.png"
+    },
+    {
+     "n": "Youmuu's Ghostblade",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223142.png"
+    },
+    {
+     "n": "Voltaic Cyclosword",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/226699.png"
+    },
+    {
+     "n": "Regicide",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/447115.png"
+    },
+    {
+     "n": "Axiom Arc",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/226696.png"
+    },
+    {
+     "n": "Decapitator",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/447107.png"
+    },
+    {
+     "n": "Arcane Sweeper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3348.png"
+    }
+   ],
+   "spells": [],
+   "runes": [],
+   "players": [
+    {
+     "n": "BaoLong",
+     "h": "/lol/summoners/na/BaoLong-Lips",
+     "c": "Tahm Kench",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TahmKench.png"
+    },
+    {
+     "n": "GodlyV",
+     "h": "/lol/summoners/na/GodlyV-0007",
+     "c": "Ryze",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ryze.png"
+    },
+    {
+     "n": "24 Oct Whitelist",
+     "h": "/lol/summoners/na/24%20Oct%20Whitelist-LAILA",
+     "c": "Rek'Sai",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/RekSai.png"
+    },
+    {
+     "n": "Chandÿ",
+     "h": "/lol/summoners/na/Chand%C3%BF-NA1",
+     "c": "Rammus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rammus.png"
+    },
+    {
+     "n": "Barreł",
+     "h": "/lol/summoners/na/Barre%C5%82-NA1",
+     "c": "Gnar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Gnar.png"
+    },
+    {
+     "n": "Penguino",
+     "h": "/lol/summoners/na/Penguino-KRILL",
+     "c": "Elise",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Elise.png"
+    },
+    {
+     "n": "Multicast",
+     "h": "/lol/summoners/na/Multicast-NA1",
+     "c": "Kha'Zix",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Khazix.png"
+    },
+    {
+     "n": "blackjack3c",
+     "h": "/lol/summoners/na/blackjack3c-NA1",
+     "c": "Ezreal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ezreal.png"
+    },
+    {
+     "n": "Revopop",
+     "h": "/lol/summoners/na/Revopop-NA1",
+     "c": "Zaahen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zaahen.png"
+    },
+    {
+     "n": "pakmaster999",
+     "h": "/lol/summoners/na/pakmaster999-NA1",
+     "c": "Bel'Veth",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Belveth.png"
+    },
+    {
+     "n": "Soulhealer Bard",
+     "h": "/lol/summoners/na/Soulhealer%20Bard-NA1",
+     "c": "Heimerdinger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Heimerdinger.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Kayn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kayn.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1797020940000,
+   "detail": null,
+   "firstSeen": 1797021167377,
+   "shot": "g_7b7f9a7634.jpg"
   }
  },
  "tz": "America/Toronto"
