@@ -35986,8 +35986,301 @@
    "team": 1,
    "ts": 1797020940000,
    "detail": null,
-   "firstSeen": 1797021167377,
-   "shot": "g_7b7f9a7634.jpg"
+   "shot": "g_7b7f9a7634.jpg",
+   "firstSeen": 1797021167377
+  },
+  "Ranked Solo/Duo|12/11/2026, 3:59 PM|Sylas|22m 04s": {
+   "id": "Ranked Solo/Duo|12/11/2026, 3:59 PM|Sylas|22m 04s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/11/2026, 3:59 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Sylas",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+   },
+   "level": 15,
+   "duration": "22m 04s",
+   "minutes": 22.066666666666666,
+   "k": 13,
+   "d": 0,
+   "a": 6,
+   "kda": "",
+   "kp": 49,
+   "cs": 199,
+   "csm": 9,
+   "laning": [
+    72,
+    28
+   ],
+   "avgTier": "Master 892",
+   "lp": null,
+   "items": [
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4633.png"
+    },
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3152.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3157.png"
+    },
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1082.png"
+    },
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    },
+    {
+     "n": "Needlessly Large Rod",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1058.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "gwoon",
+     "h": "/lol/summoners/na/gwoon-hello",
+     "c": "Fiora",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Fiora.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "icflr",
+     "h": "/lol/summoners/na/icflr-NA1",
+     "c": "Riven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Riven.png"
+    },
+    {
+     "n": "Anne Clank",
+     "h": "/lol/summoners/na/Anne%20Clank-Attic",
+     "c": "Zeri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zeri.png"
+    },
+    {
+     "n": "ZombieOrange",
+     "h": "/lol/summoners/na/ZombieOrange-Lemon",
+     "c": "Nami",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nami.png"
+    },
+    {
+     "n": "Brandoinks",
+     "h": "/lol/summoners/na/Brandoinks-JOKO",
+     "c": "Kog'Maw",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/KogMaw.png"
+    },
+    {
+     "n": "tjuan",
+     "h": "/lol/summoners/na/tjuan-vdh",
+     "c": "Zyra",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zyra.png"
+    },
+    {
+     "n": "OOFAFA",
+     "h": "/lol/summoners/na/OOFAFA-8958",
+     "c": "Nasus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nasus.png"
+    },
+    {
+     "n": "Mr Papaya",
+     "h": "/lol/summoners/na/Mr%20Papaya-1561",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jinx.png"
+    },
+    {
+     "n": "pincot",
+     "h": "/lol/summoners/na/pincot-vyn",
+     "c": "Blitzcrank",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Blitzcrank.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797022740000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "gwoon",
+        "h": "/lol/summoners/na/gwoon-hello",
+        "t": "Master 569",
+        "op": 5.8,
+        "opr": "5th",
+        "dmg": 11218,
+        "taken": 18986,
+        "cw": 0,
+        "wards": "4 / 3"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,085",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 22377,
+        "taken": 25342,
+        "cw": 0,
+        "wards": "0 / 1"
+       },
+       {
+        "n": "icflr",
+        "h": "/lol/summoners/na/icflr-NA1",
+        "t": "Master 1,229",
+        "op": 8.2,
+        "opr": "4th",
+        "dmg": 21557,
+        "taken": 22010,
+        "cw": 0,
+        "wards": "6 / 0"
+       },
+       {
+        "n": "Anne Clank",
+        "h": "/lol/summoners/na/Anne%20Clank-Attic",
+        "t": "Master 844",
+        "op": 9.2,
+        "opr": "2nd",
+        "dmg": 23957,
+        "taken": 16371,
+        "cw": 0,
+        "wards": "3 / 4"
+       },
+       {
+        "n": "ZombieOrange",
+        "h": "/lol/summoners/na/ZombieOrange-Lemon",
+        "t": "Master 674",
+        "op": 8.8,
+        "opr": "3rd",
+        "dmg": 4209,
+        "taken": 8099,
+        "cw": 15,
+        "wards": "38 / 6"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Brandoinks",
+        "h": "/lol/summoners/na/Brandoinks-JOKO",
+        "t": "Master 567",
+        "op": 4.2,
+        "opr": "ACE",
+        "dmg": 16166,
+        "taken": 16623,
+        "cw": 0,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "tjuan",
+        "h": "/lol/summoners/na/tjuan-vdh",
+        "t": "Master 834",
+        "op": 3.6,
+        "opr": "7th",
+        "dmg": 17336,
+        "taken": 17690,
+        "cw": 0,
+        "wards": "4 / 4"
+       },
+       {
+        "n": "OOFAFA",
+        "h": "/lol/summoners/na/OOFAFA-8958",
+        "t": "Master 964",
+        "op": 2.2,
+        "opr": "10th",
+        "dmg": 11524,
+        "taken": 29956,
+        "cw": 0,
+        "wards": "5 / 0"
+       },
+       {
+        "n": "Mr Papaya",
+        "h": "/lol/summoners/na/Mr%20Papaya-1561",
+        "t": "Master 1,182",
+        "op": 2.6,
+        "opr": "9th",
+        "dmg": 12460,
+        "taken": 14962,
+        "cw": 0,
+        "wards": "3 / 2"
+       },
+       {
+        "n": "pincot",
+        "h": "/lol/summoners/na/pincot-vyn",
+        "t": "Master 970",
+        "op": 2.9,
+        "opr": "8th",
+        "dmg": 3987,
+        "taken": 17588,
+        "cw": 14,
+        "wards": "23 / 1"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 10,
+      "Inhibitor": 2
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 0,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1797022902683,
+   "shot": "g_ff057de09f.jpg",
+   "roast": "13/0/6 deathless on Sylas. Annoyingly clean. Screenshot it, it won't happen again."
   }
  },
  "tz": "America/Toronto"
