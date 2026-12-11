@@ -1,24 +1,24 @@
 {
- "sig": "66562ed284",
+ "sig": "241f8bbff7",
  "report": {
-  "roast": "1W 0L, +0 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
+  "roast": "2W 0L, +87 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
   "fixes": [
-   "Low kill participation (49%). Stop farming while your team fights.",
-   "Buy control wards - 0.0 a game is nothing.",
+   "Low kill participation (54%). Stop farming while your team fights.",
+   "Buy control wards - 0.5 a game is nothing.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 0,
-  "k": 13,
-  "d": 0,
-  "a": 6,
-  "kda": 19,
-  "csm": 9.018126888217523,
-  "kp": 49,
-  "lpNet": 0,
+  "k": 11.5,
+  "d": 1.5,
+  "a": 9.5,
+  "kda": 14,
+  "csm": 8.89364303178484,
+  "kp": 54,
+  "lpNet": 87,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
