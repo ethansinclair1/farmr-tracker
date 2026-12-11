@@ -1,7 +1,7 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "28e27257f1",
+ "sig": "f49ae59ca2",
  "rank": {
   "solo": {
    "tier": "Master",
@@ -17,7 +17,7 @@
   }
  },
  "pendingLp": {
-  "solo": "Ranked Solo/Duo|12/11/2026, 3:59 PM|Sylas|22m 04s",
+  "solo": null,
   "flex": null
  }
 }

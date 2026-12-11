@@ -36015,7 +36015,7 @@
     28
    ],
    "avgTier": "Master 892",
-   "lp": null,
+   "lp": 29,
    "items": [
     {
      "n": "Riftmaker",
@@ -36278,9 +36278,9 @@
      }
     ]
    },
-   "firstSeen": 1797022902683,
+   "roast": "13/0/6 deathless on Sylas. Annoyingly clean. Screenshot it, it won't happen again.",
    "shot": "g_ff057de09f.jpg",
-   "roast": "13/0/6 deathless on Sylas. Annoyingly clean. Screenshot it, it won't happen again."
+   "firstSeen": 1797022902683
   }
  },
  "tz": "America/Toronto"
