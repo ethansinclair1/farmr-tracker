@@ -36864,10 +36864,303 @@
      }
     ]
    },
-   "firstSeen": 1797028981616,
+   "roast": "A 6/3/4 loss on Skarner. Useless. The LP doesn't care about effort and neither do we.",
    "shot": "g_d74f2126d3.jpg",
+   "firstSeen": 1797028981616
+  },
+  "Ranked Solo/Duo|12/11/2026, 6:31 PM|Sylas|30m 48s": {
+   "id": "Ranked Solo/Duo|12/11/2026, 6:31 PM|Sylas|30m 48s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/11/2026, 6:31 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Sylas",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+   },
+   "level": 17,
+   "duration": "30m 48s",
+   "minutes": 30.8,
+   "k": 10,
+   "d": 2,
+   "a": 16,
+   "kda": "13.00",
+   "kp": 63,
+   "cs": 228,
+   "csm": 7.4,
+   "laning": [
+    63,
+    37
+   ],
+   "avgTier": "Master 1,227",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    },
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3152.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3157.png"
+    },
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1082.png"
+    },
+    {
+     "n": "Shadowflame",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4645.png"
+    },
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4633.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "NEED NOOSE NOW",
+     "h": "/lol/summoners/na/NEED%20NOOSE%20NOW-NA1",
+     "c": "Zyra",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zyra.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "Reppy",
+     "h": "/lol/summoners/na/Reppy-nyami",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yone.png"
+    },
+    {
+     "n": "ILUMINAUGHTY666",
+     "h": "/lol/summoners/na/ILUMINAUGHTY666-NA1",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "WarlordWragon24",
+     "h": "/lol/summoners/na/WarlordWragon24-CRAZY",
+     "c": "Nautilus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nautilus.png"
+    },
+    {
+     "n": "WiiWaterMelon",
+     "h": "/lol/summoners/na/WiiWaterMelon-NA1",
+     "c": "Vladimir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vladimir.png"
+    },
+    {
+     "n": "Derty",
+     "h": "/lol/summoners/na/Derty-NA1",
+     "c": "Jarvan IV",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/JarvanIV.png"
+    },
+    {
+     "n": "Tobias Fate",
+     "h": "/lol/summoners/na/Tobias%20Fate-Fate",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malphite.png"
+    },
+    {
+     "n": "Happy lop",
+     "h": "/lol/summoners/na/Happy%20lop-lop",
+     "c": "Caitlyn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Caitlyn.png"
+    },
+    {
+     "n": "J4NNA",
+     "h": "/lol/summoners/na/J4NNA-NA1",
+     "c": "Bard",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Bard.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797031860000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "NEED NOOSE NOW",
+        "h": "/lol/summoners/na/NEED%20NOOSE%20NOW-NA1",
+        "t": "Master 964",
+        "op": 6.3,
+        "opr": "4th",
+        "dmg": 27748,
+        "taken": 13331,
+        "cw": 0,
+        "wards": "11 / 5"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,112",
+        "op": 8.4,
+        "opr": "MVP",
+        "dmg": 26356,
+        "taken": 36800,
+        "cw": 1,
+        "wards": "1 / 4"
+       },
+       {
+        "n": "Reppy",
+        "h": "/lol/summoners/na/Reppy-nyami",
+        "t": "Grandmaster 1,815",
+        "op": 6.4,
+        "opr": "3rd",
+        "dmg": 35373,
+        "taken": 35061,
+        "cw": 2,
+        "wards": "10 / 2"
+       },
+       {
+        "n": "ILUMINAUGHTY666",
+        "h": "/lol/summoners/na/ILUMINAUGHTY666-NA1",
+        "t": "Master 988",
+        "op": 8.3,
+        "opr": "2nd",
+        "dmg": 32408,
+        "taken": 16560,
+        "cw": 4,
+        "wards": "9 / 3"
+       },
+       {
+        "n": "WarlordWragon24",
+        "h": "/lol/summoners/na/WarlordWragon24-CRAZY",
+        "t": "Grandmaster 1,440",
+        "op": 5.5,
+        "opr": "5th",
+        "dmg": 9404,
+        "taken": 28527,
+        "cw": 7,
+        "wards": "28 / 11"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "WiiWaterMelon",
+        "h": "/lol/summoners/na/WiiWaterMelon-NA1",
+        "t": "Grandmaster 1,405",
+        "op": 2,
+        "opr": "9th",
+        "dmg": 22501,
+        "taken": 41308,
+        "cw": 0,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "Derty",
+        "h": "/lol/summoners/na/Derty-NA1",
+        "t": "Master 876",
+        "op": 3,
+        "opr": "8th",
+        "dmg": 14288,
+        "taken": 20761,
+        "cw": 0,
+        "wards": "1 / 8"
+       },
+       {
+        "n": "Tobias Fate",
+        "h": "/lol/summoners/na/Tobias%20Fate-Fate",
+        "t": "Master 1,232",
+        "op": 4.5,
+        "opr": "ACE",
+        "dmg": 22664,
+        "taken": 22234,
+        "cw": 4,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "Happy lop",
+        "h": "/lol/summoners/na/Happy%20lop-lop",
+        "t": "Master 1,108",
+        "op": 3.2,
+        "opr": "7th",
+        "dmg": 26348,
+        "taken": 22957,
+        "cw": 3,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "J4NNA",
+        "h": "/lol/summoners/na/J4NNA-NA1",
+        "t": "Master 1,331",
+        "op": 0.5,
+        "opr": "10th",
+        "dmg": 9379,
+        "taken": 38392,
+        "cw": 7,
+        "wards": "24 / 11"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 4,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 9,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 1,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 1,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1797032155079,
+   "shot": "g_3c81bf470a.jpg",
    "lpCalc": true,
-   "roast": "A 6/3/4 loss on Skarner. Useless. The LP doesn't care about effort and neither do we."
+   "roast": "10/2/16 on Sylas, 63% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
