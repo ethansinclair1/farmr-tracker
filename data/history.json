@@ -1,444 +1,5 @@
 {
  "games": {
-  "Normal|11/11/2026, 10:25 PM|Qiyana|34m 22s": {
-   "id": "Normal|11/11/2026, 10:25 PM|Qiyana|34m 22s",
-   "queue": "Normal",
-   "date": "11/11/2026, 10:25 PM",
-   "result": "Victory",
-   "win": true,
-   "remake": false,
-   "champ": {
-    "n": "Qiyana",
-    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Qiyana.png"
-   },
-   "level": 18,
-   "duration": "34m 22s",
-   "minutes": 34.36666666666667,
-   "k": 8,
-   "d": 10,
-   "a": 21,
-   "kda": "2.90",
-   "kp": 71,
-   "cs": 232,
-   "csm": 6.8,
-   "laning": [
-    52,
-    48
-   ],
-   "avgTier": "Emerald 1",
-   "lp": null,
-   "items": [
-    {
-     "n": "Bastionbreaker",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/2520.png"
-    },
-    {
-     "n": "Voltaic Cyclosword",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/6699.png"
-    },
-    {
-     "n": "Serylda's Grudge",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/6694.png"
-    },
-    {
-     "n": "Serpent's Fang",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/6695.png"
-    },
-    {
-     "n": "Ionian Boots of Lucidity",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3158.png"
-    },
-    {
-     "n": "Edge of Night",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3814.png"
-    },
-    {
-     "n": "Stealth Ward",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3340.png"
-    },
-    {
-     "n": "Jungle Quest Reward",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/1209.png"
-    }
-   ],
-   "spells": [
-    {
-     "n": "Smite",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/spell/SummonerSmite.png"
-    },
-    {
-     "n": "Flash",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/spell/SummonerFlash.png"
-    }
-   ],
-   "runes": [
-    {
-     "n": "First Strike",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/perk/8369.png"
-    },
-    {
-     "n": "Domination",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/perkStyle/8100.png"
-    }
-   ],
-   "players": [
-    {
-     "n": "bbronzebear",
-     "h": "/lol/summoners/na/bbronzebear-grr",
-     "c": "Olaf",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Olaf.png"
-    },
-    {
-     "n": "FullClearDeluxe",
-     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
-     "c": "Qiyana",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Qiyana.png"
-    },
-    {
-     "n": "Shade",
-     "h": "/lol/summoners/na/Shade-4pek",
-     "c": "Irelia",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Irelia.png"
-    },
-    {
-     "n": "shark bby",
-     "h": "/lol/summoners/na/shark%20bby-0816",
-     "c": "Jhin",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Jhin.png"
-    },
-    {
-     "n": "Sleepyyvoice",
-     "h": "/lol/summoners/na/Sleepyyvoice-212",
-     "c": "Swain",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Swain.png"
-    },
-    {
-     "n": "Khoa",
-     "h": "/lol/summoners/na/Khoa-boom",
-     "c": "Cho'Gath",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Chogath.png"
-    },
-    {
-     "n": "Bolbi",
-     "h": "/lol/summoners/na/Bolbi-7542",
-     "c": "Amumu",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Amumu.png"
-    },
-    {
-     "n": "Michael B Jordan",
-     "h": "/lol/summoners/na/Michael%20B%20Jordan-CN1",
-     "c": "Viktor",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Viktor.png"
-    },
-    {
-     "n": "Stephen Curry",
-     "h": "/lol/summoners/na/Stephen%20Curry-LePoo",
-     "c": "Kai'Sa",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Kaisa.png"
-    },
-    {
-     "n": "Shiraiyuki",
-     "h": "/lol/summoners/na/Shiraiyuki-001",
-     "c": "Sylas",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Sylas.png"
-    }
-   ],
-   "team": 0,
-   "ts": 1794453900000,
-   "detail": null,
-   "shot": "g_aa633b636d.jpg",
-   "firstSeen": 1794454107749
-  },
-  "Normal|11/11/2026, 11:16 PM|Taliyah|45m 52s": {
-   "id": "Normal|11/11/2026, 11:16 PM|Taliyah|45m 52s",
-   "queue": "Normal",
-   "date": "11/11/2026, 11:16 PM",
-   "result": "Defeat",
-   "win": false,
-   "remake": false,
-   "champ": {
-    "n": "Taliyah",
-    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Taliyah.png"
-   },
-   "level": 18,
-   "duration": "45m 52s",
-   "minutes": 45.86666666666667,
-   "k": 7,
-   "d": 10,
-   "a": 19,
-   "kda": "2.60",
-   "kp": 55,
-   "cs": 294,
-   "csm": 6.4,
-   "laning": [
-    45,
-    55
-   ],
-   "avgTier": "Emerald 2",
-   "lp": null,
-   "items": [
-    {
-     "n": "Shadowflame",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/4645.png"
-    },
-    {
-     "n": "Luden's Echo",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/6655.png"
-    },
-    {
-     "n": "Zhonya's Hourglass",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3157.png"
-    },
-    {
-     "n": "Banshee's Veil",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3102.png"
-    },
-    {
-     "n": "Rabadon's Deathcap",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3089.png"
-    },
-    {
-     "n": "Sorcerer's Shoes",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3020.png"
-    },
-    {
-     "n": "Oracle Lens",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3364.png"
-    },
-    {
-     "n": "Jungle Quest Reward",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/1209.png"
-    }
-   ],
-   "spells": [
-    {
-     "n": "Smite",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/spell/SummonerSmite.png"
-    },
-    {
-     "n": "Flash",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/spell/SummonerFlash.png"
-    }
-   ],
-   "runes": [
-    {
-     "n": "Dark Harvest",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/perk/8128.png"
-    },
-    {
-     "n": "Precision",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/perkStyle/8000.png"
-    }
-   ],
-   "players": [
-    {
-     "n": "bbronzebear",
-     "h": "/lol/summoners/na/bbronzebear-grr",
-     "c": "Fizz",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Fizz.png"
-    },
-    {
-     "n": "FullClearDeluxe",
-     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
-     "c": "Taliyah",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Taliyah.png"
-    },
-    {
-     "n": "Panvbravo",
-     "h": "/lol/summoners/na/Panvbravo-1209",
-     "c": "Akali",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Akali.png"
-    },
-    {
-     "n": "allUGHver",
-     "h": "/lol/summoners/na/allUGHver-NA1",
-     "c": "Zeri",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Zeri.png"
-    },
-    {
-     "n": "Afrte",
-     "h": "/lol/summoners/na/Afrte-NA1",
-     "c": "Milio",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Milio.png"
-    },
-    {
-     "n": "重金求子",
-     "h": "/lol/summoners/na/%E9%87%8D%E9%87%91%E6%B1%82%E5%AD%90-mom",
-     "c": "Vladimir",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Vladimir.png"
-    },
-    {
-     "n": "DShrimp",
-     "h": "/lol/summoners/na/DShrimp-NA1",
-     "c": "Lillia",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Lillia.png"
-    },
-    {
-     "n": "graigsters",
-     "h": "/lol/summoners/na/graigsters-NA1",
-     "c": "Syndra",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Syndra.png"
-    },
-    {
-     "n": "xShiina Mashirox",
-     "h": "/lol/summoners/na/xShiina%20Mashirox-2258",
-     "c": "Miss Fortune",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/MissFortune.png"
-    },
-    {
-     "n": "Squidwardismydad",
-     "h": "/lol/summoners/na/Squidwardismydad-LIGMA",
-     "c": "Shaco",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Shaco.png"
-    }
-   ],
-   "team": 0,
-   "ts": 1794456960000,
-   "detail": null,
-   "shot": "g_e8ca1c4b1c.jpg",
-   "firstSeen": 1794457276515
-  },
-  "Normal|11/11/2026, 11:40 PM|Rengar|15m 29s": {
-   "id": "Normal|11/11/2026, 11:40 PM|Rengar|15m 29s",
-   "queue": "Normal",
-   "date": "11/11/2026, 11:40 PM",
-   "result": "Defeat",
-   "win": false,
-   "remake": false,
-   "champ": {
-    "n": "Rengar",
-    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Rengar.png"
-   },
-   "level": 9,
-   "duration": "15m 29s",
-   "minutes": 15.483333333333333,
-   "k": 4,
-   "d": 5,
-   "a": 2,
-   "kda": "1.20",
-   "kp": 60,
-   "cs": 101,
-   "csm": 6.5,
-   "laning": [
-    36,
-    64
-   ],
-   "avgTier": "Emerald 3",
-   "lp": null,
-   "items": [
-    {
-     "n": "Doran's Blade",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/1055.png"
-    },
-    {
-     "n": "Tiamat",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3077.png"
-    },
-    {
-     "n": "Umbral Glaive",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3179.png"
-    },
-    {
-     "n": "Glowing Mote",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/2022.png"
-    },
-    {
-     "n": "Stealth Ward",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3340.png"
-    },
-    {
-     "n": "Ionian Boots of Lucidity",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/item/3158.png"
-    }
-   ],
-   "spells": [
-    {
-     "n": "Ignite",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/spell/SummonerDot.png"
-    },
-    {
-     "n": "Flash",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/spell/SummonerFlash.png"
-    }
-   ],
-   "runes": [
-    {
-     "n": "Fleet Footwork",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/perk/8021.png"
-    },
-    {
-     "n": "Domination",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/perkStyle/8100.png"
-    }
-   ],
-   "players": [
-    {
-     "n": "bbronzebear",
-     "h": "/lol/summoners/na/bbronzebear-grr",
-     "c": "Yuumi",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Yuumi.png"
-    },
-    {
-     "n": "Misstitched",
-     "h": "/lol/summoners/na/Misstitched-NA1",
-     "c": "Evelynn",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Evelynn.png"
-    },
-    {
-     "n": "Pharaoh",
-     "h": "/lol/summoners/na/Pharaoh-SIWA",
-     "c": "Zeri",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Zeri.png"
-    },
-    {
-     "n": "FullClearDeluxe",
-     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
-     "c": "Rengar",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Rengar.png"
-    },
-    {
-     "n": "CatSoup",
-     "h": "/lol/summoners/na/CatSoup-soupy",
-     "c": "Seraphine",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Seraphine.png"
-    },
-    {
-     "n": "after rain",
-     "h": "/lol/summoners/na/after%20rain-manta",
-     "c": "Gnar",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Gnar.png"
-    },
-    {
-     "n": "LebrunJaymes",
-     "h": "/lol/summoners/na/LebrunJaymes-3036",
-     "c": "Tryndamere",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Tryndamere.png"
-    },
-    {
-     "n": "Carcinogenic",
-     "h": "/lol/summoners/na/Carcinogenic-DDS",
-     "c": "Lux",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Lux.png"
-    },
-    {
-     "n": "siya",
-     "h": "/lol/summoners/na/siya-bryan",
-     "c": "Mel",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Mel.png"
-    },
-    {
-     "n": "zeleby",
-     "h": "/lol/summoners/na/zeleby-siyam",
-     "c": "Alistar",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.22.1/champion/Alistar.png"
-    }
-   ],
-   "team": 0,
-   "ts": 1794458400000,
-   "detail": null,
-   "shot": "g_b5acec4816.jpg",
-   "firstSeen": 1794458719134
-  },
   "Normal|11/12/2026, 12:18 AM|Gragas|31m 14s": {
    "id": "Normal|11/12/2026, 12:18 AM|Gragas|31m 14s",
    "queue": "Normal",
@@ -36579,10 +36140,291 @@
      }
     ]
    },
-   "firstSeen": 1797043840646,
+   "roast": "Win on Hecarim (9/2/5). Got carried and the 8.1 CS/min proves it.",
    "shot": "g_cf54c0f1c6.jpg",
+   "firstSeen": 1797043840646
+  },
+  "Ranked Solo/Duo|12/11/2026, 11:53 PM|Hecarim|21m 48s": {
+   "id": "Ranked Solo/Duo|12/11/2026, 11:53 PM|Hecarim|21m 48s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/11/2026, 11:53 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 16,
+   "duration": "21m 48s",
+   "minutes": 21.8,
+   "k": 0,
+   "d": 1,
+   "a": 12,
+   "kda": "12.00",
+   "kp": 34,
+   "cs": 208,
+   "csm": 9.5,
+   "laning": [
+    52,
+    48
+   ],
+   "avgTier": "Master 749",
+   "lp": 30,
+   "items": [
+    {
+     "n": "Mercury's Treads",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3111.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Sorcery",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8200.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Sion",
+     "h": "/lol/summoners/na/Sion-1776",
+     "c": "Ornn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ornn.png"
+    },
+    {
+     "n": "Awesomejelal",
+     "h": "/lol/summoners/na/Awesomejelal-2005",
+     "c": "Sejuani",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sejuani.png"
+    },
+    {
+     "n": "Cream",
+     "h": "/lol/summoners/na/Cream-LoveU",
+     "c": "Riven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Riven.png"
+    },
+    {
+     "n": "毒蛇Viper",
+     "h": "/lol/summoners/na/%E6%AF%92%E8%9B%87Viper-NA3",
+     "c": "Lucian",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Lucian.png"
+    },
+    {
+     "n": "BetterthanNeve",
+     "h": "/lol/summoners/na/BetterthanNeve-yonko",
+     "c": "Zilean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zilean.png"
+    },
+    {
+     "n": "MANGOMANGOMANGO",
+     "h": "/lol/summoners/na/MANGOMANGOMANGO-4444",
+     "c": "Garen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Garen.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "ningaflinga",
+     "h": "/lol/summoners/na/ningaflinga-NA1",
+     "c": "Gwen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Gwen.png"
+    },
+    {
+     "n": "Paragxn",
+     "h": "/lol/summoners/na/Paragxn-GXN",
+     "c": "Tristana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Tristana.png"
+    },
+    {
+     "n": "TheLGmonster",
+     "h": "/lol/summoners/na/TheLGmonster-NA1",
+     "c": "Vel'Koz",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Velkoz.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1797051180000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "MANGOMANGOMANGO",
+        "h": "/lol/summoners/na/MANGOMANGOMANGO-4444",
+        "t": "Diamond 1",
+        "op": 7.1,
+        "opr": "4th",
+        "dmg": 25846,
+        "taken": 23957,
+        "cw": 0,
+        "wards": "5 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,108",
+        "op": 6.4,
+        "opr": "5th",
+        "dmg": 7335,
+        "taken": 18480,
+        "cw": 1,
+        "wards": "2 / 0"
+       },
+       {
+        "n": "ningaflinga",
+        "h": "/lol/summoners/na/ningaflinga-NA1",
+        "t": "Master 815",
+        "op": 7.5,
+        "opr": "2nd",
+        "dmg": 21433,
+        "taken": 21122,
+        "cw": 0,
+        "wards": "3 / 3"
+       },
+       {
+        "n": "Paragxn",
+        "h": "/lol/summoners/na/Paragxn-GXN",
+        "t": "Master 1,061",
+        "op": 7.4,
+        "opr": "3rd",
+        "dmg": 14841,
+        "taken": 13917,
+        "cw": 0,
+        "wards": "6 / 1"
+       },
+       {
+        "n": "TheLGmonster",
+        "h": "/lol/summoners/na/TheLGmonster-NA1",
+        "t": "Master 901",
+        "op": 8.7,
+        "opr": "MVP",
+        "dmg": 14635,
+        "taken": 8377,
+        "cw": 12,
+        "wards": "22 / 6"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Sion",
+        "h": "/lol/summoners/na/Sion-1776",
+        "t": "Master 947",
+        "op": 1.8,
+        "opr": "9th",
+        "dmg": 14912,
+        "taken": 23650,
+        "cw": 0,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "Awesomejelal",
+        "h": "/lol/summoners/na/Awesomejelal-2005",
+        "t": "Master 5",
+        "op": 3.6,
+        "opr": "ACE",
+        "dmg": 11806,
+        "taken": 24872,
+        "cw": 0,
+        "wards": "1 / 0"
+       },
+       {
+        "n": "Cream",
+        "h": "/lol/summoners/na/Cream-LoveU",
+        "t": "Master 1,197",
+        "op": 2.5,
+        "opr": "7th",
+        "dmg": 16349,
+        "taken": 22186,
+        "cw": 0,
+        "wards": "5 / 0"
+       },
+       {
+        "n": "毒蛇Viper",
+        "h": "/lol/summoners/na/%E6%AF%92%E8%9B%87Viper-NA3",
+        "t": "Master 1,170",
+        "op": 2.3,
+        "opr": "8th",
+        "dmg": 9378,
+        "taken": 14255,
+        "cw": 0,
+        "wards": "5 / 3"
+       },
+       {
+        "n": "BetterthanNeve",
+        "h": "/lol/summoners/na/BetterthanNeve-yonko",
+        "t": "Master 355",
+        "op": 1.6,
+        "opr": "10th",
+        "dmg": 5015,
+        "taken": 12823,
+        "cw": 3,
+        "wards": "10 / 1"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 10,
+      "Inhibitor": 2
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 0,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1797051325400,
+   "shot": "g_47f4a1c177.jpg",
    "lpCalc": true,
-   "roast": "Win on Hecarim (9/2/5). Got carried and the 8.1 CS/min proves it."
+   "roast": "Win on Hecarim (0/1/12). Got carried and the 9.5 CS/min proves it."
   }
  },
  "tz": "America/Toronto"
