@@ -1,24 +1,24 @@
 {
- "sig": "64728658c7",
+ "sig": "2ff24ee7fc",
  "report": {
-  "roast": "3W 1L, +56 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
+  "roast": "3W 2L, +25 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
   "fixes": [
    "Buy control wards - 0.8 a game is nothing.",
-   "Track objective timers and set up vision a minute early.",
+   "4 champions in 5 games - pick 2-3 and stick to them.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
   "wins": 3,
-  "losses": 1,
-  "k": 9.75,
-  "d": 2,
-  "a": 9.75,
-  "kda": 9.75,
-  "csm": 7.939224074347249,
-  "kp": 63.5,
-  "lpNet": 56,
+  "losses": 2,
+  "k": 8.6,
+  "d": 3.4,
+  "a": 9.8,
+  "kda": 5.411764705882352,
+  "csm": 7.629434324065197,
+  "kp": 64.2,
+  "lpNet": 25,
   "ints": 0,
-  "games": 4
+  "games": 5
  },
  "v": 3
 }
