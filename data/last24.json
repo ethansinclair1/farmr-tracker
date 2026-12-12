@@ -1,24 +1,24 @@
 {
- "sig": "0b58fcfc7d",
+ "sig": "a780d0f6b7",
  "report": {
-  "roast": "3W 3L, -6 LP - and a 1/8/7 int in there. Uninstall.",
+  "roast": "4W 3L, +23 LP - and a 1/8/7 int in there. Uninstall.",
   "fixes": [
-   "Stop dying - 4.2 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.8 a game is nothing.",
-   "5 champions in 6 games - pick 2-3 and stick to them."
+   "Stop dying - 3.9 deaths a game. Ward before face-checking.",
+   "Buy control wards - 0.7 a game is nothing.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 3,
+  "wins": 4,
   "losses": 3,
-  "k": 7.333333333333333,
-  "d": 4.166666666666667,
-  "a": 9.333333333333334,
-  "kda": 4,
-  "csm": 7.3056379821958455,
-  "kp": 61.833333333333336,
-  "lpNet": -6,
+  "k": 7.571428571428571,
+  "d": 3.857142857142857,
+  "a": 8.714285714285714,
+  "kda": 4.222222222222222,
+  "csm": 7.38584779706275,
+  "kp": 60.142857142857146,
+  "lpNet": 23,
   "ints": 1,
-  "games": 6
+  "games": 7
  },
  "v": 3
 }
