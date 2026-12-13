@@ -18855,8 +18855,8 @@
    ],
    "players": [
     {
-     "n": "Keops",
-     "h": "/lol/summoners/na/Keops-PFKNR",
+     "n": "787",
+     "h": "/lol/summoners/na/787-P%20R",
      "c": "Camille",
      "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Camille.png"
     },
@@ -35701,6 +35701,142 @@
    "roast": "A 13/6/4 loss on Jhin. Useless. The LP doesn't care about effort and neither do we.",
    "shot": "g_94fbaa18c1.jpg",
    "firstSeen": 1797122837703
+  },
+  "Arena|12/13/2026, 5:05 PM|Zilean|25m 35s": {
+   "id": "Arena|12/13/2026, 5:05 PM|Zilean|25m 35s",
+   "queue": "Arena",
+   "date": "12/13/2026, 5:05 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Zilean",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zilean.png"
+   },
+   "level": 18,
+   "duration": "25m 35s",
+   "minutes": 25.583333333333332,
+   "k": 6,
+   "d": 8,
+   "a": 27,
+   "kda": "4.13",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "",
+   "lp": null,
+   "items": [
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223158.png"
+    },
+    {
+     "n": "Crown of the Shattered Queen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/444644.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223157.png"
+    },
+    {
+     "n": "Seraph's Embrace",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223040.png"
+    },
+    {
+     "n": "Liandry's Anguish",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/226653.png"
+    },
+    {
+     "n": "Rabadon's Deathcap",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223089.png"
+    },
+    {
+     "n": "Arcane Sweeper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3348.png"
+    }
+   ],
+   "spells": [],
+   "runes": [],
+   "players": [
+    {
+     "n": "Salamanced",
+     "h": "/lol/summoners/na/Salamanced-NA1",
+     "c": "Tahm Kench",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TahmKench.png"
+    },
+    {
+     "n": "WFXD",
+     "h": "/lol/summoners/na/WFXD-6969",
+     "c": "Veigar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Veigar.png"
+    },
+    {
+     "n": "xnasty123",
+     "h": "/lol/summoners/na/xnasty123-NA1",
+     "c": "Warwick",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Warwick.png"
+    },
+    {
+     "n": "kricojedTANK",
+     "h": "/lol/summoners/na/kricojedTANK-NA1",
+     "c": "Lux",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Lux.png"
+    },
+    {
+     "n": "pust",
+     "h": "/lol/summoners/na/pust-6941",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Zilean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zilean.png"
+    },
+    {
+     "n": "Pilo1",
+     "h": "/lol/summoners/na/Pilo1-954",
+     "c": "Aurora",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Aurora.png"
+    },
+    {
+     "n": "Zelda",
+     "h": "/lol/summoners/na/Zelda-6320",
+     "c": "Jayce",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jayce.png"
+    },
+    {
+     "n": "DBattle",
+     "h": "/lol/summoners/na/DBattle-199",
+     "c": "Ivern",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ivern.png"
+    },
+    {
+     "n": "Western Outlaw",
+     "h": "/lol/summoners/na/Western%20Outlaw-NA1",
+     "c": "Ornn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ornn.png"
+    },
+    {
+     "n": "El Manager",
+     "h": "/lol/summoners/na/El%20Manager-NA1",
+     "c": "Nasus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nasus.png"
+    },
+    {
+     "n": "Sapo",
+     "h": "/lol/summoners/na/Sapo-Nya",
+     "c": "Veigar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Veigar.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1797199500000,
+   "detail": null,
+   "firstSeen": 1797199730995,
+   "shot": "g_ca04075a19.jpg"
   }
  },
  "tz": "America/Toronto"
