@@ -1,24 +1,24 @@
 {
- "sig": "fcb58cbdac",
+ "sig": "453a2a84b1",
  "report": {
-  "roast": "5W 3L, +53 LP - and a 1/8/7 int in there. Uninstall.",
+  "roast": "1W 0L, +30 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Stop dying - 3.5 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.8 a game is nothing.",
+   "Buy control wards - 1.0 a game is nothing.",
+   "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 5,
-  "losses": 3,
-  "k": 6.625,
-  "d": 3.5,
-  "a": 9.125,
-  "kda": 4.5,
-  "csm": 7.610619469026548,
-  "kp": 56.875,
-  "lpNet": 53,
-  "ints": 1,
-  "games": 8
+  "wins": 1,
+  "losses": 0,
+  "k": 9,
+  "d": 1,
+  "a": 15,
+  "kda": 24,
+  "csm": 7.968750000000001,
+  "kp": 63,
+  "lpNet": 30,
+  "ints": 0,
+  "games": 1
  },
  "v": 3
 }

@@ -35837,6 +35837,300 @@
    "detail": null,
    "shot": "g_ca04075a19.jpg",
    "firstSeen": 1797199730995
+  },
+  "Ranked Solo/Duo|12/13/2026, 6:05 PM|Sion|23m 28s": {
+   "id": "Ranked Solo/Duo|12/13/2026, 6:05 PM|Sion|23m 28s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/13/2026, 6:05 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Sion",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sion.png"
+   },
+   "level": 16,
+   "duration": "23m 28s",
+   "minutes": 23.466666666666665,
+   "k": 9,
+   "d": 1,
+   "a": 15,
+   "kda": "24.00",
+   "kp": 63,
+   "cs": 187,
+   "csm": 8,
+   "laning": [
+    69,
+    31
+   ],
+   "avgTier": "Master 933",
+   "lp": 30,
+   "items": [
+    {
+     "n": "Unending Despair",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2502.png"
+    },
+    {
+     "n": "Sunfire Aegis",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3068.png"
+    },
+    {
+     "n": "Spirit Visage",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3065.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Cloth Armor",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1029.png"
+    },
+    {
+     "n": "Ruby Crystal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1028.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Grasp of the Undying",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8437.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "drfeelgood4",
+     "h": "/lol/summoners/na/drfeelgood4-TMNF",
+     "c": "Sett",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sett.png"
+    },
+    {
+     "n": "KILLERQUINCEY",
+     "h": "/lol/summoners/na/KILLERQUINCEY-NA1",
+     "c": "Shyvana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Shyvana.png"
+    },
+    {
+     "n": "Vercy",
+     "h": "/lol/summoners/na/Vercy-%EF%BE%923%EF%BE%92",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png"
+    },
+    {
+     "n": "wzrd",
+     "h": "/lol/summoners/na/wzrd-vandL",
+     "c": "Twitch",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Twitch.png"
+    },
+    {
+     "n": "HAMBURGERHELPER",
+     "h": "/lol/summoners/na/HAMBURGERHELPER-HYS",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Alistar.png"
+    },
+    {
+     "n": "ˇIzayoi",
+     "h": "/lol/summoners/na/%CB%87Izayoi-NA1",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yone.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sion.png"
+    },
+    {
+     "n": "Tsundahri",
+     "h": "/lol/summoners/na/Tsundahri-NA1",
+     "c": "Ahri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ahri.png"
+    },
+    {
+     "n": "Standby",
+     "h": "/lol/summoners/na/Standby-Once",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "froggie",
+     "h": "/lol/summoners/na/froggie-3333",
+     "c": "Sona",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sona.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1797203100000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "ˇIzayoi",
+        "h": "/lol/summoners/na/%CB%87Izayoi-NA1",
+        "t": "Master 1,028",
+        "op": 7,
+        "opr": "3rd",
+        "dmg": 18519,
+        "taken": 15743,
+        "cw": 0,
+        "wards": "9 / 1"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,138",
+        "op": 9.7,
+        "opr": "MVP",
+        "dmg": 18206,
+        "taken": 20168,
+        "cw": 1,
+        "wards": "2 / 2"
+       },
+       {
+        "n": "Tsundahri",
+        "h": "/lol/summoners/na/Tsundahri-NA1",
+        "t": "Master 644",
+        "op": 5.7,
+        "opr": "5th",
+        "dmg": 19624,
+        "taken": 18850,
+        "cw": 2,
+        "wards": "6 / 4"
+       },
+       {
+        "n": "Standby",
+        "h": "/lol/summoners/na/Standby-Once",
+        "t": "Grandmaster 1,503",
+        "op": 8.7,
+        "opr": "2nd",
+        "dmg": 23102,
+        "taken": 18519,
+        "cw": 2,
+        "wards": "8 / 3"
+       },
+       {
+        "n": "froggie",
+        "h": "/lol/summoners/na/froggie-3333",
+        "t": "Master 45",
+        "op": 6.8,
+        "opr": "4th",
+        "dmg": 14346,
+        "taken": 17040,
+        "cw": 6,
+        "wards": "30 / 6"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "drfeelgood4",
+        "h": "/lol/summoners/na/drfeelgood4-TMNF",
+        "t": "Master 425",
+        "op": 1,
+        "opr": "10th",
+        "dmg": 11686,
+        "taken": 24247,
+        "cw": 0,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "KILLERQUINCEY",
+        "h": "/lol/summoners/na/KILLERQUINCEY-NA1",
+        "t": "Master 1,290",
+        "op": 1.8,
+        "opr": "9th",
+        "dmg": 16395,
+        "taken": 26267,
+        "cw": 0,
+        "wards": "1 / 2"
+       },
+       {
+        "n": "Vercy",
+        "h": "/lol/summoners/na/Vercy-%EF%BE%923%EF%BE%92",
+        "t": "Grandmaster 1,400",
+        "op": 2.9,
+        "opr": "7th",
+        "dmg": 17320,
+        "taken": 20751,
+        "cw": 0,
+        "wards": "8 / 0"
+       },
+       {
+        "n": "wzrd",
+        "h": "/lol/summoners/na/wzrd-vandL",
+        "t": "Master 1,240",
+        "op": 2.8,
+        "opr": "8th",
+        "dmg": 16618,
+        "taken": 20278,
+        "cw": 0,
+        "wards": "5 / 1"
+       },
+       {
+        "n": "HAMBURGERHELPER",
+        "h": "/lol/summoners/na/HAMBURGERHELPER-HYS",
+        "t": "Master 614",
+        "op": 4.3,
+        "opr": "ACE",
+        "dmg": 10360,
+        "taken": 19309,
+        "cw": 4,
+        "wards": "35 / 8"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 9,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 0,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1797203368565,
+   "shot": "g_51d803e581.jpg",
+   "lpCalc": true,
+   "roast": "9/1/15 on Sion, 63% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
