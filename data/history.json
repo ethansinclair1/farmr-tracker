@@ -36568,6 +36568,142 @@
    "detail": null,
    "shot": "g_d5cd34efd0.jpg",
    "firstSeen": 1797214505054
+  },
+  "Arena|12/14/2026, 2:18 PM|Rengar|28m 17s": {
+   "id": "Arena|12/14/2026, 2:18 PM|Rengar|28m 17s",
+   "queue": "Arena",
+   "date": "12/14/2026, 2:18 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Rengar",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rengar.png"
+   },
+   "level": 17,
+   "duration": "28m 17s",
+   "minutes": 28.283333333333335,
+   "k": 17,
+   "d": 9,
+   "a": 3,
+   "kda": "2.22",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "",
+   "lp": null,
+   "items": [
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/222517.png"
+    },
+    {
+     "n": "Goredrinker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/226630.png"
+    },
+    {
+     "n": "Eclipse",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/226692.png"
+    },
+    {
+     "n": "Infinity Edge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223031.png"
+    },
+    {
+     "n": "Divine Sunderer",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/446632.png"
+    },
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/223071.png"
+    },
+    {
+     "n": "Arcane Sweeper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3348.png"
+    }
+   ],
+   "spells": [],
+   "runes": [],
+   "players": [
+    {
+     "n": "VivyBun",
+     "h": "/lol/summoners/na/VivyBun-Vivy",
+     "c": "Master Yi",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/MasterYi.png"
+    },
+    {
+     "n": "kikithevagabun",
+     "h": "/lol/summoners/na/kikithevagabun-soft",
+     "c": "Blitzcrank",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Blitzcrank.png"
+    },
+    {
+     "n": "Savubun",
+     "h": "/lol/summoners/na/Savubun-2542",
+     "c": "Soraka",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Soraka.png"
+    },
+    {
+     "n": "Mehzeco",
+     "h": "/lol/summoners/na/Mehzeco-NA1",
+     "c": "Tryndamere",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Tryndamere.png"
+    },
+    {
+     "n": "Off n On",
+     "h": "/lol/summoners/na/Off%20n%20On-NA1",
+     "c": "Karma",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Karma.png"
+    },
+    {
+     "n": "Hide on tibber",
+     "h": "/lol/summoners/na/Hide%20on%20tibber-NA1",
+     "c": "Brand",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Brand.png"
+    },
+    {
+     "n": "Foloan",
+     "h": "/lol/summoners/na/Foloan-NA1",
+     "c": "Maokai",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Maokai.png"
+    },
+    {
+     "n": "GWO CHEF BANDI",
+     "h": "/lol/summoners/na/GWO%20CHEF%20BANDI-NA1",
+     "c": "Nautilus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nautilus.png"
+    },
+    {
+     "n": "RaphiPipi",
+     "h": "/lol/summoners/na/RaphiPipi-7919",
+     "c": "Kai'Sa",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kaisa.png"
+    },
+    {
+     "n": "TruDatHomie",
+     "h": "/lol/summoners/na/TruDatHomie-NA1",
+     "c": "Evelynn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Evelynn.png"
+    },
+    {
+     "n": "Mattic",
+     "h": "/lol/summoners/na/Mattic-80085",
+     "c": "Pyke",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pyke.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Rengar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rengar.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1797275880000,
+   "detail": null,
+   "firstSeen": 1797276179363,
+   "shot": "g_59e576fd93.jpg"
   }
  },
  "tz": "America/Toronto"
