@@ -1,24 +1,24 @@
 {
- "sig": "d6b84a0b7c",
+ "sig": "29c78f1f09",
  "report": {
-  "roast": "2W 0L, +60 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
+  "roast": "0W 1L, -31 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
-   "Low kill participation (52%). Stop farming while your team fights.",
-   "Track objective timers and set up vision a minute early.",
-   "Play with the team, not for the highlight reel."
+   "Take objectives: losing dragons/grubs (0.0 vs 2.0 drakes a game). Be there before they spawn.",
+   "Low kill participation (46%). Stop farming while your team fights.",
+   "Stop dying - 6.0 deaths a game. Ward before face-checking."
   ],
   "ai": false,
-  "wins": 2,
-  "losses": 0,
-  "k": 6,
-  "d": 1,
-  "a": 11,
-  "kda": 17,
-  "csm": 7.970027247956404,
-  "kp": 51.5,
-  "lpNet": 60,
+  "wins": 0,
+  "losses": 1,
+  "k": 3,
+  "d": 6,
+  "a": 3,
+  "kda": 1,
+  "csm": 6.331444759206798,
+  "kp": 46,
+  "lpNet": -31,
   "ints": 0,
-  "games": 2
+  "games": 1
  },
  "v": 3
 }
