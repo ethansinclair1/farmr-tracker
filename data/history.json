@@ -36419,6 +36419,155 @@
    "roast": "3/1/7 win on Skarner. Ugly, lucky, and he'll still call it a carry.",
    "shot": "g_0368b6aa86.jpg",
    "firstSeen": 1797208211910
+  },
+  "Normal|12/13/2026, 9:12 PM|Diana|43m 11s": {
+   "id": "Normal|12/13/2026, 9:12 PM|Diana|43m 11s",
+   "queue": "Normal",
+   "date": "12/13/2026, 9:12 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Diana",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Diana.png"
+   },
+   "level": 18,
+   "duration": "43m 11s",
+   "minutes": 43.18333333333333,
+   "k": 19,
+   "d": 15,
+   "a": 8,
+   "kda": "1.80",
+   "kp": 49,
+   "cs": 232,
+   "csm": 5.4,
+   "laning": [
+    52,
+    48
+   ],
+   "avgTier": "Emerald 2",
+   "lp": null,
+   "items": [
+    {
+     "n": "Rabadon's Deathcap",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3089.png"
+    },
+    {
+     "n": "Stormsurge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4646.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3157.png"
+    },
+    {
+     "n": "Spellslinger's Shoes",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3175.png"
+    },
+    {
+     "n": "Shadowflame",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4645.png"
+    },
+    {
+     "n": "Void Staff",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3135.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Mid Lane Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1206.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Ignite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerDot.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Electrocute",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8112.png"
+    },
+    {
+     "n": "Resolve",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8400.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "TitleFightLover",
+     "h": "/lol/summoners/na/TitleFightLover-6847",
+     "c": "Dr. Mundo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/DrMundo.png"
+    },
+    {
+     "n": "frollo",
+     "h": "/lol/summoners/na/frollo-fro",
+     "c": "Elise",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Elise.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Diana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Diana.png"
+    },
+    {
+     "n": "Setaimos",
+     "h": "/lol/summoners/na/Setaimos-NA1",
+     "c": "Ashe",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ashe.png"
+    },
+    {
+     "n": "KaWitty",
+     "h": "/lol/summoners/na/KaWitty-7064",
+     "c": "Morgana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Morgana.png"
+    },
+    {
+     "n": "TitanOverlord21",
+     "h": "/lol/summoners/na/TitanOverlord21-Adam",
+     "c": "Aurora",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Aurora.png"
+    },
+    {
+     "n": "Lit2Potato",
+     "h": "/lol/summoners/na/Lit2Potato-Knife",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malphite.png"
+    },
+    {
+     "n": "Danedan",
+     "h": "/lol/summoners/na/Danedan-NA1",
+     "c": "Kassadin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kassadin.png"
+    },
+    {
+     "n": "gremp",
+     "h": "/lol/summoners/na/gremp-lemon",
+     "c": "Corki",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Corki.png"
+    },
+    {
+     "n": "Killerslay44",
+     "h": "/lol/summoners/na/Killerslay44-9263",
+     "c": "Pyke",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pyke.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797214320000,
+   "detail": null,
+   "firstSeen": 1797214505054,
+   "shot": "g_d5cd34efd0.jpg"
   }
  },
  "tz": "America/Toronto"
