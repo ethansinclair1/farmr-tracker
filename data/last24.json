@@ -1,24 +1,24 @@
 {
- "sig": "453a2a84b1",
+ "sig": "d6b84a0b7c",
  "report": {
-  "roast": "1W 0L, +30 LP. Even a broken clock wins sometimes - don't get used to it.",
+  "roast": "2W 0L, +60 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
   "fixes": [
-   "Buy control wards - 1.0 a game is nothing.",
+   "Low kill participation (52%). Stop farming while your team fights.",
    "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 0,
-  "k": 9,
+  "k": 6,
   "d": 1,
-  "a": 15,
-  "kda": 24,
-  "csm": 7.968750000000001,
-  "kp": 63,
-  "lpNet": 30,
+  "a": 11,
+  "kda": 17,
+  "csm": 7.970027247956404,
+  "kp": 51.5,
+  "lpNet": 60,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
