@@ -37594,7 +37594,7 @@
     52
    ],
    "avgTier": "Grandmaster 1,522",
-   "lp": null,
+   "lp": 58,
    "items": [
     {
      "n": "Doran's Helm",
@@ -37857,9 +37857,9 @@
      }
     ]
    },
-   "firstSeen": 1797308119744,
+   "roast": "8/3/9 win on Malphite. Ugly, lucky, and he'll still call it a carry.",
    "shot": "g_4a178ffe08.jpg",
-   "roast": "8/3/9 win on Malphite. Ugly, lucky, and he'll still call it a carry."
+   "firstSeen": 1797308119744
   }
  },
  "tz": "America/Toronto"
