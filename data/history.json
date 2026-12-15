@@ -37279,10 +37279,295 @@
      }
     ]
    },
-   "firstSeen": 1797292562265,
+   "roast": "Lost on Twisted Fate (6/5/10). He'll blame the team. The op.gg says otherwise.",
    "shot": "g_314569e499.jpg",
+   "firstSeen": 1797292562265
+  },
+  "Ranked Solo/Duo|12/14/2026, 10:42 PM|Dr. Mundo|22m 08s": {
+   "id": "Ranked Solo/Duo|12/14/2026, 10:42 PM|Dr. Mundo|22m 08s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/14/2026, 10:42 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Dr. Mundo",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/DrMundo.png"
+   },
+   "level": 15,
+   "duration": "22m 08s",
+   "minutes": 22.133333333333333,
+   "k": 6,
+   "d": 1,
+   "a": 9,
+   "kda": "15.00",
+   "kp": 68,
+   "cs": 194,
+   "csm": 8.8,
+   "laning": [
+    60,
+    40
+   ],
+   "avgTier": "Master 966",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Dead Man's Plate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3742.png"
+    },
+    {
+     "n": "Heartsteel",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3084.png"
+    },
+    {
+     "n": "Boots of Swiftness",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3009.png"
+    },
+    {
+     "n": "Spirit Visage",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3065.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "我用艾翁上大分",
+     "h": "/lol/summoners/na/%E6%88%91%E7%94%A8%E8%89%BE%E7%BF%81%E4%B8%8A%E5%A4%A7%E5%88%86-Daisy",
+     "c": "Ivern",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ivern.png"
+    },
+    {
+     "n": "SuperEdgyName666",
+     "h": "/lol/summoners/na/SuperEdgyName666-NA1",
+     "c": "Ambessa",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ambessa.png"
+    },
+    {
+     "n": "Adc404NotFound",
+     "h": "/lol/summoners/na/Adc404NotFound-NA1",
+     "c": "Twisted Fate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TwistedFate.png"
+    },
+    {
+     "n": "RulerQueue",
+     "h": "/lol/summoners/na/RulerQueue-6199",
+     "c": "Corki",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Corki.png"
+    },
+    {
+     "n": "Mr Carr",
+     "h": "/lol/summoners/na/Mr%20Carr-NA1",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Alistar.png"
+    },
+    {
+     "n": "IT IS OK",
+     "h": "/lol/summoners/na/IT%20IS%20OK-LOL",
+     "c": "Tristana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Tristana.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Dr. Mundo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/DrMundo.png"
+    },
+    {
+     "n": "Vercy",
+     "h": "/lol/summoners/na/Vercy-%EF%BE%923%EF%BE%92",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png"
+    },
+    {
+     "n": "swagswagswagswag",
+     "h": "/lol/summoners/na/swagswagswagswag-3448",
+     "c": "Zeri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zeri.png"
+    },
+    {
+     "n": "Knux",
+     "h": "/lol/summoners/na/Knux-Goat",
+     "c": "Senna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Senna.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1797306120000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "IT IS OK",
+        "h": "/lol/summoners/na/IT%20IS%20OK-LOL",
+        "t": "Master 608",
+        "op": 3.6,
+        "opr": "9th",
+        "dmg": 9732,
+        "taken": 12853,
+        "cw": 0,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,136",
+        "op": 9.1,
+        "opr": "MVP",
+        "dmg": 12024,
+        "taken": 27422,
+        "cw": 1,
+        "wards": "5 / 1"
+       },
+       {
+        "n": "Vercy",
+        "h": "/lol/summoners/na/Vercy-%EF%BE%923%EF%BE%92",
+        "t": "Grandmaster 1,430",
+        "op": 8.4,
+        "opr": "2nd",
+        "dmg": 20429,
+        "taken": 18882,
+        "cw": 0,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "swagswagswagswag",
+        "h": "/lol/summoners/na/swagswagswagswag-3448",
+        "t": "Grandmaster 1,568",
+        "op": 4.6,
+        "opr": "7th",
+        "dmg": 8196,
+        "taken": 16245,
+        "cw": 0,
+        "wards": "1 / 7"
+       },
+       {
+        "n": "Knux",
+        "h": "/lol/summoners/na/Knux-Goat",
+        "t": "Master 1,110",
+        "op": 6.3,
+        "opr": "4th",
+        "dmg": 9839,
+        "taken": 11568,
+        "cw": 3,
+        "wards": "12 / 2"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "我用艾翁上大分",
+        "h": "/lol/summoners/na/%E6%88%91%E7%94%A8%E8%89%BE%E7%BF%81%E4%B8%8A%E5%A4%A7%E5%88%86-Daisy",
+        "t": "Master 486",
+        "op": 4.2,
+        "opr": "8th",
+        "dmg": 13737,
+        "taken": 15864,
+        "cw": 0,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "SuperEdgyName666",
+        "h": "/lol/summoners/na/SuperEdgyName666-NA1",
+        "t": "Master 526",
+        "op": 5,
+        "opr": "5th",
+        "dmg": 13610,
+        "taken": 16046,
+        "cw": 0,
+        "wards": "2 / 0"
+       },
+       {
+        "n": "Adc404NotFound",
+        "h": "/lol/summoners/na/Adc404NotFound-NA1",
+        "t": "Master 500",
+        "op": 2.4,
+        "opr": "10th",
+        "dmg": 7656,
+        "taken": 14341,
+        "cw": 1,
+        "wards": "9 / 1"
+       },
+       {
+        "n": "RulerQueue",
+        "h": "/lol/summoners/na/RulerQueue-6199",
+        "t": "Master 1,142",
+        "op": 6.5,
+        "opr": "ACE",
+        "dmg": 20191,
+        "taken": 10474,
+        "cw": 0,
+        "wards": "7 / 1"
+       },
+       {
+        "n": "Mr Carr",
+        "h": "/lol/summoners/na/Mr%20Carr-NA1",
+        "t": "Master 1,154",
+        "op": 5,
+        "opr": "6th",
+        "dmg": 9028,
+        "taken": 16048,
+        "cw": 5,
+        "wards": "16 / 4"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 3,
+      "Rift Herald": 0,
+      "Void Grub": 2,
+      "Tower": 4,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 1,
+      "Void Grub": 1,
+      "Tower": 1,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1797306395400,
+   "shot": "g_c541fd3e38.jpg",
    "lpCalc": true,
-   "roast": "Lost on Twisted Fate (6/5/10). He'll blame the team. The op.gg says otherwise."
+   "roast": "Win on Dr. Mundo (6/1/9). Got carried and the 8.8 CS/min proves it."
   }
  },
  "tz": "America/Toronto"
