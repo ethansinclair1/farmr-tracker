@@ -1,24 +1,24 @@
 {
- "sig": "94bda2b7ac",
+ "sig": "261c7f9300",
  "report": {
-  "roast": "2W 2L, -33 LP. Bleeding LP like it's a hobby.",
+  "roast": "0W 1L, +0 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Low kill participation (54%). Stop farming while your team fights.",
-   "Buy control wards - 0.8 a game is nothing.",
-   "Losing the early game - plan the first clear and gank the winning lane."
+   "Losing the early game - plan the first clear and gank the winning lane.",
+   "Track objective timers and set up vision a minute early.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 2,
-  "losses": 2,
-  "k": 5.75,
-  "d": 3.75,
-  "a": 7.75,
-  "kda": 3.6,
-  "csm": 7.77848302126309,
-  "kp": 54.25,
-  "lpNet": -33,
+  "wins": 0,
+  "losses": 1,
+  "k": 4,
+  "d": 3,
+  "a": 3,
+  "kda": 2.3333333333333335,
+  "csm": 7.72635814889336,
+  "kp": 70,
+  "lpNet": 0,
   "ints": 0,
-  "games": 4
+  "games": 1
  },
  "v": 3
 }
