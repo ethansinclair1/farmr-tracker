@@ -1,24 +1,24 @@
 {
- "sig": "086f4b83df",
+ "sig": "f99dceaa1f",
  "report": {
-  "roast": "0W 2L, -62 LP. Not doing good today. Uninstall.",
+  "roast": "0W 1L, +0 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Buy control wards - 1.0 a game is nothing.",
-   "Losing the early game - plan the first clear and gank the winning lane.",
-   "Play with the team, not for the highlight reel."
+   "Take objectives: losing dragons/grubs (1.0 vs 4.0 drakes a game). Be there before they spawn.",
+   "Low kill participation (52%). Stop farming while your team fights.",
+   "Stop dying - 6.0 deaths a game. Ward before face-checking."
   ],
   "ai": false,
   "wins": 0,
-  "losses": 2,
-  "k": 3.5,
-  "d": 4,
-  "a": 5.5,
-  "kda": 2.25,
-  "csm": 7.697907188353048,
-  "kp": 64,
-  "lpNet": -62,
+  "losses": 1,
+  "k": 7,
+  "d": 6,
+  "a": 7,
+  "kda": 2.3333333333333335,
+  "csm": 7.171189979123173,
+  "kp": 52,
+  "lpNet": 0,
   "ints": 0,
-  "games": 2
+  "games": 1
  },
  "v": 3
 }
