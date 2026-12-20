@@ -1,24 +1,24 @@
 {
- "sig": "261c7f9300",
+ "sig": "086f4b83df",
  "report": {
-  "roast": "0W 1L, +0 LP. Bleeding LP like it's a hobby.",
+  "roast": "0W 2L, -62 LP. Not doing good today. Uninstall.",
   "fixes": [
+   "Buy control wards - 1.0 a game is nothing.",
    "Losing the early game - plan the first clear and gank the winning lane.",
-   "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
   "wins": 0,
-  "losses": 1,
-  "k": 4,
-  "d": 3,
-  "a": 3,
-  "kda": 2.3333333333333335,
-  "csm": 7.72635814889336,
-  "kp": 70,
-  "lpNet": 0,
+  "losses": 2,
+  "k": 3.5,
+  "d": 4,
+  "a": 5.5,
+  "kda": 2.25,
+  "csm": 7.697907188353048,
+  "kp": 64,
+  "lpNet": -62,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }

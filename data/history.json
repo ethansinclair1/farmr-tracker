@@ -32322,6 +32322,300 @@
    "roast": "Lost on Jarvan IV (4/3/3). He'll blame the team. The op.gg says otherwise.",
    "shot": "g_04e449d308.jpg",
    "firstSeen": 1797724719438
+  },
+  "Ranked Solo/Duo|12/19/2026, 7:37 PM|Hecarim|30m 06s": {
+   "id": "Ranked Solo/Duo|12/19/2026, 7:37 PM|Hecarim|30m 06s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/19/2026, 7:37 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 16,
+   "duration": "30m 06s",
+   "minutes": 30.1,
+   "k": 3,
+   "d": 5,
+   "a": 8,
+   "kda": "2.20",
+   "kp": 58,
+   "cs": 231,
+   "csm": 7.7,
+   "laning": [
+    47,
+    53
+   ],
+   "avgTier": "Master 921",
+   "lp": -31,
+   "items": [
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2517.png"
+    },
+    {
+     "n": "Boots",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1001.png"
+    },
+    {
+     "n": "Negatron Cloak",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1057.png"
+    },
+    {
+     "n": "Winged Moonplate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3066.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "andysilva100",
+     "h": "/lol/summoners/na/andysilva100-NA1",
+     "c": "Singed",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Singed.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "Mostima",
+     "h": "/lol/summoners/na/Mostima-002",
+     "c": "Kassadin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kassadin.png"
+    },
+    {
+     "n": "Lillia Hoof Pics",
+     "h": "/lol/summoners/na/Lillia%20Hoof%20Pics-NA1",
+     "c": "Kalista",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kalista.png"
+    },
+    {
+     "n": "Azul Phoenix",
+     "h": "/lol/summoners/na/Azul%20Phoenix-ZIL",
+     "c": "Zilean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zilean.png"
+    },
+    {
+     "n": "Sh1ne",
+     "h": "/lol/summoners/na/Sh1ne-NA1",
+     "c": "Poppy",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Poppy.png"
+    },
+    {
+     "n": "Mr Shamone",
+     "h": "/lol/summoners/na/Mr%20Shamone-YNO",
+     "c": "Kha'Zix",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Khazix.png"
+    },
+    {
+     "n": "Anh Hieu Kiaaa",
+     "h": "/lol/summoners/na/Anh%20Hieu%20Kiaaa-NA1",
+     "c": "Lissandra",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Lissandra.png"
+    },
+    {
+     "n": "shao",
+     "h": "/lol/summoners/na/shao-373",
+     "c": "Kai'Sa",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kaisa.png"
+    },
+    {
+     "n": "Omunadeot",
+     "h": "/lol/summoners/na/Omunadeot-NA1",
+     "c": "Bard",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Bard.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797727020000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "andysilva100",
+        "h": "/lol/summoners/na/andysilva100-NA1",
+        "t": "Master 340",
+        "op": 4.4,
+        "opr": "9th",
+        "dmg": 23106,
+        "taken": 30521,
+        "cw": 0,
+        "wards": "9 / 1"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,192",
+        "op": 5,
+        "opr": "ACE",
+        "dmg": 16276,
+        "taken": 31881,
+        "cw": 0,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "Mostima",
+        "h": "/lol/summoners/na/Mostima-002",
+        "t": "Master 605",
+        "op": 2.2,
+        "opr": "10th",
+        "dmg": 20810,
+        "taken": 28408,
+        "cw": 4,
+        "wards": "8 / 3"
+       },
+       {
+        "n": "Lillia Hoof Pics",
+        "h": "/lol/summoners/na/Lillia%20Hoof%20Pics-NA1",
+        "t": "Master 852",
+        "op": 4.8,
+        "opr": "8th",
+        "dmg": 22045,
+        "taken": 25412,
+        "cw": 1,
+        "wards": "9 / 4"
+       },
+       {
+        "n": "Azul Phoenix",
+        "h": "/lol/summoners/na/Azul%20Phoenix-ZIL",
+        "t": "Master 840",
+        "op": 5,
+        "opr": "6th",
+        "dmg": 6329,
+        "taken": 22377,
+        "cw": 0,
+        "wards": "34 / 10"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "Sh1ne",
+        "h": "/lol/summoners/na/Sh1ne-NA1",
+        "t": "Master 715",
+        "op": 4.9,
+        "opr": "7th",
+        "dmg": 15565,
+        "taken": 22960,
+        "cw": 0,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "Mr Shamone",
+        "h": "/lol/summoners/na/Mr%20Shamone-YNO",
+        "t": "Grandmaster 1,345",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 36280,
+        "taken": 26991,
+        "cw": 1,
+        "wards": "3 / 10"
+       },
+       {
+        "n": "Anh Hieu Kiaaa",
+        "h": "/lol/summoners/na/Anh%20Hieu%20Kiaaa-NA1",
+        "t": "Master 973",
+        "op": 8.4,
+        "opr": "2nd",
+        "dmg": 26213,
+        "taken": 26763,
+        "cw": 1,
+        "wards": "5 / 3"
+       },
+       {
+        "n": "shao",
+        "h": "/lol/summoners/na/shao-373",
+        "t": "Grandmaster 1,515",
+        "op": 7.9,
+        "opr": "4th",
+        "dmg": 26422,
+        "taken": 21110,
+        "cw": 0,
+        "wards": "10 / 2"
+       },
+       {
+        "n": "Omunadeot",
+        "h": "/lol/summoners/na/Omunadeot-NA1",
+        "t": "Master 837",
+        "op": 8.1,
+        "opr": "3rd",
+        "dmg": 11066,
+        "taken": 24033,
+        "cw": 9,
+        "wards": "36 / 9"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 3,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 1,
+      "Dragon": 3,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 5,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1797727402601,
+   "shot": "g_693d36992c.jpg",
+   "lpCalc": true,
+   "roast": "Lost on Hecarim (3/5/8). He'll blame the team. The op.gg says otherwise."
   }
  },
  "tz": "America/Toronto"
