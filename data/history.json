@@ -32578,7 +32578,7 @@
     48
    ],
    "avgTier": "Master 970",
-   "lp": null,
+   "lp": -31,
    "items": [
     {
      "n": "Riftmaker",
@@ -32841,9 +32841,10 @@
      }
     ]
    },
-   "firstSeen": 1797752714925,
+   "roast": "Lost on Diana (7/6/7). He'll blame the team. The op.gg says otherwise.",
    "shot": "g_7b419d1817.jpg",
-   "roast": "Lost on Diana (7/6/7). He'll blame the team. The op.gg says otherwise."
+   "firstSeen": 1797752714925,
+   "lpCalc": true
   }
  },
  "tz": "America/Toronto"
