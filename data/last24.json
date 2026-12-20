@@ -1,24 +1,24 @@
 {
- "sig": "e03295616b",
+ "sig": "ceaeef9634",
  "report": {
-  "roast": "0W 2L, -62 LP. Not doing good today. Uninstall.",
+  "roast": "0W 3L, -62 LP. The enemy team should be paying him.",
   "fixes": [
-   "Low kill participation (36%). Stop farming while your team fights.",
-   "Stop dying - 5.5 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.5 a game is nothing."
+   "Take objectives: losing dragons/grubs (1.7 vs 2.7 drakes a game). Be there before they spawn.",
+   "Low kill participation (45%). Stop farming while your team fights.",
+   "Stop dying - 5.3 deaths a game. Ward before face-checking."
   ],
   "ai": false,
   "wins": 0,
-  "losses": 2,
-  "k": 4.5,
-  "d": 5.5,
-  "a": 5,
-  "kda": 1.7272727272727273,
-  "csm": 7.559171597633137,
-  "kp": 35.5,
+  "losses": 3,
+  "k": 5.666666666666667,
+  "d": 5.333333333333333,
+  "a": 4.666666666666667,
+  "kda": 1.9375000000000002,
+  "csm": 7.442930454786764,
+  "kp": 44.666666666666664,
   "lpNet": -62,
   "ints": 0,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }

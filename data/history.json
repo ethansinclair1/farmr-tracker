@@ -32691,10 +32691,298 @@
      }
     ]
    },
-   "firstSeen": 1797797114841,
+   "roast": "19% kill participation. Was Dr. Mundo in this game or just watching it?",
    "shot": "g_6a2e17b92e.jpg",
-   "lpCalc": true,
-   "roast": "19% kill participation. Was Dr. Mundo in this game or just watching it?"
+   "firstSeen": 1797797114841
+  },
+  "Ranked Solo/Duo|12/20/2026, 3:36 PM|Cho'Gath|26m 35s": {
+   "id": "Ranked Solo/Duo|12/20/2026, 3:36 PM|Cho'Gath|26m 35s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/20/2026, 3:36 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Cho'Gath",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Chogath.png"
+   },
+   "level": 15,
+   "duration": "26m 35s",
+   "minutes": 26.583333333333332,
+   "k": 8,
+   "d": 5,
+   "a": 4,
+   "kda": "2.40",
+   "kp": 63,
+   "cs": 190,
+   "csm": 7.1,
+   "laning": [
+    42,
+    58
+   ],
+   "avgTier": "Master 970",
+   "lp": null,
+   "items": [
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3152.png"
+    },
+    {
+     "n": "Randuin's Omen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3143.png"
+    },
+    {
+     "n": "Dead Man's Plate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3742.png"
+    },
+    {
+     "n": "Negatron Cloak",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1057.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Hail of Blades",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/9923.png"
+    },
+    {
+     "n": "Sorcery",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8200.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "T1 Zanis",
+     "h": "/lol/summoners/na/T1%20Zanis-2412",
+     "c": "Irelia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Irelia.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Cho'Gath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Chogath.png"
+    },
+    {
+     "n": "Barou",
+     "h": "/lol/summoners/na/Barou-NA1",
+     "c": "Twisted Fate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TwistedFate.png"
+    },
+    {
+     "n": "Owen7",
+     "h": "/lol/summoners/na/Owen7-0007",
+     "c": "Aphelios",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Aphelios.png"
+    },
+    {
+     "n": "Apin",
+     "h": "/lol/summoners/na/Apin-AAA",
+     "c": "Rakan",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rakan.png"
+    },
+    {
+     "n": "Supercoolgamer14",
+     "h": "/lol/summoners/na/Supercoolgamer14-NA1",
+     "c": "K'Sante",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/KSante.png"
+    },
+    {
+     "n": "Serbian Serpent",
+     "h": "/lol/summoners/na/Serbian%20Serpent-goat",
+     "c": "Rengar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rengar.png"
+    },
+    {
+     "n": "lyte",
+     "h": "/lol/summoners/na/lyte-elite",
+     "c": "Kassadin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kassadin.png"
+    },
+    {
+     "n": "baggie",
+     "h": "/lol/summoners/na/baggie-na2",
+     "c": "Sivir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sivir.png"
+    },
+    {
+     "n": "TheComus",
+     "h": "/lol/summoners/na/TheComus-NA1",
+     "c": "Thresh",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Thresh.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797798960000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "T1 Zanis",
+        "h": "/lol/summoners/na/T1%20Zanis-2412",
+        "t": "Master 574",
+        "op": 1,
+        "opr": "10th",
+        "dmg": 14514,
+        "taken": 37092,
+        "cw": 0,
+        "wards": "10 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,099",
+        "op": 5,
+        "opr": "5th",
+        "dmg": 19505,
+        "taken": 31045,
+        "cw": 1,
+        "wards": "6 / 2"
+       },
+       {
+        "n": "Barou",
+        "h": "/lol/summoners/na/Barou-NA1",
+        "t": "Master 1,034",
+        "op": 3.6,
+        "opr": "8th",
+        "dmg": 14237,
+        "taken": 27877,
+        "cw": 2,
+        "wards": "9 / 2"
+       },
+       {
+        "n": "Owen7",
+        "h": "/lol/summoners/na/Owen7-0007",
+        "t": "Master 1,042",
+        "op": 5.2,
+        "opr": "ACE",
+        "dmg": 22725,
+        "taken": 18133,
+        "cw": 0,
+        "wards": "6 / 3"
+       },
+       {
+        "n": "Apin",
+        "h": "/lol/summoners/na/Apin-AAA",
+        "t": "Master 774",
+        "op": 2.3,
+        "opr": "9th",
+        "dmg": 4085,
+        "taken": 20617,
+        "cw": 14,
+        "wards": "37 / 10"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "Supercoolgamer14",
+        "h": "/lol/summoners/na/Supercoolgamer14-NA1",
+        "t": "Master 857",
+        "op": 6.7,
+        "opr": "2nd",
+        "dmg": 21397,
+        "taken": 24174,
+        "cw": 0,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "Serbian Serpent",
+        "h": "/lol/summoners/na/Serbian%20Serpent-goat",
+        "t": "Master 1,120",
+        "op": 7.9,
+        "opr": "MVP",
+        "dmg": 30841,
+        "taken": 23933,
+        "cw": 0,
+        "wards": "1 / 7"
+       },
+       {
+        "n": "lyte",
+        "h": "/lol/summoners/na/lyte-elite",
+        "t": "Master 1,273",
+        "op": 4.3,
+        "opr": "7th",
+        "dmg": 16699,
+        "taken": 22774,
+        "cw": 0,
+        "wards": "6 / 1"
+       },
+       {
+        "n": "baggie",
+        "h": "/lol/summoners/na/baggie-na2",
+        "t": "Master 985",
+        "op": 6.5,
+        "opr": "3rd",
+        "dmg": 31175,
+        "taken": 16894,
+        "cw": 0,
+        "wards": "3 / 3"
+       },
+       {
+        "n": "TheComus",
+        "h": "/lol/summoners/na/TheComus-NA1",
+        "t": "Master 940",
+        "op": 5,
+        "opr": "6th",
+        "dmg": 10563,
+        "taken": 16452,
+        "cw": 14,
+        "wards": "34 / 10"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 3,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 0,
+      "Dragon": 1,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 9,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1797799067587,
+   "shot": "g_958459e219.jpg",
+   "roast": "A 8/5/4 loss on Cho'Gath. Useless. The LP doesn't care about effort and neither do we."
   }
  },
  "tz": "America/Toronto"
