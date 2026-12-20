@@ -32294,6 +32294,263 @@
    "roast": "Remake. Even the game gave up on this one.",
    "shot": "g_13c967d0e3.jpg",
    "firstSeen": 1797742431041
+  },
+  "Ranked 5s|12/20/2026, 12:21 AM|Jhin|1m 21s": {
+   "id": "Ranked 5s|12/20/2026, 12:21 AM|Jhin|1m 21s",
+   "queue": "Ranked 5s",
+   "date": "12/20/2026, 12:21 AM",
+   "result": "Remake",
+   "win": false,
+   "remake": true,
+   "champ": {
+    "n": "Jhin",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+   },
+   "level": 1,
+   "duration": "1m 21s",
+   "minutes": 1.35,
+   "k": 0,
+   "d": 0,
+   "a": 0,
+   "kda": "0.00",
+   "kp": 0,
+   "cs": 3,
+   "csm": 2.2,
+   "laning": null,
+   "avgTier": "Emerald 2",
+   "lp": null,
+   "items": [
+    {
+     "n": "Doran's Helm",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1120.png"
+    },
+    {
+     "n": "Health Potion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2003.png"
+    },
+    {
+     "n": "Stealth Ward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3340.png"
+    },
+    {
+     "n": "Bot Lane Quest",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1202.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Barrier",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerBarrier.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kennen.png"
+    },
+    {
+     "n": "sunhurtsmyeyes",
+     "h": "/lol/summoners/na/sunhurtsmyeyes-NA1",
+     "c": "Amumu",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Amumu.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Hwei",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hwei.png"
+    },
+    {
+     "n": "Johny Matis",
+     "h": "/lol/summoners/na/Johny%20Matis-NA1",
+     "c": "Irelia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Irelia.png"
+    },
+    {
+     "n": "The pipi",
+     "h": "/lol/summoners/na/The%20pipi-NA1",
+     "c": "Sion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sion.png"
+    },
+    {
+     "n": "Beans",
+     "h": "/lol/summoners/na/Beans-117",
+     "c": "Anivia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Anivia.png"
+    },
+    {
+     "n": "My boi Kirito",
+     "h": "/lol/summoners/na/My%20boi%20Kirito-NA1",
+     "c": "Caitlyn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Caitlyn.png"
+    },
+    {
+     "n": "MUEMUE",
+     "h": "/lol/summoners/na/MUEMUE-NA1",
+     "c": "Thresh",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Thresh.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797744060000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 0,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "sunhurtsmyeyes",
+        "h": "/lol/summoners/na/sunhurtsmyeyes-NA1",
+        "t": "Diamond 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 397,
+        "cw": 0,
+        "wards": "1 / 0"
+       },
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 0,
+        "opr": "",
+        "dmg": 75,
+        "taken": 258,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,161",
+        "op": 0,
+        "opr": "",
+        "dmg": 54,
+        "taken": 72,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 42,
+        "taken": 267,
+        "cw": 0,
+        "wards": "1 / 0"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "Johny Matis",
+        "h": "/lol/summoners/na/Johny%20Matis-NA1",
+        "t": "Master 146",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 8,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "The pipi",
+        "h": "/lol/summoners/na/The%20pipi-NA1",
+        "t": "Emerald 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 281,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "Beans",
+        "h": "/lol/summoners/na/Beans-117",
+        "t": "Platinum 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 258,
+        "taken": 170,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "My boi Kirito",
+        "h": "/lol/summoners/na/My%20boi%20Kirito-NA1",
+        "t": "Emerald 2",
+        "op": 0,
+        "opr": "",
+        "dmg": 132,
+        "taken": 96,
+        "cw": 0,
+        "wards": "1 / 0"
+       },
+       {
+        "n": "MUEMUE",
+        "h": "/lol/summoners/na/MUEMUE-NA1",
+        "t": "",
+        "op": 0,
+        "opr": "",
+        "dmg": 181,
+        "taken": 0,
+        "cw": 0,
+        "wards": "0 / 0"
+       }
+      ]
+     }
+    ],
+    "obj": []
+   },
+   "firstSeen": 1797744418531,
+   "shot": "g_4b6abbc452.jpg",
+   "roast": "Remake. Even the game gave up on this one."
   }
  },
  "tz": "America/Toronto"
