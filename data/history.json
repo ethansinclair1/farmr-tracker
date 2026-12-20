@@ -32034,9 +32034,266 @@
      }
     ]
    },
-   "firstSeen": 1797740990618,
+   "roast": "8/6/9 win on Katarina. Ugly, lucky, and he'll still call it a carry.",
    "shot": "g_24bba5cfe9.jpg",
-   "roast": "8/6/9 win on Katarina. Ugly, lucky, and he'll still call it a carry."
+   "firstSeen": 1797740990618
+  },
+  "Ranked 5s|12/19/2026, 11:51 PM|Jhin|1m 33s": {
+   "id": "Ranked 5s|12/19/2026, 11:51 PM|Jhin|1m 33s",
+   "queue": "Ranked 5s",
+   "date": "12/19/2026, 11:51 PM",
+   "result": "Remake",
+   "win": false,
+   "remake": true,
+   "champ": {
+    "n": "Jhin",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+   },
+   "level": 1,
+   "duration": "1m 33s",
+   "minutes": 1.55,
+   "k": 0,
+   "d": 0,
+   "a": 0,
+   "kda": "0.00",
+   "kp": 0,
+   "cs": 2,
+   "csm": 1.3,
+   "laning": null,
+   "avgTier": "Emerald 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Doran's Helm",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1120.png"
+    },
+    {
+     "n": "Health Potion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2003.png"
+    },
+    {
+     "n": "Stealth Ward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3340.png"
+    },
+    {
+     "n": "Bot Lane Quest",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1202.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Barrier",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerBarrier.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kennen.png"
+    },
+    {
+     "n": "sunhurtsmyeyes",
+     "h": "/lol/summoners/na/sunhurtsmyeyes-NA1",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malphite.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Hwei",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hwei.png"
+    },
+    {
+     "n": "African Investor",
+     "h": "/lol/summoners/na/African%20Investor-AFCA",
+     "c": "Shen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Shen.png"
+    },
+    {
+     "n": "Winter",
+     "h": "/lol/summoners/na/Winter-COMP",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "Bobates",
+     "h": "/lol/summoners/na/Bobates-NA1",
+     "c": "Malzahar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malzahar.png"
+    },
+    {
+     "n": "Broter Bilo",
+     "h": "/lol/summoners/na/Broter%20Bilo-4387",
+     "c": "Yunara",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yunara.png"
+    },
+    {
+     "n": "Penguinator766",
+     "h": "/lol/summoners/na/Penguinator766-7982",
+     "c": "Milio",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Milio.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797742260000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "EmeraldFinalBoss",
+        "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+        "t": "Emerald 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 0,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "sunhurtsmyeyes",
+        "h": "/lol/summoners/na/sunhurtsmyeyes-NA1",
+        "t": "Diamond 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 483,
+        "cw": 0,
+        "wards": "1 / 0"
+       },
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 106,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,161",
+        "op": 0,
+        "opr": "",
+        "dmg": 266,
+        "taken": 528,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 499,
+        "taken": 434,
+        "cw": 0,
+        "wards": "1 / 0"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "African Investor",
+        "h": "/lol/summoners/na/African%20Investor-AFCA",
+        "t": "Emerald 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 16,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "Winter",
+        "h": "/lol/summoners/na/Winter-COMP",
+        "t": "Diamond 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 529,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "Bobates",
+        "h": "/lol/summoners/na/Bobates-NA1",
+        "t": "",
+        "op": 0,
+        "opr": "",
+        "dmg": 106,
+        "taken": 114,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "Broter Bilo",
+        "h": "/lol/summoners/na/Broter%20Bilo-4387",
+        "t": "Master 98",
+        "op": 0,
+        "opr": "",
+        "dmg": 708,
+        "taken": 470,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "Penguinator766",
+        "h": "/lol/summoners/na/Penguinator766-7982",
+        "t": "Diamond 4",
+        "op": 0,
+        "opr": "",
+        "dmg": 200,
+        "taken": 313,
+        "cw": 0,
+        "wards": "0 / 0"
+       }
+      ]
+     }
+    ],
+    "obj": []
+   },
+   "firstSeen": 1797742431041,
+   "shot": "g_13c967d0e3.jpg",
+   "roast": "Remake. Even the game gave up on this one."
   }
  },
  "tz": "America/Toronto"
