@@ -32721,7 +32721,7 @@
     58
    ],
    "avgTier": "Master 970",
-   "lp": null,
+   "lp": -31,
    "items": [
     {
      "n": "Hextech Rocketbelt",
@@ -32980,9 +32980,9 @@
      }
     ]
    },
-   "firstSeen": 1797799067587,
+   "roast": "A 8/5/4 loss on Cho'Gath. Useless. The LP doesn't care about effort and neither do we.",
    "shot": "g_958459e219.jpg",
-   "roast": "A 8/5/4 loss on Cho'Gath. Useless. The LP doesn't care about effort and neither do we."
+   "firstSeen": 1797799067587
   }
  },
  "tz": "America/Toronto"

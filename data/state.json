@@ -1,7 +1,7 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "066c5b95cf",
+ "sig": "bc3d2436cb",
  "rank": {
   "solo": {
    "tier": "Master",
@@ -17,7 +17,7 @@
   }
  },
  "pendingLp": {
-  "solo": "Ranked Solo/Duo|12/20/2026, 3:36 PM|Cho'Gath|26m 35s",
+  "solo": null,
   "flex": null
  }
 }
