@@ -32712,7 +32712,7 @@
     55
    ],
    "avgTier": "Master 862",
-   "lp": null,
+   "lp": 29,
    "items": [
     {
      "n": "Riftmaker",
@@ -32975,9 +32975,9 @@
      }
     ]
    },
-   "firstSeen": 1797804186446,
+   "roast": "15/5/11 on Sylas, 74% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_72173dacad.jpg",
-   "roast": "15/5/11 on Sylas, 74% KP. Decent, but the team did half the work. Don't let it go to your head."
+   "firstSeen": 1797804186446
   }
  },
  "tz": "America/Toronto"
