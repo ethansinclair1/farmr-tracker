@@ -1,24 +1,24 @@
 {
- "sig": "f99dceaa1f",
+ "sig": "e03295616b",
  "report": {
-  "roast": "0W 1L, +0 LP. Bleeding LP like it's a hobby.",
+  "roast": "0W 2L, -62 LP. Not doing good today. Uninstall.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (1.0 vs 4.0 drakes a game). Be there before they spawn.",
-   "Low kill participation (52%). Stop farming while your team fights.",
-   "Stop dying - 6.0 deaths a game. Ward before face-checking."
+   "Low kill participation (36%). Stop farming while your team fights.",
+   "Stop dying - 5.5 deaths a game. Ward before face-checking.",
+   "Buy control wards - 0.5 a game is nothing."
   ],
   "ai": false,
   "wins": 0,
-  "losses": 1,
-  "k": 7,
-  "d": 6,
-  "a": 7,
-  "kda": 2.3333333333333335,
-  "csm": 7.171189979123173,
-  "kp": 52,
-  "lpNet": 0,
+  "losses": 2,
+  "k": 4.5,
+  "d": 5.5,
+  "a": 5,
+  "kda": 1.7272727272727273,
+  "csm": 7.559171597633137,
+  "kp": 35.5,
+  "lpNet": -62,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
