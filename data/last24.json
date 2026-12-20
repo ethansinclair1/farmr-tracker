@@ -1,24 +1,24 @@
 {
- "sig": "e4e8312d05",
+ "sig": "5f0634a9a0",
  "report": {
-  "roast": "1W 3L, -93 LP. Log off and hand the account to someone who can play.",
+  "roast": "2W 3L, -35 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (2.0 vs 2.8 drakes a game). Be there before they spawn.",
+   "Take objectives: losing dragons/grubs (1.8 vs 3.0 drakes a game). Be there before they spawn.",
    "Low kill participation (52%). Stop farming while your team fights.",
-   "Stop dying - 5.3 deaths a game. Ward before face-checking."
+   "Stop dying - 5.4 deaths a game. Ward before face-checking."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 3,
-  "k": 8,
-  "d": 5.25,
-  "a": 6.25,
-  "kda": 2.7142857142857144,
-  "csm": 7.305507532724131,
-  "kp": 52,
-  "lpNet": -93,
+  "k": 7.4,
+  "d": 5.4,
+  "a": 6,
+  "kda": 2.4814814814814814,
+  "csm": 7.321051041981275,
+  "kp": 51.6,
+  "lpNet": -35,
   "ints": 0,
-  "games": 4
+  "games": 5
  },
  "v": 3
 }
