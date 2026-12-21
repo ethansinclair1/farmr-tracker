@@ -33122,6 +33122,300 @@
    "roast": "Win on Sion (5/6/5). Got carried and the 7.4 CS/min proves it.",
    "shot": "g_117ffcd3b3.jpg",
    "firstSeen": 1797808059507
+  },
+  "Ranked Solo/Duo|12/20/2026, 7:22 PM|Sylas|31m 11s": {
+   "id": "Ranked Solo/Duo|12/20/2026, 7:22 PM|Sylas|31m 11s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/20/2026, 7:22 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Sylas",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+   },
+   "level": 16,
+   "duration": "31m 11s",
+   "minutes": 31.183333333333334,
+   "k": 7,
+   "d": 6,
+   "a": 11,
+   "kda": "3.00",
+   "kp": 53,
+   "cs": 185,
+   "csm": 5.9,
+   "laning": [
+    44,
+    56
+   ],
+   "avgTier": "Master 1,409",
+   "lp": 58,
+   "items": [
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4633.png"
+    },
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3152.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3157.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Bloodletter's Curse",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/8010.png"
+    },
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1082.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Lazzaro",
+     "h": "/lol/summoners/na/Lazzaro-NA1",
+     "c": "Quinn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Quinn.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "Herman",
+     "h": "/lol/summoners/na/Herman-51124",
+     "c": "Taliyah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Taliyah.png"
+    },
+    {
+     "n": "Alune",
+     "h": "/lol/summoners/na/Alune-WASD",
+     "c": "Zeri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zeri.png"
+    },
+    {
+     "n": "Kenikaze",
+     "h": "/lol/summoners/na/Kenikaze-NA2",
+     "c": "Rakan",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rakan.png"
+    },
+    {
+     "n": "Soodthedude19",
+     "h": "/lol/summoners/na/Soodthedude19-MissU",
+     "c": "Ornn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ornn.png"
+    },
+    {
+     "n": "JokerStatus",
+     "h": "/lol/summoners/na/JokerStatus-NA1",
+     "c": "Jarvan IV",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/JarvanIV.png"
+    },
+    {
+     "n": "FAT DMB PIG CHUD",
+     "h": "/lol/summoners/na/FAT%20DMB%20PIG%20CHUD-OINK",
+     "c": "Fiora",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Fiora.png"
+    },
+    {
+     "n": "virtual tears",
+     "h": "/lol/summoners/na/virtual%20tears-rawr",
+     "c": "Vayne",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vayne.png"
+    },
+    {
+     "n": "korean dog",
+     "h": "/lol/summoners/na/korean%20dog-NA1",
+     "c": "Pyke",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pyke.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797812520000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Lazzaro",
+        "h": "/lol/summoners/na/Lazzaro-NA1",
+        "t": "Grandmaster 1,851",
+        "op": 6.8,
+        "opr": "2nd",
+        "dmg": 35718,
+        "taken": 24822,
+        "cw": 0,
+        "wards": "10 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,126",
+        "op": 5.8,
+        "opr": "3rd",
+        "dmg": 18498,
+        "taken": 36719,
+        "cw": 0,
+        "wards": "1 / 5"
+       },
+       {
+        "n": "Herman",
+        "h": "/lol/summoners/na/Herman-51124",
+        "t": "Grandmaster 1,591",
+        "op": 5.4,
+        "opr": "4th",
+        "dmg": 20165,
+        "taken": 17638,
+        "cw": 1,
+        "wards": "10 / 0"
+       },
+       {
+        "n": "Alune",
+        "h": "/lol/summoners/na/Alune-WASD",
+        "t": "Grandmaster 1,700",
+        "op": 8.2,
+        "opr": "MVP",
+        "dmg": 33621,
+        "taken": 24816,
+        "cw": 1,
+        "wards": "11 / 11"
+       },
+       {
+        "n": "Kenikaze",
+        "h": "/lol/summoners/na/Kenikaze-NA2",
+        "t": "Master 797",
+        "op": 4.5,
+        "opr": "7th",
+        "dmg": 4159,
+        "taken": 23478,
+        "cw": 11,
+        "wards": "48 / 8"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Soodthedude19",
+        "h": "/lol/summoners/na/Soodthedude19-MissU",
+        "t": "Grandmaster 1,368",
+        "op": 3.4,
+        "opr": "9th",
+        "dmg": 18431,
+        "taken": 36672,
+        "cw": 0,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "JokerStatus",
+        "h": "/lol/summoners/na/JokerStatus-NA1",
+        "t": "Master 1,212",
+        "op": 5.3,
+        "opr": "ACE",
+        "dmg": 18066,
+        "taken": 26133,
+        "cw": 2,
+        "wards": "5 / 3"
+       },
+       {
+        "n": "FAT DMB PIG CHUD",
+        "h": "/lol/summoners/na/FAT%20DMB%20PIG%20CHUD-OINK",
+        "t": "Grandmaster 1,823",
+        "op": 3.3,
+        "opr": "10th",
+        "dmg": 16976,
+        "taken": 31644,
+        "cw": 0,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "virtual tears",
+        "h": "/lol/summoners/na/virtual%20tears-rawr",
+        "t": "Master 866",
+        "op": 4.7,
+        "opr": "6th",
+        "dmg": 26229,
+        "taken": 21045,
+        "cw": 0,
+        "wards": "8 / 4"
+       },
+       {
+        "n": "korean dog",
+        "h": "/lol/summoners/na/korean%20dog-NA1",
+        "t": "Grandmaster 1,756",
+        "op": 3.8,
+        "opr": "8th",
+        "dmg": 12428,
+        "taken": 20365,
+        "cw": 15,
+        "wards": "48 / 16"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 1,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 9,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 4,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 9,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1797812637340,
+   "shot": "g_79100d0f38.jpg",
+   "lpCalc": true,
+   "roast": "7/6/11 win on Sylas. Ugly, lucky, and he'll still call it a carry."
   }
  },
  "tz": "America/Toronto"
