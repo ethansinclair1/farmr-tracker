@@ -40645,7 +40645,7 @@
     53
    ],
    "avgTier": "Master 747",
-   "lp": null,
+   "lp": -32,
    "items": [
     {
      "n": "Solstice Sleigh",
@@ -40904,9 +40904,9 @@
      }
     ]
    },
-   "firstSeen": 1797975026589,
+   "roast": "12 deaths. The enemy team should be paying 12 cents in rent for living in this player's jungle.",
    "shot": "g_564d011e0a.jpg",
-   "roast": "12 deaths. The enemy team should be paying 12 cents in rent for living in this player's jungle."
+   "firstSeen": 1797975026589
   }
  },
  "tz": "America/Toronto"
