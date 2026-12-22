@@ -40907,6 +40907,299 @@
    "roast": "12 deaths. The enemy team should be paying 12 cents in rent for living in this player's jungle.",
    "shot": "g_564d011e0a.jpg",
    "firstSeen": 1797975026589
+  },
+  "Ranked Solo/Duo|12/22/2026, 5:06 PM|Graves|35m 47s": {
+   "id": "Ranked Solo/Duo|12/22/2026, 5:06 PM|Graves|35m 47s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/22/2026, 5:06 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Graves",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Graves.png"
+   },
+   "level": 18,
+   "duration": "35m 47s",
+   "minutes": 35.78333333333333,
+   "k": 11,
+   "d": 5,
+   "a": 6,
+   "kda": "3.40",
+   "kp": 55,
+   "cs": 307,
+   "csm": 8.6,
+   "laning": [
+    64,
+    36
+   ],
+   "avgTier": "Master 1,132",
+   "lp": null,
+   "items": [
+    {
+     "n": "The Collector",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6676.png"
+    },
+    {
+     "n": "Umbral Glaive",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3179.png"
+    },
+    {
+     "n": "Lord Dominik's Regards",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3036.png"
+    },
+    {
+     "n": "Infinity Edge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3031.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Immortal Shieldbow",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6673.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Complexinq",
+     "h": "/lol/summoners/na/Complexinq-ACE",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yone.png"
+    },
+    {
+     "n": "cewki",
+     "h": "/lol/summoners/na/cewki-meow",
+     "c": "Dr. Mundo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/DrMundo.png"
+    },
+    {
+     "n": "ChorionicMean",
+     "h": "/lol/summoners/na/ChorionicMean-NA1",
+     "c": "Akshan",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Akshan.png"
+    },
+    {
+     "n": "IceCreamUScream",
+     "h": "/lol/summoners/na/IceCreamUScream-NA1",
+     "c": "Kog'Maw",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/KogMaw.png"
+    },
+    {
+     "n": "Azul Phoenix",
+     "h": "/lol/summoners/na/Azul%20Phoenix-ZIL",
+     "c": "Zilean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zilean.png"
+    },
+    {
+     "n": "Sage0fRage",
+     "h": "/lol/summoners/na/Sage0fRage-NA1",
+     "c": "Ornn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ornn.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Graves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Graves.png"
+    },
+    {
+     "n": "Ashμri",
+     "h": "/lol/summoners/na/Ash%CE%BCri-NA1",
+     "c": "Syndra",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Syndra.png"
+    },
+    {
+     "n": "TheePaint",
+     "h": "/lol/summoners/na/TheePaint-YUMMY",
+     "c": "Ezreal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ezreal.png"
+    },
+    {
+     "n": "Virtuosa",
+     "h": "/lol/summoners/na/Virtuosa-arkni",
+     "c": "Sona",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sona.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1797977160000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "Sage0fRage",
+        "h": "/lol/summoners/na/Sage0fRage-NA1",
+        "t": "Master 1,274",
+        "op": 3.8,
+        "opr": "7th",
+        "dmg": 20209,
+        "taken": 43905,
+        "cw": 0,
+        "wards": "13 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,152",
+        "op": 5.9,
+        "opr": "4th",
+        "dmg": 43416,
+        "taken": 27571,
+        "cw": 1,
+        "wards": "4 / 11"
+       },
+       {
+        "n": "Ashμri",
+        "h": "/lol/summoners/na/Ash%CE%BCri-NA1",
+        "t": "Master 1,167",
+        "op": 6.5,
+        "opr": "2nd",
+        "dmg": 48312,
+        "taken": 35024,
+        "cw": 1,
+        "wards": "18 / 3"
+       },
+       {
+        "n": "TheePaint",
+        "h": "/lol/summoners/na/TheePaint-YUMMY",
+        "t": "Master 761",
+        "op": 6.5,
+        "opr": "3rd",
+        "dmg": 65070,
+        "taken": 23953,
+        "cw": 0,
+        "wards": "12 / 1"
+       },
+       {
+        "n": "Virtuosa",
+        "h": "/lol/summoners/na/Virtuosa-arkni",
+        "t": "Grandmaster 1,618",
+        "op": 7.3,
+        "opr": "MVP",
+        "dmg": 26653,
+        "taken": 32438,
+        "cw": 10,
+        "wards": "46 / 9"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Complexinq",
+        "h": "/lol/summoners/na/Complexinq-ACE",
+        "t": "Grandmaster 1,680",
+        "op": 3.4,
+        "opr": "8th",
+        "dmg": 24874,
+        "taken": 28023,
+        "cw": 0,
+        "wards": "14 / 1"
+       },
+       {
+        "n": "cewki",
+        "h": "/lol/summoners/na/cewki-meow",
+        "t": "Master 660",
+        "op": 1.8,
+        "opr": "10th",
+        "dmg": 26143,
+        "taken": 96739,
+        "cw": 0,
+        "wards": "3 / 5"
+       },
+       {
+        "n": "ChorionicMean",
+        "h": "/lol/summoners/na/ChorionicMean-NA1",
+        "t": "Master 1,258",
+        "op": 2.4,
+        "opr": "9th",
+        "dmg": 30925,
+        "taken": 39077,
+        "cw": 4,
+        "wards": "14 / 6"
+       },
+       {
+        "n": "IceCreamUScream",
+        "h": "/lol/summoners/na/IceCreamUScream-NA1",
+        "t": "Master 846",
+        "op": 5.5,
+        "opr": "ACE",
+        "dmg": 55297,
+        "taken": 36225,
+        "cw": 0,
+        "wards": "9 / 4"
+       },
+       {
+        "n": "Azul Phoenix",
+        "h": "/lol/summoners/na/Azul%20Phoenix-ZIL",
+        "t": "Master 906",
+        "op": 4.5,
+        "opr": "6th",
+        "dmg": 6428,
+        "taken": 39227,
+        "cw": 0,
+        "wards": "50 / 12"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 2,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 9,
+      "Inhibitor": 2
+     },
+     {
+      "Baron": 0,
+      "Dragon": 3,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 4,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1797977424223,
+   "shot": "g_3c5ed750ed.jpg",
+   "roast": "Win on Graves (11/5/6). Got carried and the 8.6 CS/min proves it."
   }
  },
  "tz": "America/Toronto"

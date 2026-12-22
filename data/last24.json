@@ -1,24 +1,24 @@
 {
- "sig": "08372d6ad7",
+ "sig": "a10bee27bd",
  "report": {
-  "roast": "0W 1L, +0 LP - and a 1/12/15 int in there. Uninstall.",
+  "roast": "Inted a 1/12/15 Alistar. Embarrassing. 1W 1L, -32 LP.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (1.0 vs 2.0 drakes a game). Be there before they spawn.",
-   "Stop dying - 12.0 deaths a game. Ward before face-checking.",
-   "Farm more: 1.3 CS/min. Clear camps between fights."
+   "Stop dying - 8.5 deaths a game. Ward before face-checking.",
+   "Farm more: 5.7 CS/min. Clear camps between fights.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 0,
+  "wins": 1,
   "losses": 1,
-  "k": 1,
-  "d": 12,
-  "a": 15,
-  "kda": 1.3333333333333333,
-  "csm": 1.2907702984038862,
-  "kp": 67,
-  "lpNet": 0,
+  "k": 6,
+  "d": 8.5,
+  "a": 10.5,
+  "kda": 1.9411764705882353,
+  "csm": 5.6521739130434785,
+  "kp": 61,
+  "lpNet": -32,
   "ints": 1,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
