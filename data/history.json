@@ -41785,6 +41785,151 @@
    "detail": null,
    "firstSeen": 1797910091071,
    "shot": "g_c4c9047717.jpg"
+  },
+  "Normal|12/21/2026, 10:22 PM|Taliyah|28m 23s": {
+   "id": "Normal|12/21/2026, 10:22 PM|Taliyah|28m 23s",
+   "queue": "Normal",
+   "date": "12/21/2026, 10:22 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Taliyah",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Taliyah.png"
+   },
+   "level": 15,
+   "duration": "28m 23s",
+   "minutes": 28.383333333333333,
+   "k": 8,
+   "d": 10,
+   "a": 11,
+   "kda": "1.90",
+   "kp": 61,
+   "cs": 184,
+   "csm": 6.5,
+   "laning": [
+    47,
+    53
+   ],
+   "avgTier": "Diamond 4",
+   "lp": null,
+   "items": [
+    {
+     "n": "Doran's Ring",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1056.png"
+    },
+    {
+     "n": "Luden's Echo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6655.png"
+    },
+    {
+     "n": "Shadowflame",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4645.png"
+    },
+    {
+     "n": "Rylai's Crystal Scepter",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3116.png"
+    },
+    {
+     "n": "Rabadon's Deathcap",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3089.png"
+    },
+    {
+     "n": "Farsight Alteration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3363.png"
+    },
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Heal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHeal.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Dark Harvest",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8128.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "elijah fox",
+     "h": "/lol/summoners/na/elijah%20fox-1232",
+     "c": "Jax",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jax.png"
+    },
+    {
+     "n": "DesperateGOD999",
+     "h": "/lol/summoners/na/DesperateGOD999-0510",
+     "c": "Jarvan IV",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/JarvanIV.png"
+    },
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kennen.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Taliyah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Taliyah.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Pantheon",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+    },
+    {
+     "n": "RenegadeBones",
+     "h": "/lol/summoners/na/RenegadeBones-NA1",
+     "c": "Ornn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ornn.png"
+    },
+    {
+     "n": "Jummeh",
+     "h": "/lol/summoners/na/Jummeh-NA1",
+     "c": "Warwick",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Warwick.png"
+    },
+    {
+     "n": "Grimsby",
+     "h": "/lol/summoners/na/Grimsby-BEAR",
+     "c": "Malzahar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malzahar.png"
+    },
+    {
+     "n": "kuromi",
+     "h": "/lol/summoners/na/kuromi-9912",
+     "c": "Draven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Draven.png"
+    },
+    {
+     "n": "Jammiñ",
+     "h": "/lol/summoners/na/Jammi%C3%B1-NA1",
+     "c": "Senna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Senna.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797909720000,
+   "detail": null,
+   "firstSeen": 1797910846660,
+   "shot": "g_6d8831d3b7.jpg"
   }
  },
  "tz": "America/Toronto"
