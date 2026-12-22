@@ -41928,8 +41928,157 @@
    "team": 0,
    "ts": 1797909720000,
    "detail": null,
-   "firstSeen": 1797910846660,
-   "shot": "g_6d8831d3b7.jpg"
+   "shot": "g_6d8831d3b7.jpg",
+   "firstSeen": 1797910846660
+  },
+  "Normal|12/21/2026, 11:03 PM|Zeri|36m 12s": {
+   "id": "Normal|12/21/2026, 11:03 PM|Zeri|36m 12s",
+   "queue": "Normal",
+   "date": "12/21/2026, 11:03 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Zeri",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zeri.png"
+   },
+   "level": 18,
+   "duration": "36m 12s",
+   "minutes": 36.2,
+   "k": 24,
+   "d": 9,
+   "a": 9,
+   "kda": "3.67",
+   "kp": 67,
+   "cs": 295,
+   "csm": 8.1,
+   "laning": [
+    58,
+    42
+   ],
+   "avgTier": "Emerald 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Bloodthirster",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3072.png"
+    },
+    {
+     "n": "Stormrazor",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3095.png"
+    },
+    {
+     "n": "Guardian Angel",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3026.png"
+    },
+    {
+     "n": "Infinity Edge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3031.png"
+    },
+    {
+     "n": "Mortal Reminder",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3033.png"
+    },
+    {
+     "n": "Runaan's Hurricane",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3085.png"
+    },
+    {
+     "n": "Farsight Alteration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3363.png"
+    },
+    {
+     "n": "Berserker's Greaves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3006.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Barrier",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerBarrier.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "EmeraldFinalBoss",
+     "h": "/lol/summoners/na/EmeraldFinalBoss-BpFan",
+     "c": "Cho'Gath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Chogath.png"
+    },
+    {
+     "n": "DesperateGOD999",
+     "h": "/lol/summoners/na/DesperateGOD999-0510",
+     "c": "Graves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Graves.png"
+    },
+    {
+     "n": "chennyboy",
+     "h": "/lol/summoners/na/chennyboy-NA1",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yone.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Zeri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zeri.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Malzahar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malzahar.png"
+    },
+    {
+     "n": "GeoPangi",
+     "h": "/lol/summoners/na/GeoPangi-NA1",
+     "c": "Darius",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Darius.png"
+    },
+    {
+     "n": "pingar black",
+     "h": "/lol/summoners/na/pingar%20black-soy",
+     "c": "Kai'Sa",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kaisa.png"
+    },
+    {
+     "n": "CritHappens",
+     "h": "/lol/summoners/na/CritHappens-Jesus",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png"
+    },
+    {
+     "n": "Velveeta",
+     "h": "/lol/summoners/na/Velveeta-YVR",
+     "c": "Volibear",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Volibear.png"
+    },
+    {
+     "n": "milkis",
+     "h": "/lol/summoners/na/milkis-henny",
+     "c": "Milio",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Milio.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797912180000,
+   "detail": null,
+   "firstSeen": 1797913250014,
+   "shot": "g_33aa2223d9.jpg"
   }
  },
  "tz": "America/Toronto"
