@@ -40934,7 +40934,7 @@
     36
    ],
    "avgTier": "Master 1,132",
-   "lp": null,
+   "lp": 29,
    "items": [
     {
      "n": "The Collector",
@@ -41197,9 +41197,9 @@
      }
     ]
    },
-   "firstSeen": 1797977424223,
+   "roast": "Win on Graves (11/5/6). Got carried and the 8.6 CS/min proves it.",
    "shot": "g_3c5ed750ed.jpg",
-   "roast": "Win on Graves (11/5/6). Got carried and the 8.6 CS/min proves it."
+   "firstSeen": 1797977424223
   }
  },
  "tz": "America/Toronto"
