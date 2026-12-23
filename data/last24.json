@@ -1,24 +1,24 @@
 {
- "sig": "4042867d21",
+ "sig": "04a47b2eab",
  "report": {
-  "roast": "0W 1L, -32 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "1W 1L, -3 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
-   "Low kill participation (50%). Stop farming while your team fights.",
-   "Stop dying - 6.0 deaths a game. Ward before face-checking.",
-   "Farm more: 6.6 CS/min. Clear camps between fights."
+   "Low kill participation (47%). Stop farming while your team fights.",
+   "Losing the early game - plan the first clear and gank the winning lane.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 0,
+  "wins": 1,
   "losses": 1,
-  "k": 2,
-  "d": 6,
-  "a": 3,
-  "kda": 0.8333333333333334,
-  "csm": 6.642388929351784,
-  "kp": 50,
-  "lpNet": -32,
+  "k": 3,
+  "d": 3.5,
+  "a": 4.5,
+  "kda": 2.142857142857143,
+  "csm": 8.509615384615385,
+  "kp": 46.5,
+  "lpNet": -3,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }

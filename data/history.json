@@ -41054,10 +41054,295 @@
      }
     ]
    },
-   "firstSeen": 1798006380728,
+   "roast": "Lost on Sylas (2/6/3). He'll blame the team. The op.gg says otherwise.",
    "shot": "g_9a3fdf8ded.jpg",
+   "firstSeen": 1798006380728
+  },
+  "Ranked Solo/Duo|12/23/2026, 1:42 AM|Graves|25m 39s": {
+   "id": "Ranked Solo/Duo|12/23/2026, 1:42 AM|Graves|25m 39s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/23/2026, 1:42 AM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Graves",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Graves.png"
+   },
+   "level": 16,
+   "duration": "25m 39s",
+   "minutes": 25.65,
+   "k": 4,
+   "d": 1,
+   "a": 6,
+   "kda": "10.00",
+   "kp": 43,
+   "cs": 261,
+   "csm": 10.2,
+   "laning": [
+    47,
+    53
+   ],
+   "avgTier": "Master 909",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Sundered Sky",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6610.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Umbral Glaive",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3179.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Flaming Hot",
+     "h": "/lol/summoners/na/Flaming%20Hot-SHtmo",
+     "c": "Teemo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Teemo.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Graves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Graves.png"
+    },
+    {
+     "n": "goongi",
+     "h": "/lol/summoners/na/goongi-000",
+     "c": "Akali",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Akali.png"
+    },
+    {
+     "n": "TyChee",
+     "h": "/lol/summoners/na/TyChee-1437",
+     "c": "Draven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Draven.png"
+    },
+    {
+     "n": "DWEDZ",
+     "h": "/lol/summoners/na/DWEDZ-001",
+     "c": "Thresh",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Thresh.png"
+    },
+    {
+     "n": "Zhao Yu Liang",
+     "h": "/lol/summoners/na/Zhao%20Yu%20Liang-wff0",
+     "c": "Ornn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ornn.png"
+    },
+    {
+     "n": "171KevinTTV",
+     "h": "/lol/summoners/na/171KevinTTV-Luee",
+     "c": "Kayn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kayn.png"
+    },
+    {
+     "n": "FRYST TWTV",
+     "h": "/lol/summoners/na/FRYST%20TWTV-531",
+     "c": "Locke",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Locke.png"
+    },
+    {
+     "n": "Veniferous",
+     "h": "/lol/summoners/na/Veniferous-1347",
+     "c": "Kog'Maw",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/KogMaw.png"
+    },
+    {
+     "n": "TheBossVB",
+     "h": "/lol/summoners/na/TheBossVB-NA1",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Alistar.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798008120000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Flaming Hot",
+        "h": "/lol/summoners/na/Flaming%20Hot-SHtmo",
+        "t": "Master 809",
+        "op": 5.2,
+        "opr": "5th",
+        "dmg": 23663,
+        "taken": 14343,
+        "cw": 0,
+        "wards": "6 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,178",
+        "op": 7.4,
+        "opr": "3rd",
+        "dmg": 22367,
+        "taken": 25434,
+        "cw": 1,
+        "wards": "8 / 10"
+       },
+       {
+        "n": "goongi",
+        "h": "/lol/summoners/na/goongi-000",
+        "t": "Master 523",
+        "op": 6.4,
+        "opr": "4th",
+        "dmg": 24161,
+        "taken": 22433,
+        "cw": 0,
+        "wards": "9 / 1"
+       },
+       {
+        "n": "TyChee",
+        "h": "/lol/summoners/na/TyChee-1437",
+        "t": "Master 1,218",
+        "op": 8.7,
+        "opr": "MVP",
+        "dmg": 21271,
+        "taken": 8497,
+        "cw": 0,
+        "wards": "5 / 0"
+       },
+       {
+        "n": "DWEDZ",
+        "h": "/lol/summoners/na/DWEDZ-001",
+        "t": "Master 462",
+        "op": 7.7,
+        "opr": "2nd",
+        "dmg": 5871,
+        "taken": 8924,
+        "cw": 12,
+        "wards": "33 / 8"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Zhao Yu Liang",
+        "h": "/lol/summoners/na/Zhao%20Yu%20Liang-wff0",
+        "t": "Master 593",
+        "op": 2.3,
+        "opr": "7th",
+        "dmg": 12884,
+        "taken": 34880,
+        "cw": 0,
+        "wards": "8 / 0"
+       },
+       {
+        "n": "171KevinTTV",
+        "h": "/lol/summoners/na/171KevinTTV-Luee",
+        "t": "Master 617",
+        "op": 4.8,
+        "opr": "ACE",
+        "dmg": 15511,
+        "taken": 25026,
+        "cw": 0,
+        "wards": "3 / 5"
+       },
+       {
+        "n": "FRYST TWTV",
+        "h": "/lol/summoners/na/FRYST%20TWTV-531",
+        "t": "Grandmaster 1,726",
+        "op": 1.7,
+        "opr": "9th",
+        "dmg": 10413,
+        "taken": 21293,
+        "cw": 1,
+        "wards": "4 / 3"
+       },
+       {
+        "n": "Veniferous",
+        "h": "/lol/summoners/na/Veniferous-1347",
+        "t": "Grandmaster 1,506",
+        "op": 2.1,
+        "opr": "8th",
+        "dmg": 13963,
+        "taken": 15179,
+        "cw": 2,
+        "wards": "11 / 2"
+       },
+       {
+        "n": "TheBossVB",
+        "h": "/lol/summoners/na/TheBossVB-NA1",
+        "t": "Master 456",
+        "op": 1.4,
+        "opr": "10th",
+        "dmg": 2285,
+        "taken": 18920,
+        "cw": 14,
+        "wards": "31 / 6"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 4,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 11,
+      "Inhibitor": 3
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 2,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798008302679,
+   "shot": "g_29ef56d185.jpg",
    "lpCalc": true,
-   "roast": "Lost on Sylas (2/6/3). He'll blame the team. The op.gg says otherwise."
+   "roast": "Win on Graves (4/1/6). Got carried and the 10.2 CS/min proves it."
   }
  },
  "tz": "America/Toronto"
