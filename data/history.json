@@ -1,583 +1,5 @@
 {
  "games": {
-  "Ranked Flex|11/22/2026, 7:00 PM|Sylas|34m 48s": {
-   "id": "Ranked Flex|11/22/2026, 7:00 PM|Sylas|34m 48s",
-   "queue": "Ranked Flex",
-   "date": "11/22/2026, 7:00 PM",
-   "result": "Defeat",
-   "win": false,
-   "remake": false,
-   "champ": {
-    "n": "Sylas",
-    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sylas.png"
-   },
-   "level": 17,
-   "duration": "34m 48s",
-   "minutes": 34.8,
-   "k": 2,
-   "d": 5,
-   "a": 6,
-   "kda": "1.60",
-   "kp": 80,
-   "cs": 242,
-   "csm": 7,
-   "laning": [
-    47,
-    53
-   ],
-   "avgTier": "Master 80",
-   "lp": -10,
-   "items": [
-    {
-     "n": "Ionian Boots of Lucidity",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3158.png"
-    },
-    {
-     "n": "Hextech Rocketbelt",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3152.png"
-    },
-    {
-     "n": "Liandry's Torment",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/6653.png"
-    },
-    {
-     "n": "Dark Seal",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1082.png"
-    },
-    {
-     "n": "Riftmaker",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/4633.png"
-    },
-    {
-     "n": "Haunting Guise",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3147.png"
-    },
-    {
-     "n": "Oracle Lens",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
-    },
-    {
-     "n": "Jungle Quest Reward",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
-    }
-   ],
-   "spells": [
-    {
-     "n": "Smite",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
-    },
-    {
-     "n": "Flash",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
-    }
-   ],
-   "runes": [
-    {
-     "n": "Conqueror",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8010.png"
-    },
-    {
-     "n": "Inspiration",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
-    }
-   ],
-   "players": [
-    {
-     "n": "Summoner V",
-     "h": "/lol/summoners/na/Summoner%20V-NA1",
-     "c": "Illaoi",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Illaoi.png"
-    },
-    {
-     "n": "FullClearDeluxe",
-     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
-     "c": "Sylas",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sylas.png"
-    },
-    {
-     "n": "Sapphiris",
-     "h": "/lol/summoners/na/Sapphiris-Vex",
-     "c": "Xerath",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Xerath.png"
-    },
-    {
-     "n": "Hatred",
-     "h": "/lol/summoners/na/Hatred-789",
-     "c": "Kindred",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kindred.png"
-    },
-    {
-     "n": "Nimits",
-     "h": "/lol/summoners/na/Nimits-NA1",
-     "c": "Taric",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Taric.png"
-    },
-    {
-     "n": "jcool25",
-     "h": "/lol/summoners/na/jcool25-23%2023",
-     "c": "Shen",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Shen.png"
-    },
-    {
-     "n": "k0nduit",
-     "h": "/lol/summoners/na/k0nduit-7511",
-     "c": "Cho'Gath",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Chogath.png"
-    },
-    {
-     "n": "Plan B Survivor",
-     "h": "/lol/summoners/na/Plan%20B%20Survivor-Lived",
-     "c": "Sejuani",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Sejuani.png"
-    },
-    {
-     "n": "Ighenvex",
-     "h": "/lol/summoners/na/Ighenvex-NA1",
-     "c": "Corki",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Corki.png"
-    },
-    {
-     "n": "HighSteaks",
-     "h": "/lol/summoners/na/HighSteaks-12345",
-     "c": "Yuumi",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yuumi.png"
-    }
-   ],
-   "team": 0,
-   "ts": 1795392000000,
-   "detail": {
-    "teams": [
-     {
-      "win": false,
-      "side": "blue",
-      "players": [
-       {
-        "n": "Summoner V",
-        "h": "/lol/summoners/na/Summoner%20V-NA1",
-        "t": "Diamond 1",
-        "op": 3.7,
-        "opr": "9th",
-        "dmg": 46339,
-        "taken": 48981,
-        "cw": 0,
-        "wards": "11 / 1"
-       },
-       {
-        "n": "FullClearDeluxe",
-        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
-        "t": "Emerald 4",
-        "op": 4.2,
-        "opr": "ACE",
-        "dmg": 23402,
-        "taken": 44859,
-        "cw": 0,
-        "wards": "3 / 6"
-       },
-       {
-        "n": "Sapphiris",
-        "h": "/lol/summoners/na/Sapphiris-Vex",
-        "t": "Emerald 1",
-        "op": 3.9,
-        "opr": "8th",
-        "dmg": 31514,
-        "taken": 19605,
-        "cw": 0,
-        "wards": "10 / 1"
-       },
-       {
-        "n": "Hatred",
-        "h": "/lol/summoners/na/Hatred-789",
-        "t": "Master 636",
-        "op": 3.9,
-        "opr": "7th",
-        "dmg": 15756,
-        "taken": 26951,
-        "cw": 1,
-        "wards": "13 / 4"
-       },
-       {
-        "n": "Nimits",
-        "h": "/lol/summoners/na/Nimits-NA1",
-        "t": "Emerald 1",
-        "op": 2.2,
-        "opr": "10th",
-        "dmg": 3547,
-        "taken": 30984,
-        "cw": 7,
-        "wards": "29 / 6"
-       }
-      ]
-     },
-     {
-      "win": true,
-      "side": "red",
-      "players": [
-       {
-        "n": "2018 Lebron goat",
-        "h": "/lol/summoners/na/2018%20Lebron%20goat-3030",
-        "t": "Master 483",
-        "op": 7.8,
-        "opr": "3rd",
-        "dmg": 24205,
-        "taken": 44033,
-        "cw": 0,
-        "wards": "11 / 1"
-       },
-       {
-        "n": "k0nduit",
-        "h": "/lol/summoners/na/k0nduit-7511",
-        "t": "Master 174",
-        "op": 6.2,
-        "opr": "4th",
-        "dmg": 19489,
-        "taken": 52273,
-        "cw": 0,
-        "wards": "2 / 7"
-       },
-       {
-        "n": "Plan B Survivor",
-        "h": "/lol/summoners/na/Plan%20B%20Survivor-Lived",
-        "t": "Grandmaster 702",
-        "op": 5.8,
-        "opr": "5th",
-        "dmg": 18129,
-        "taken": 34149,
-        "cw": 1,
-        "wards": "15 / 1"
-       },
-       {
-        "n": "Ighenvex",
-        "h": "/lol/summoners/na/Ighenvex-NA1",
-        "t": "Grandmaster 1,141",
-        "op": 10,
-        "opr": "MVP",
-        "dmg": 61331,
-        "taken": 30324,
-        "cw": 0,
-        "wards": "11 / 11"
-       },
-       {
-        "n": "HighSteaks",
-        "h": "/lol/summoners/na/HighSteaks-12345",
-        "t": "Emerald 3",
-        "op": 10,
-        "opr": "2nd",
-        "dmg": 13813,
-        "taken": 1140,
-        "cw": 2,
-        "wards": "20 / 2"
-       }
-      ]
-     }
-    ],
-    "obj": [
-     {
-      "Baron": 1,
-      "Dragon": 1,
-      "Rift Herald": 1,
-      "Void Grub": 3,
-      "Tower": 3,
-      "Inhibitor": 0
-     },
-     {
-      "Baron": 1,
-      "Dragon": 4,
-      "Rift Herald": 0,
-      "Void Grub": 0,
-      "Tower": 9,
-      "Inhibitor": 1
-     }
-    ]
-   },
-   "roast": "Lost on Sylas (2/5/6). He'll blame the team. The op.gg says otherwise.",
-   "shot": "g_dbb3145702.jpg",
-   "firstSeen": 1795392182532
-  },
-  "Ranked Flex|11/22/2026, 7:38 PM|Dr. Mundo|28m 00s": {
-   "id": "Ranked Flex|11/22/2026, 7:38 PM|Dr. Mundo|28m 00s",
-   "queue": "Ranked Flex",
-   "date": "11/22/2026, 7:38 PM",
-   "result": "Defeat",
-   "win": false,
-   "remake": false,
-   "champ": {
-    "n": "Dr. Mundo",
-    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/DrMundo.png"
-   },
-   "level": 14,
-   "duration": "28m 00s",
-   "minutes": 28,
-   "k": 4,
-   "d": 6,
-   "a": 9,
-   "kda": "2.17",
-   "kp": 39,
-   "cs": 173,
-   "csm": 6.2,
-   "laning": [
-    46,
-    54
-   ],
-   "avgTier": "Diamond 1",
-   "lp": -10,
-   "items": [
-    {
-     "n": "Dead Man's Plate",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3742.png"
-    },
-    {
-     "n": "Heartsteel",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3084.png"
-    },
-    {
-     "n": "Boots of Swiftness",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3009.png"
-    },
-    {
-     "n": "Spirit Visage",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3065.png"
-    },
-    {
-     "n": "Oracle Lens",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/3364.png"
-    },
-    {
-     "n": "Jungle Quest Reward",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/item/1209.png"
-    }
-   ],
-   "spells": [
-    {
-     "n": "Smite",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerSmite.png"
-    },
-    {
-     "n": "Flash",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/spell/SummonerFlash.png"
-    }
-   ],
-   "runes": [
-    {
-     "n": "Fleet Footwork",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perk/8021.png"
-    },
-    {
-     "n": "Inspiration",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/perkStyle/8300.png"
-    }
-   ],
-   "players": [
-    {
-     "n": "Summoner V",
-     "h": "/lol/summoners/na/Summoner%20V-NA1",
-     "c": "Illaoi",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Illaoi.png"
-    },
-    {
-     "n": "FullClearDeluxe",
-     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
-     "c": "Dr. Mundo",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/DrMundo.png"
-    },
-    {
-     "n": "Sapphiris",
-     "h": "/lol/summoners/na/Sapphiris-Vex",
-     "c": "Vex",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Vex.png"
-    },
-    {
-     "n": "Hatred",
-     "h": "/lol/summoners/na/Hatred-789",
-     "c": "Kindred",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Kindred.png"
-    },
-    {
-     "n": "Nimits",
-     "h": "/lol/summoners/na/Nimits-NA1",
-     "c": "Taric",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Taric.png"
-    },
-    {
-     "n": "Bitter",
-     "h": "/lol/summoners/na/Bitter-adc",
-     "c": "Gnar",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Gnar.png"
-    },
-    {
-     "n": "checca",
-     "h": "/lol/summoners/na/checca-0001",
-     "c": "Zac",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Zac.png"
-    },
-    {
-     "n": "lot",
-     "h": "/lol/summoners/na/lot-xoxo",
-     "c": "Lux",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Lux.png"
-    },
-    {
-     "n": "Chomey",
-     "h": "/lol/summoners/na/Chomey-NA1",
-     "c": "Jinx",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Jinx.png"
-    },
-    {
-     "n": "Schmeep",
-     "h": "/lol/summoners/na/Schmeep-1337",
-     "c": "Nautilus",
-     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Nautilus.png"
-    }
-   ],
-   "team": 0,
-   "ts": 1795394280000,
-   "detail": {
-    "teams": [
-     {
-      "win": false,
-      "side": "blue",
-      "players": [
-       {
-        "n": "Summoner V",
-        "h": "/lol/summoners/na/Summoner%20V-NA1",
-        "t": "Diamond 1",
-        "op": 4.6,
-        "opr": "8th",
-        "dmg": 30880,
-        "taken": 40463,
-        "cw": 0,
-        "wards": "9 / 0"
-       },
-       {
-        "n": "FullClearDeluxe",
-        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
-        "t": "Emerald 4",
-        "op": 5.2,
-        "opr": "5th",
-        "dmg": 33597,
-        "taken": 54470,
-        "cw": 0,
-        "wards": "8 / 1"
-       },
-       {
-        "n": "Sapphiris",
-        "h": "/lol/summoners/na/Sapphiris-Vex",
-        "t": "Emerald 1",
-        "op": 4.7,
-        "opr": "7th",
-        "dmg": 26420,
-        "taken": 25548,
-        "cw": 0,
-        "wards": "6 / 1"
-       },
-       {
-        "n": "Hatred",
-        "h": "/lol/summoners/na/Hatred-789",
-        "t": "Master 636",
-        "op": 5.9,
-        "opr": "ACE",
-        "dmg": 32368,
-        "taken": 31010,
-        "cw": 2,
-        "wards": "11 / 3"
-       },
-       {
-        "n": "Nimits",
-        "h": "/lol/summoners/na/Nimits-NA1",
-        "t": "Emerald 1",
-        "op": 5.6,
-        "opr": "4th",
-        "dmg": 10164,
-        "taken": 26582,
-        "cw": 3,
-        "wards": "12 / 3"
-       }
-      ]
-     },
-     {
-      "win": true,
-      "side": "red",
-      "players": [
-       {
-        "n": "Bitter",
-        "h": "/lol/summoners/na/Bitter-adc",
-        "t": "Master 60",
-        "op": 5.7,
-        "opr": "3rd",
-        "dmg": 20563,
-        "taken": 26149,
-        "cw": 0,
-        "wards": "9 / 0"
-       },
-       {
-        "n": "checca",
-        "h": "/lol/summoners/na/checca-0001",
-        "t": "Diamond 2",
-        "op": 10,
-        "opr": "MVP",
-        "dmg": 80788,
-        "taken": 69892,
-        "cw": 0,
-        "wards": "0 / 3"
-       },
-       {
-        "n": "lot",
-        "h": "/lol/summoners/na/lot-xoxo",
-        "t": "Master 85",
-        "op": 4.8,
-        "opr": "6th",
-        "dmg": 20150,
-        "taken": 19164,
-        "cw": 0,
-        "wards": "10 / 1"
-       },
-       {
-        "n": "Chomey",
-        "h": "/lol/summoners/na/Chomey-NA1",
-        "t": "Master 119",
-        "op": 4.6,
-        "opr": "9th",
-        "dmg": 22533,
-        "taken": 21050,
-        "cw": 0,
-        "wards": "7 / 2"
-       },
-       {
-        "n": "Schmeep",
-        "h": "/lol/summoners/na/Schmeep-1337",
-        "t": "Master 320",
-        "op": 4.1,
-        "opr": "10th",
-        "dmg": 10203,
-        "taken": 25946,
-        "cw": 4,
-        "wards": "22 / 2"
-       }
-      ]
-     }
-    ],
-    "obj": [
-     {
-      "Baron": 0,
-      "Dragon": 0,
-      "Rift Herald": 1,
-      "Void Grub": 3,
-      "Tower": 2,
-      "Inhibitor": 0
-     },
-     {
-      "Baron": 1,
-      "Dragon": 4,
-      "Rift Herald": 0,
-      "Void Grub": 0,
-      "Tower": 11,
-      "Inhibitor": 3
-     }
-    ]
-   },
-   "roast": "39% kill participation. Was Dr. Mundo in this game or just watching it?",
-   "shot": "g_625dac3ab9.jpg",
-   "firstSeen": 1795394613520
-  },
   "Ranked 5s|11/22/2026, 8:37 PM|Lillia|23m 47s": {
    "id": "Ranked 5s|11/22/2026, 8:37 PM|Lillia|23m 47s",
    "queue": "Ranked 5s",
@@ -41054,8 +40476,157 @@
    "team": 0,
    "ts": 1797983520000,
    "detail": null,
-   "firstSeen": 1797983738099,
-   "shot": "g_e581611468.jpg"
+   "shot": "g_e581611468.jpg",
+   "firstSeen": 1797983738099
+  },
+  "Normal|12/22/2026, 8:21 PM|Katarina|30m 16s": {
+   "id": "Normal|12/22/2026, 8:21 PM|Katarina|30m 16s",
+   "queue": "Normal",
+   "date": "12/22/2026, 8:21 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Katarina",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Katarina.png"
+   },
+   "level": 15,
+   "duration": "30m 16s",
+   "minutes": 30.266666666666666,
+   "k": 1,
+   "d": 10,
+   "a": 6,
+   "kda": "0.70",
+   "kp": 29,
+   "cs": 205,
+   "csm": 6.8,
+   "laning": [
+    32,
+    68
+   ],
+   "avgTier": "Diamond 4",
+   "lp": null,
+   "items": [
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1082.png"
+    },
+    {
+     "n": "Lich Bane",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3100.png"
+    },
+    {
+     "n": "Shadowflame",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4645.png"
+    },
+    {
+     "n": "Doran's Ring",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1056.png"
+    },
+    {
+     "n": "Spellslinger's Shoes",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3175.png"
+    },
+    {
+     "n": "Hextech Alternator",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3145.png"
+    },
+    {
+     "n": "Stealth Ward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3340.png"
+    },
+    {
+     "n": "Mid Lane Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1206.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Ignite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerDot.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Electrocute",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8112.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "THE BUG1414",
+     "h": "/lol/summoners/na/THE%20BUG1414-NA1",
+     "c": "Skarner",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Skarner.png"
+    },
+    {
+     "n": "Gobbsterzz",
+     "h": "/lol/summoners/na/Gobbsterzz-NA1",
+     "c": "Neeko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Neeko.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Katarina",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Katarina.png"
+    },
+    {
+     "n": "JsMethod",
+     "h": "/lol/summoners/na/JsMethod-NA1",
+     "c": "Ezreal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ezreal.png"
+    },
+    {
+     "n": "KaWitty",
+     "h": "/lol/summoners/na/KaWitty-7064",
+     "c": "Yuumi",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yuumi.png"
+    },
+    {
+     "n": "Cpt Lactose",
+     "h": "/lol/summoners/na/Cpt%20Lactose-NA1",
+     "c": "Kled",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kled.png"
+    },
+    {
+     "n": "MissFortuneLover",
+     "h": "/lol/summoners/na/MissFortuneLover-NA1",
+     "c": "Vi",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vi.png"
+    },
+    {
+     "n": "Ezreal nub na",
+     "h": "/lol/summoners/na/Ezreal%20nub%20na-NA1",
+     "c": "Hwei",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hwei.png"
+    },
+    {
+     "n": "trips",
+     "h": "/lol/summoners/na/trips-kser",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jinx.png"
+    },
+    {
+     "n": "DewYerWerk",
+     "h": "/lol/summoners/na/DewYerWerk-NA1",
+     "c": "Braum",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Braum.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797988860000,
+   "detail": null,
+   "firstSeen": 1797989100263,
+   "shot": "g_3f436b9a49.jpg"
   }
  },
  "tz": "America/Toronto"
