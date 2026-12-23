@@ -1,24 +1,24 @@
 {
- "sig": "a10bee27bd",
+ "sig": "0ca375b299",
  "report": {
-  "roast": "Inted a 1/12/15 Alistar. Embarrassing. 1W 1L, -32 LP.",
+  "roast": "Inted a 1/12/15 Alistar. Embarrassing. 2W 1L, +55 LP.",
   "fixes": [
-   "Stop dying - 8.5 deaths a game. Ward before face-checking.",
-   "Farm more: 5.7 CS/min. Clear camps between fights.",
+   "Stop dying - 6.7 deaths a game. Ward before face-checking.",
+   "Farm more: 6.5 CS/min. Clear camps between fights.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
   "k": 6,
-  "d": 8.5,
-  "a": 10.5,
-  "kda": 1.9411764705882353,
-  "csm": 5.6521739130434785,
-  "kp": 61,
-  "lpNet": -32,
+  "d": 6.666666666666667,
+  "a": 11,
+  "kda": 2.55,
+  "csm": 6.545060502076937,
+  "kp": 59.333333333333336,
+  "lpNet": 55,
   "ints": 1,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }

@@ -40477,8 +40477,298 @@
    "team": 1,
    "ts": 1797990780000,
    "detail": null,
-   "firstSeen": 1797991088235,
-   "shot": "g_185b9c98fc.jpg"
+   "shot": "g_185b9c98fc.jpg",
+   "firstSeen": 1797991088235
+  },
+  "Ranked Solo/Duo|12/22/2026, 9:52 PM|Hecarim|32m 29s": {
+   "id": "Ranked Solo/Duo|12/22/2026, 9:52 PM|Hecarim|32m 29s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/22/2026, 9:52 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 18,
+   "duration": "32m 29s",
+   "minutes": 32.483333333333334,
+   "k": 6,
+   "d": 3,
+   "a": 12,
+   "kda": "6.00",
+   "kp": 56,
+   "cs": 266,
+   "csm": 8.2,
+   "laning": [
+    44,
+    56
+   ],
+   "avgTier": "Master 593",
+   "lp": 58,
+   "items": [
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2517.png"
+    },
+    {
+     "n": "Maw of Malmortius",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3156.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Mercury's Treads",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3111.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Jinlin",
+     "h": "/lol/summoners/na/Jinlin-INT",
+     "c": "Renekton",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Renekton.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "BakafisH",
+     "h": "/lol/summoners/na/BakafisH-FisH",
+     "c": "Vladimir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vladimir.png"
+    },
+    {
+     "n": "YVNGCHIMI",
+     "h": "/lol/summoners/na/YVNGCHIMI-NA12",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "Pockus",
+     "h": "/lol/summoners/na/Pockus-NA1",
+     "c": "Nautilus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nautilus.png"
+    },
+    {
+     "n": "Sniper",
+     "h": "/lol/summoners/na/Sniper-NA5",
+     "c": "Sion",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sion.png"
+    },
+    {
+     "n": "Ceddanne Rafaela",
+     "h": "/lol/summoners/na/Ceddanne%20Rafaela-NA3",
+     "c": "Taliyah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Taliyah.png"
+    },
+    {
+     "n": "ChinaDing09",
+     "h": "/lol/summoners/na/ChinaDing09-NA1",
+     "c": "Twisted Fate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TwistedFate.png"
+    },
+    {
+     "n": "NotOTP",
+     "h": "/lol/summoners/na/NotOTP-1924",
+     "c": "Lucian",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Lucian.png"
+    },
+    {
+     "n": "MVPLeonidas",
+     "h": "/lol/summoners/na/MVPLeonidas-NA1",
+     "c": "Thresh",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Thresh.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1797994320000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Jinlin",
+        "h": "/lol/summoners/na/Jinlin-INT",
+        "t": "Master 332",
+        "op": 5.5,
+        "opr": "5th",
+        "dmg": 23494,
+        "taken": 30710,
+        "cw": 0,
+        "wards": "12 / 5"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,181",
+        "op": 7.5,
+        "opr": "3rd",
+        "dmg": 23014,
+        "taken": 37660,
+        "cw": 1,
+        "wards": "2 / 2"
+       },
+       {
+        "n": "BakafisH",
+        "h": "/lol/summoners/na/BakafisH-FisH",
+        "t": "Master 366",
+        "op": 8.4,
+        "opr": "2nd",
+        "dmg": 45239,
+        "taken": 29752,
+        "cw": 0,
+        "wards": "14 / 2"
+       },
+       {
+        "n": "YVNGCHIMI",
+        "h": "/lol/summoners/na/YVNGCHIMI-NA12",
+        "t": "Master 259",
+        "op": 8.6,
+        "opr": "MVP",
+        "dmg": 28624,
+        "taken": 17084,
+        "cw": 6,
+        "wards": "16 / 4"
+       },
+       {
+        "n": "Pockus",
+        "h": "/lol/summoners/na/Pockus-NA1",
+        "t": "Master 110",
+        "op": 4.3,
+        "opr": "7th",
+        "dmg": 7815,
+        "taken": 22223,
+        "cw": 29,
+        "wards": "61 / 8"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Sniper",
+        "h": "/lol/summoners/na/Sniper-NA5",
+        "t": "Master 1,084",
+        "op": 4.3,
+        "opr": "8th",
+        "dmg": 19850,
+        "taken": 54084,
+        "cw": 0,
+        "wards": "8 / 2"
+       },
+       {
+        "n": "Ceddanne Rafaela",
+        "h": "/lol/summoners/na/Ceddanne%20Rafaela-NA3",
+        "t": "Master 736",
+        "op": 6.3,
+        "opr": "ACE",
+        "dmg": 31787,
+        "taken": 20445,
+        "cw": 0,
+        "wards": "2 / 3"
+       },
+       {
+        "n": "ChinaDing09",
+        "h": "/lol/summoners/na/ChinaDing09-NA1",
+        "t": "Master 925",
+        "op": 2.9,
+        "opr": "9th",
+        "dmg": 16716,
+        "taken": 27198,
+        "cw": 2,
+        "wards": "10 / 6"
+       },
+       {
+        "n": "NotOTP",
+        "h": "/lol/summoners/na/NotOTP-1924",
+        "t": "Master 778",
+        "op": 4.5,
+        "opr": "6th",
+        "dmg": 21575,
+        "taken": 18500,
+        "cw": 0,
+        "wards": "8 / 6"
+       },
+       {
+        "n": "MVPLeonidas",
+        "h": "/lol/summoners/na/MVPLeonidas-NA1",
+        "t": "Master 160",
+        "op": 2.5,
+        "opr": "10th",
+        "dmg": 8715,
+        "taken": 24733,
+        "cw": 9,
+        "wards": "42 / 18"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 2,
+      "Dragon": 1,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 9,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 3,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 3,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1797994496271,
+   "shot": "g_0eb9d29f34.jpg",
+   "lpCalc": true,
+   "roast": "6/3/12 win on Hecarim. Ugly, lucky, and he'll still call it a carry."
   }
  },
  "tz": "America/Toronto"
