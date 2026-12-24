@@ -1,24 +1,24 @@
 {
- "sig": "009b8bb7dc",
+ "sig": "ba6d7a1075",
  "report": {
-  "roast": "2W 3L, -38 LP. Bleeding LP like it's a hobby.",
+  "roast": "2W 4L, -70 LP. The enemy team should be paying him.",
   "fixes": [
-   "Buy control wards - 1.0 a game is nothing.",
-   "Losing the early game - plan the first clear and gank the winning lane.",
-   "Two losses in a row = log off, not \"one more\"."
+   "Buy control wards - 0.8 a game is nothing.",
+   "Two losses in a row = log off, not \"one more\".",
+   "5 champions in 6 games - pick 2-3 and stick to them."
   ],
   "ai": false,
   "wins": 2,
-  "losses": 3,
-  "k": 7.2,
-  "d": 3.8,
-  "a": 7.6,
-  "kda": 3.8947368421052637,
-  "csm": 8.13419805437765,
-  "kp": 59.6,
-  "lpNet": -38,
+  "losses": 4,
+  "k": 6.833333333333333,
+  "d": 4.333333333333333,
+  "a": 8.166666666666666,
+  "kda": 3.4615384615384617,
+  "csm": 8.106962663975782,
+  "kp": 58.333333333333336,
+  "lpNet": -70,
   "ints": 0,
-  "games": 5
+  "games": 6
  },
  "v": 3
 }

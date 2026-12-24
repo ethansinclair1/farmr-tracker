@@ -41350,6 +41350,300 @@
    "roast": "13/4/11 on Hecarim, 65% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_0ef496a9e1.jpg",
    "firstSeen": 1798077815698
+  },
+  "Ranked Solo/Duo|12/23/2026, 9:53 PM|Hecarim|31m 32s": {
+   "id": "Ranked Solo/Duo|12/23/2026, 9:53 PM|Hecarim|31m 32s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/23/2026, 9:53 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 17,
+   "duration": "31m 32s",
+   "minutes": 31.533333333333335,
+   "k": 5,
+   "d": 7,
+   "a": 11,
+   "kda": "2.29",
+   "kp": 52,
+   "cs": 252,
+   "csm": 8,
+   "laning": [
+    68,
+    32
+   ],
+   "avgTier": "Grandmaster 1,457",
+   "lp": -32,
+   "items": [
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Hubris",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6697.png"
+    },
+    {
+     "n": "Mercury's Treads",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3111.png"
+    },
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Negatron Cloak",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1057.png"
+    },
+    {
+     "n": "Null-Magic Mantle",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1033.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "魔法老登",
+     "h": "/lol/summoners/na/%E9%AD%94%E6%B3%95%E8%80%81%E7%99%BB-%E8%8A%99%20%E8%8E%89%20%E8%8E%B2",
+     "c": "Pantheon",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "Kipperz",
+     "h": "/lol/summoners/na/Kipperz-NA1",
+     "c": "Lissandra",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Lissandra.png"
+    },
+    {
+     "n": "Dr Zouiz",
+     "h": "/lol/summoners/na/Dr%20Zouiz-6969",
+     "c": "Varus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Varus.png"
+    },
+    {
+     "n": "moodywifey",
+     "h": "/lol/summoners/na/moodywifey-wifey",
+     "c": "Nami",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nami.png"
+    },
+    {
+     "n": "Spork",
+     "h": "/lol/summoners/na/Spork-crakr",
+     "c": "Zoe",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zoe.png"
+    },
+    {
+     "n": "hahahaigh1",
+     "h": "/lol/summoners/na/hahahaigh1-NA1",
+     "c": "Viego",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Viego.png"
+    },
+    {
+     "n": "Honkslol TTV",
+     "h": "/lol/summoners/na/Honkslol%20TTV-HONKS",
+     "c": "Anivia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Anivia.png"
+    },
+    {
+     "n": "GLIDE GLIDE",
+     "h": "/lol/summoners/na/GLIDE%20GLIDE-SMURF",
+     "c": "Zeri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zeri.png"
+    },
+    {
+     "n": "Darth Goonius",
+     "h": "/lol/summoners/na/Darth%20Goonius-God",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Alistar.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798080780000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "魔法老登",
+        "h": "/lol/summoners/na/%E9%AD%94%E6%B3%95%E8%80%81%E7%99%BB-%E8%8A%99%20%E8%8E%89%20%E8%8E%B2",
+        "t": "Grandmaster 1,730",
+        "op": 4.8,
+        "opr": "6th",
+        "dmg": 31539,
+        "taken": 25889,
+        "cw": 0,
+        "wards": "13 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,172",
+        "op": 3.5,
+        "opr": "8th",
+        "dmg": 16180,
+        "taken": 40142,
+        "cw": 0,
+        "wards": "1 / 4"
+       },
+       {
+        "n": "Kipperz",
+        "h": "/lol/summoners/na/Kipperz-NA1",
+        "t": "Master 1,332",
+        "op": 4.1,
+        "opr": "7th",
+        "dmg": 23520,
+        "taken": 32038,
+        "cw": 1,
+        "wards": "7 / 3"
+       },
+       {
+        "n": "Dr Zouiz",
+        "h": "/lol/summoners/na/Dr%20Zouiz-6969",
+        "t": "Master 1,013",
+        "op": 5.4,
+        "opr": "ACE",
+        "dmg": 27562,
+        "taken": 28515,
+        "cw": 0,
+        "wards": "11 / 7"
+       },
+       {
+        "n": "moodywifey",
+        "h": "/lol/summoners/na/moodywifey-wifey",
+        "t": "Grandmaster 1,716",
+        "op": 5.3,
+        "opr": "3rd",
+        "dmg": 12522,
+        "taken": 24471,
+        "cw": 12,
+        "wards": "43 / 10"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "Spork",
+        "h": "/lol/summoners/na/Spork-crakr",
+        "t": "Grandmaster 1,599",
+        "op": 8.1,
+        "opr": "MVP",
+        "dmg": 52045,
+        "taken": 25324,
+        "cw": 0,
+        "wards": "9 / 1"
+       },
+       {
+        "n": "hahahaigh1",
+        "h": "/lol/summoners/na/hahahaigh1-NA1",
+        "t": "Master 1,276",
+        "op": 0,
+        "opr": "10th",
+        "dmg": 5710,
+        "taken": 31298,
+        "cw": 2,
+        "wards": "8 / 3"
+       },
+       {
+        "n": "Honkslol TTV",
+        "h": "/lol/summoners/na/Honkslol%20TTV-HONKS",
+        "t": "Grandmaster 1,402",
+        "op": 5.2,
+        "opr": "5th",
+        "dmg": 22097,
+        "taken": 32537,
+        "cw": 1,
+        "wards": "10 / 3"
+       },
+       {
+        "n": "GLIDE GLIDE",
+        "h": "/lol/summoners/na/GLIDE%20GLIDE-SMURF",
+        "t": "Grandmaster 1,732",
+        "op": 5.3,
+        "opr": "4th",
+        "dmg": 35637,
+        "taken": 22328,
+        "cw": 0,
+        "wards": "8 / 4"
+       },
+       {
+        "n": "Darth Goonius",
+        "h": "/lol/summoners/na/Darth%20Goonius-God",
+        "t": "Grandmaster 1,601",
+        "op": 2.5,
+        "opr": "9th",
+        "dmg": 7234,
+        "taken": 31404,
+        "cw": 6,
+        "wards": "32 / 6"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 6,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 1,
+      "Dragon": 1,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 7,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1798080978521,
+   "shot": "g_e1f2c1a48e.jpg",
+   "lpCalc": true,
+   "roast": "Lost on Hecarim (5/7/11). He'll blame the team. The op.gg says otherwise."
   }
  },
  "tz": "America/Toronto"

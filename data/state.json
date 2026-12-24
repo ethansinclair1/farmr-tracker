@@ -1,13 +1,13 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "299c3228e7",
+ "sig": "ccc710ed77",
  "rank": {
   "solo": {
    "tier": "Master",
-   "lp": 1172,
+   "lp": 1140,
    "wins": 268,
-   "losses": 222
+   "losses": 223
   },
   "flex": {
    "tier": "Emerald 4",
