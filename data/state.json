@@ -1,7 +1,7 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "595e83415a",
+ "sig": "290b7b93f7",
  "rank": {
   "solo": {
    "tier": "Master",
@@ -17,7 +17,7 @@
   }
  },
  "pendingLp": {
-  "solo": "Ranked Solo/Duo|12/24/2026, 12:28 AM|Graves|21m 01s",
+  "solo": null,
   "flex": null
  }
 }
