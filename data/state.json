@@ -1,13 +1,13 @@
 {
  "posted": [],
  "firstRun": true,
- "sig": "64ab8d8356",
+ "sig": "182d7444f7",
  "rank": {
   "solo": {
    "tier": "Master",
-   "lp": 1140,
+   "lp": 1108,
    "wins": 268,
-   "losses": 223
+   "losses": 224
   },
   "flex": {
    "tier": "Emerald 4",
@@ -17,7 +17,7 @@
   }
  },
  "pendingLp": {
-  "solo": "Ranked Solo/Duo|12/23/2026, 10:30 PM|Diana|30m 28s",
+  "solo": null,
   "flex": null
  }
 }
