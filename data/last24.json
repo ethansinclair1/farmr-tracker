@@ -1,24 +1,24 @@
 {
- "sig": "21dd3f0f9b",
+ "sig": "ac0749674e",
  "report": {
-  "roast": "3W 3L, -9 LP. Bleeding LP like it's a hobby.",
+  "roast": "4W 3L, +20 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Low kill participation (52%). Stop farming while your team fights.",
+   "Low kill participation (54%). Stop farming while your team fights.",
    "Buy control wards - 0.0 a game is nothing.",
    "Losing the early game - plan the first clear and gank the winning lane."
   ],
   "ai": false,
-  "wins": 3,
+  "wins": 4,
   "losses": 3,
-  "k": 6.5,
-  "d": 2.6666666666666665,
-  "a": 6.333333333333333,
-  "kda": 4.8125,
-  "csm": 7.972075216754869,
-  "kp": 52.333333333333336,
-  "lpNet": -9,
+  "k": 6.571428571428571,
+  "d": 2.857142857142857,
+  "a": 7.285714285714286,
+  "kda": 4.85,
+  "csm": 8.046630651123115,
+  "kp": 53.857142857142854,
+  "lpNet": 20,
   "ints": 0,
-  "games": 6
+  "games": 7
  },
  "v": 3
 }
