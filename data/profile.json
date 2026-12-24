@@ -1,8 +1,8 @@
 {
  "solo": {
   "tier": "Master",
-  "lp": 1143,
-  "wins": 267,
+  "lp": 1172,
+  "wins": 268,
   "losses": 222
  },
  "flex": {
@@ -11,9 +11,9 @@
   "wins": 37,
   "losses": 27
  },
- "ladderRank": "1,542",
- "ladderPct": "0.0887",
+ "ladderRank": "1,472",
+ "ladderPct": "0.0847",
  "icon": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon2076.jpg",
  "level": "101",
- "scrapedAt": "2026-12-24T00:54:35.843Z"
+ "scrapedAt": "2026-12-24T02:03:10.904Z"
 }

@@ -1,24 +1,24 @@
 {
- "sig": "63ae254b91",
+ "sig": "009b8bb7dc",
  "report": {
-  "roast": "1W 3L, -67 LP. Not doing good today. Uninstall.",
+  "roast": "2W 3L, -38 LP. Bleeding LP like it's a hobby.",
   "fixes": [
    "Buy control wards - 1.0 a game is nothing.",
    "Losing the early game - plan the first clear and gank the winning lane.",
    "Two losses in a row = log off, not \"one more\"."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 3,
-  "k": 5.75,
-  "d": 3.75,
-  "a": 6.75,
-  "kda": 3.3333333333333335,
-  "csm": 7.862266857962697,
-  "kp": 58.25,
-  "lpNet": -67,
+  "k": 7.2,
+  "d": 3.8,
+  "a": 7.6,
+  "kda": 3.8947368421052637,
+  "csm": 8.13419805437765,
+  "kp": 59.6,
+  "lpNet": -38,
   "ints": 0,
-  "games": 4
+  "games": 5
  },
  "v": 3
 }
