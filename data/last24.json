@@ -1,24 +1,24 @@
 {
- "sig": "84bb3d8831",
+ "sig": "7d520e0e69",
  "report": {
-  "roast": "3W 5L, -73 LP. The enemy team should be paying him.",
+  "roast": "0W 1L, +0 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Stop dying - 4.6 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.9 a game is nothing.",
-   "Two losses in a row = log off, not \"one more\"."
+   "Take objectives: losing dragons/grubs (0.0 vs 3.0 drakes a game). Be there before they spawn.",
+   "Buy control wards - 0.0 a game is nothing.",
+   "Losing the early game - plan the first clear and gank the winning lane."
   ],
   "ai": false,
-  "wins": 3,
-  "losses": 5,
-  "k": 6.25,
-  "d": 4.625,
-  "a": 8.125,
-  "kda": 3.108108108108108,
-  "csm": 7.94150232661201,
-  "kp": 55.75,
-  "lpNet": -73,
-  "ints": 1,
-  "games": 8
+  "wins": 0,
+  "losses": 1,
+  "k": 2,
+  "d": 4,
+  "a": 4,
+  "kda": 1.5,
+  "csm": 7.137192704203014,
+  "kp": 67,
+  "lpNet": 0,
+  "ints": 0,
+  "games": 1
  },
  "v": 3
 }
