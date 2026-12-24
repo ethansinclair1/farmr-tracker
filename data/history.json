@@ -40768,6 +40768,300 @@
    "roast": "A 8/4/9 loss on Sion. Useless. The LP doesn't care about effort and neither do we.",
    "shot": "g_0aefa15922.jpg",
    "firstSeen": 1798071743469
+  },
+  "Ranked Solo/Duo|12/23/2026, 7:52 PM|Diana|27m 19s": {
+   "id": "Ranked Solo/Duo|12/23/2026, 7:52 PM|Diana|27m 19s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/23/2026, 7:52 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Diana",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Diana.png"
+   },
+   "level": 16,
+   "duration": "27m 19s",
+   "minutes": 27.316666666666666,
+   "k": 9,
+   "d": 4,
+   "a": 9,
+   "kda": "4.50",
+   "kp": 75,
+   "cs": 208,
+   "csm": 7.6,
+   "laning": [
+    33,
+    67
+   ],
+   "avgTier": "Master 805",
+   "lp": -32,
+   "items": [
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4633.png"
+    },
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1082.png"
+    },
+    {
+     "n": "Dusk and Dawn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2510.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Liandry's Torment",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6653.png"
+    },
+    {
+     "n": "Bloodletter's Curse",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/8010.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Chilsung",
+     "h": "/lol/summoners/na/Chilsung-NA1",
+     "c": "K'Sante",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/KSante.png"
+    },
+    {
+     "n": "Karla",
+     "h": "/lol/summoners/na/Karla-NA2",
+     "c": "Qiyana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Qiyana.png"
+    },
+    {
+     "n": "SoonToBeRipped",
+     "h": "/lol/summoners/na/SoonToBeRipped-NA1",
+     "c": "Brand",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Brand.png"
+    },
+    {
+     "n": "daddio",
+     "h": "/lol/summoners/na/daddio-805",
+     "c": "Sivir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sivir.png"
+    },
+    {
+     "n": "Drac1anx",
+     "h": "/lol/summoners/na/Drac1anx-R1803",
+     "c": "Nami",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nami.png"
+    },
+    {
+     "n": "TTV DEMONSHACO2",
+     "h": "/lol/summoners/na/TTV%20DEMONSHACO2-NA2",
+     "c": "Jax",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jax.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Diana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Diana.png"
+    },
+    {
+     "n": "IAmBryzn",
+     "h": "/lol/summoners/na/IAmBryzn-NA1",
+     "c": "Ahri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ahri.png"
+    },
+    {
+     "n": "Fishy Fizz",
+     "h": "/lol/summoners/na/Fishy%20Fizz-Fizz",
+     "c": "Corki",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Corki.png"
+    },
+    {
+     "n": "tyson xo",
+     "h": "/lol/summoners/na/tyson%20xo-TVO",
+     "c": "Senna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Senna.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1798073520000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "TTV DEMONSHACO2",
+        "h": "/lol/summoners/na/TTV%20DEMONSHACO2-NA2",
+        "t": "Master 848",
+        "op": 0.4,
+        "opr": "10th",
+        "dmg": 14808,
+        "taken": 38673,
+        "cw": 0,
+        "wards": "11 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,175",
+        "op": 6,
+        "opr": "ACE",
+        "dmg": 29662,
+        "taken": 28298,
+        "cw": 1,
+        "wards": "3 / 3"
+       },
+       {
+        "n": "IAmBryzn",
+        "h": "/lol/summoners/na/IAmBryzn-NA1",
+        "t": "Master 421",
+        "op": 4.7,
+        "opr": "6th",
+        "dmg": 21397,
+        "taken": 22435,
+        "cw": 2,
+        "wards": "12 / 1"
+       },
+       {
+        "n": "Fishy Fizz",
+        "h": "/lol/summoners/na/Fishy%20Fizz-Fizz",
+        "t": "Grandmaster 1,415",
+        "op": 2.5,
+        "opr": "9th",
+        "dmg": 18956,
+        "taken": 18888,
+        "cw": 0,
+        "wards": "9 / 3"
+       },
+       {
+        "n": "tyson xo",
+        "h": "/lol/summoners/na/tyson%20xo-TVO",
+        "t": "Master 610",
+        "op": 3.9,
+        "opr": "7th",
+        "dmg": 13923,
+        "taken": 26439,
+        "cw": 2,
+        "wards": "27 / 7"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Chilsung",
+        "h": "/lol/summoners/na/Chilsung-NA1",
+        "t": "Master 938",
+        "op": 3.6,
+        "opr": "8th",
+        "dmg": 21882,
+        "taken": 31366,
+        "cw": 3,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "Karla",
+        "h": "/lol/summoners/na/Karla-NA2",
+        "t": "Master 1,257",
+        "op": 6.1,
+        "opr": "2nd",
+        "dmg": 26069,
+        "taken": 32256,
+        "cw": 5,
+        "wards": "7 / 5"
+       },
+       {
+        "n": "SoonToBeRipped",
+        "h": "/lol/summoners/na/SoonToBeRipped-NA1",
+        "t": "Master 996",
+        "op": 5.3,
+        "opr": "5th",
+        "dmg": 25244,
+        "taken": 24344,
+        "cw": 2,
+        "wards": "10 / 2"
+       },
+       {
+        "n": "daddio",
+        "h": "/lol/summoners/na/daddio-805",
+        "t": "Master 150",
+        "op": 6.9,
+        "opr": "MVP",
+        "dmg": 37467,
+        "taken": 21089,
+        "cw": 0,
+        "wards": "8 / 7"
+       },
+       {
+        "n": "Drac1anx",
+        "h": "/lol/summoners/na/Drac1anx-R1803",
+        "t": "Master 236",
+        "op": 5.9,
+        "opr": "4th",
+        "dmg": 9516,
+        "taken": 19603,
+        "cw": 13,
+        "wards": "37 / 3"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 2,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 9,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1798073699736,
+   "shot": "g_0bf5cd7f0a.jpg",
+   "lpCalc": true,
+   "roast": "A 9/4/9 loss on Diana. Useless. The LP doesn't care about effort and neither do we."
   }
  },
  "tz": "America/Toronto"
