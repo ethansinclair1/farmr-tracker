@@ -1,24 +1,24 @@
 {
- "sig": "ba6d7a1075",
+ "sig": "63268e828d",
  "report": {
-  "roast": "2W 4L, -70 LP. The enemy team should be paying him.",
+  "roast": "2W 5L, -70 LP. The enemy team should be paying him.",
   "fixes": [
-   "Buy control wards - 0.8 a game is nothing.",
-   "Two losses in a row = log off, not \"one more\".",
-   "5 champions in 6 games - pick 2-3 and stick to them."
+   "Stop dying - 4.7 deaths a game. Ward before face-checking.",
+   "Buy control wards - 0.9 a game is nothing.",
+   "Two losses in a row = log off, not \"one more\"."
   ],
   "ai": false,
   "wins": 2,
-  "losses": 4,
-  "k": 6.833333333333333,
-  "d": 4.333333333333333,
-  "a": 8.166666666666666,
-  "kda": 3.4615384615384617,
-  "csm": 8.106962663975782,
-  "kp": 58.333333333333336,
+  "losses": 5,
+  "k": 6.142857142857143,
+  "d": 4.714285714285714,
+  "a": 7.571428571428571,
+  "kda": 2.909090909090909,
+  "csm": 7.943431589708639,
+  "kp": 56.57142857142857,
   "lpNet": -70,
-  "ints": 0,
-  "games": 6
+  "ints": 1,
+  "games": 7
  },
  "v": 3
 }
