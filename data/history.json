@@ -41971,7 +41971,7 @@
     50
    ],
    "avgTier": "Master 556",
-   "lp": null,
+   "lp": 29,
    "items": [
     {
      "n": "Gustwalker Hatchling",
@@ -42217,6 +42217,300 @@
    "roast": "0/0/0 deathless on Dr. Mundo. Annoyingly clean. Screenshot it, it won't happen again.",
    "shot": "g_74c6eb699d.jpg",
    "firstSeen": 1798135804289
+  },
+  "Ranked Solo/Duo|12/24/2026, 1:50 PM|Sylas|33m 41s": {
+   "id": "Ranked Solo/Duo|12/24/2026, 1:50 PM|Sylas|33m 41s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/24/2026, 1:50 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Sylas",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+   },
+   "level": 18,
+   "duration": "33m 41s",
+   "minutes": 33.68333333333333,
+   "k": 10,
+   "d": 2,
+   "a": 18,
+   "kda": "14.00",
+   "kp": 76,
+   "cs": 277,
+   "csm": 8.2,
+   "laning": [
+    51,
+    49
+   ],
+   "avgTier": "Master 899",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Rabadon's Deathcap",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3089.png"
+    },
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3152.png"
+    },
+    {
+     "n": "Zhonya's Hourglass",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3157.png"
+    },
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    },
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4633.png"
+    },
+    {
+     "n": "Bloodletter's Curse",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/8010.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "One Autumn Leaf",
+     "h": "/lol/summoners/na/One%20Autumn%20Leaf-stun",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kennen.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "Mead",
+     "h": "/lol/summoners/na/Mead-8953",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yone.png"
+    },
+    {
+     "n": "Absolute Sennama",
+     "h": "/lol/summoners/na/Absolute%20Sennama-STACK",
+     "c": "Veigar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Veigar.png"
+    },
+    {
+     "n": "DopeTacoTTV",
+     "h": "/lol/summoners/na/DopeTacoTTV-USA",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Alistar.png"
+    },
+    {
+     "n": "Sp1derMonkey90",
+     "h": "/lol/summoners/na/Sp1derMonkey90-NA1",
+     "c": "Jayce",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jayce.png"
+    },
+    {
+     "n": "TSR Daviid",
+     "h": "/lol/summoners/na/TSR%20Daviid-DV1",
+     "c": "Vi",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vi.png"
+    },
+    {
+     "n": "aNo2mass fan",
+     "h": "/lol/summoners/na/aNo2mass%20fan-%E8%B2%93%E8%B2%93%E5%90%90%E5%90%90",
+     "c": "Yasuo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yasuo.png"
+    },
+    {
+     "n": "HighItsAdam",
+     "h": "/lol/summoners/na/HighItsAdam-NA1",
+     "c": "Xerath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Xerath.png"
+    },
+    {
+     "n": "Bogdan",
+     "h": "/lol/summoners/na/Bogdan-NA1",
+     "c": "Galio",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Galio.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798138200000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "One Autumn Leaf",
+        "h": "/lol/summoners/na/One%20Autumn%20Leaf-stun",
+        "t": "Master 744",
+        "op": 5.5,
+        "opr": "5th",
+        "dmg": 19881,
+        "taken": 19089,
+        "cw": 2,
+        "wards": "7 / 7"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,134",
+        "op": 9.9,
+        "opr": "MVP",
+        "dmg": 20414,
+        "taken": 43475,
+        "cw": 0,
+        "wards": "8 / 5"
+       },
+       {
+        "n": "Mead",
+        "h": "/lol/summoners/na/Mead-8953",
+        "t": "Master 749",
+        "op": 7.7,
+        "opr": "4th",
+        "dmg": 31760,
+        "taken": 26530,
+        "cw": 1,
+        "wards": "12 / 4"
+       },
+       {
+        "n": "Absolute Sennama",
+        "h": "/lol/summoners/na/Absolute%20Sennama-STACK",
+        "t": "Master 1,142",
+        "op": 9.3,
+        "opr": "2nd",
+        "dmg": 35435,
+        "taken": 19766,
+        "cw": 0,
+        "wards": "11 / 4"
+       },
+       {
+        "n": "DopeTacoTTV",
+        "h": "/lol/summoners/na/DopeTacoTTV-USA",
+        "t": "Master 865",
+        "op": 7.9,
+        "opr": "3rd",
+        "dmg": 7064,
+        "taken": 30711,
+        "cw": 14,
+        "wards": "43 / 12"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Sp1derMonkey90",
+        "h": "/lol/summoners/na/Sp1derMonkey90-NA1",
+        "t": "Master 292",
+        "op": 2.6,
+        "opr": "9th",
+        "dmg": 26471,
+        "taken": 26656,
+        "cw": 4,
+        "wards": "15 / 1"
+       },
+       {
+        "n": "TSR Daviid",
+        "h": "/lol/summoners/na/TSR%20Daviid-DV1",
+        "t": "Master 1,390",
+        "op": 3.2,
+        "opr": "7th",
+        "dmg": 16827,
+        "taken": 33323,
+        "cw": 3,
+        "wards": "7 / 4"
+       },
+       {
+        "n": "aNo2mass fan",
+        "h": "/lol/summoners/na/aNo2mass%20fan-%E8%B2%93%E8%B2%93%E5%90%90%E5%90%90",
+        "t": "Master 729",
+        "op": 4.5,
+        "opr": "ACE",
+        "dmg": 24148,
+        "taken": 26119,
+        "cw": 0,
+        "wards": "9 / 3"
+       },
+       {
+        "n": "HighItsAdam",
+        "h": "/lol/summoners/na/HighItsAdam-NA1",
+        "t": "Master 1,062",
+        "op": 1,
+        "opr": "10th",
+        "dmg": 24086,
+        "taken": 20204,
+        "cw": 0,
+        "wards": "7 / 4"
+       },
+       {
+        "n": "Bogdan",
+        "h": "/lol/summoners/na/Bogdan-NA1",
+        "t": "Master 884",
+        "op": 2.7,
+        "opr": "8th",
+        "dmg": 11517,
+        "taken": 28182,
+        "cw": 9,
+        "wards": "43 / 6"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 11,
+      "Inhibitor": 2
+     },
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 3,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798138468190,
+   "shot": "g_4baf83523d.jpg",
+   "lpCalc": true,
+   "roast": "10/2/18 on Sylas, 76% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"

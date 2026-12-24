@@ -1,24 +1,24 @@
 {
- "sig": "655592e73c",
+ "sig": "1fae534661",
  "report": {
-  "roast": "1W 1L, -32 LP. Bleeding LP like it's a hobby.",
+  "roast": "2W 1L, +26 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (0.0 vs 1.5 drakes a game). Be there before they spawn.",
-   "Low kill participation (34%). Stop farming while your team fights.",
+   "Take objectives: losing dragons/grubs (1.0 vs 1.7 drakes a game). Be there before they spawn.",
+   "Low kill participation (48%). Stop farming while your team fights.",
    "Buy control wards - 0.0 a game is nothing."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
-  "k": 1,
+  "k": 4,
   "d": 2,
-  "a": 2,
-  "kda": 1.5,
-  "csm": 7.212894560107455,
-  "kp": 33.5,
-  "lpNet": -32,
+  "a": 7.333333333333333,
+  "kda": 5.666666666666666,
+  "csm": 7.794871794871795,
+  "kp": 47.666666666666664,
+  "lpNet": 26,
   "ints": 0,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }
