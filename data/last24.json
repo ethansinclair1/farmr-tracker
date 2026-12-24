@@ -1,24 +1,24 @@
 {
- "sig": "7d520e0e69",
+ "sig": "655592e73c",
  "report": {
-  "roast": "0W 1L, +0 LP. Bleeding LP like it's a hobby.",
+  "roast": "1W 1L, -32 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (0.0 vs 3.0 drakes a game). Be there before they spawn.",
-   "Buy control wards - 0.0 a game is nothing.",
-   "Losing the early game - plan the first clear and gank the winning lane."
+   "Take objectives: losing dragons/grubs (0.0 vs 1.5 drakes a game). Be there before they spawn.",
+   "Low kill participation (34%). Stop farming while your team fights.",
+   "Buy control wards - 0.0 a game is nothing."
   ],
   "ai": false,
-  "wins": 0,
+  "wins": 1,
   "losses": 1,
-  "k": 2,
-  "d": 4,
-  "a": 4,
+  "k": 1,
+  "d": 2,
+  "a": 2,
   "kda": 1.5,
-  "csm": 7.137192704203014,
-  "kp": 67,
-  "lpNet": 0,
+  "csm": 7.212894560107455,
+  "kp": 33.5,
+  "lpNet": -32,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
