@@ -1,24 +1,24 @@
 {
- "sig": "939d57a36a",
+ "sig": "21dd3f0f9b",
  "report": {
-  "roast": "2W 3L, -38 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "3W 3L, -9 LP. Bleeding LP like it's a hobby.",
   "fixes": [
    "Low kill participation (52%). Stop farming while your team fights.",
    "Buy control wards - 0.0 a game is nothing.",
    "Losing the early game - plan the first clear and gank the winning lane."
   ],
   "ai": false,
-  "wins": 2,
+  "wins": 3,
   "losses": 3,
-  "k": 6,
-  "d": 2.8,
-  "a": 6,
-  "kda": 4.285714285714286,
-  "csm": 7.819365337672904,
-  "kp": 52.2,
-  "lpNet": -38,
+  "k": 6.5,
+  "d": 2.6666666666666665,
+  "a": 6.333333333333333,
+  "kda": 4.8125,
+  "csm": 7.972075216754869,
+  "kp": 52.333333333333336,
+  "lpNet": -9,
   "ints": 0,
-  "games": 5
+  "games": 6
  },
  "v": 3
 }
