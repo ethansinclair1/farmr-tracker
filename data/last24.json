@@ -1,24 +1,24 @@
 {
- "sig": "63268e828d",
+ "sig": "84bb3d8831",
  "report": {
-  "roast": "2W 5L, -70 LP. The enemy team should be paying him.",
+  "roast": "3W 5L, -73 LP. The enemy team should be paying him.",
   "fixes": [
-   "Stop dying - 4.7 deaths a game. Ward before face-checking.",
+   "Stop dying - 4.6 deaths a game. Ward before face-checking.",
    "Buy control wards - 0.9 a game is nothing.",
    "Two losses in a row = log off, not \"one more\"."
   ],
   "ai": false,
-  "wins": 2,
+  "wins": 3,
   "losses": 5,
-  "k": 6.142857142857143,
-  "d": 4.714285714285714,
-  "a": 7.571428571428571,
-  "kda": 2.909090909090909,
-  "csm": 7.943431589708639,
-  "kp": 56.57142857142857,
-  "lpNet": -70,
+  "k": 6.25,
+  "d": 4.625,
+  "a": 8.125,
+  "kda": 3.108108108108108,
+  "csm": 7.94150232661201,
+  "kp": 55.75,
+  "lpNet": -73,
   "ints": 1,
-  "games": 7
+  "games": 8
  },
  "v": 3
 }

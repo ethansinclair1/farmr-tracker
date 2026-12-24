@@ -41936,6 +41936,300 @@
    "roast": "A 2/7/4 loss on Diana. Useless. The LP doesn't care about effort and neither do we.",
    "shot": "g_e217f7b2b1.jpg",
    "firstSeen": 1798083172557
+  },
+  "Ranked Solo/Duo|12/23/2026, 11:45 PM|Sylas|30m 01s": {
+   "id": "Ranked Solo/Duo|12/23/2026, 11:45 PM|Sylas|30m 01s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/23/2026, 11:45 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Sylas",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+   },
+   "level": 17,
+   "duration": "30m 01s",
+   "minutes": 30.016666666666666,
+   "k": 7,
+   "d": 4,
+   "a": 12,
+   "kda": "4.75",
+   "kp": 50,
+   "cs": 238,
+   "csm": 7.9,
+   "laning": [
+    61,
+    39
+   ],
+   "avgTier": "Master 833",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4633.png"
+    },
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3152.png"
+    },
+    {
+     "n": "Shattered Armguard",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2421.png"
+    },
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    },
+    {
+     "n": "Bloodletter's Curse",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/8010.png"
+    },
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1082.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "龙应该藏在云里",
+     "h": "/lol/summoners/na/%E9%BE%99%E5%BA%94%E8%AF%A5%E8%97%8F%E5%9C%A8%E4%BA%91%E9%87%8C-1111",
+     "c": "Fiora",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Fiora.png"
+    },
+    {
+     "n": "Lanse",
+     "h": "/lol/summoners/na/Lanse-%E5%B0%8F%E8%93%9D%E5%B0%8F%E8%93%9D",
+     "c": "Lee Sin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/LeeSin.png"
+    },
+    {
+     "n": "Tsundahri",
+     "h": "/lol/summoners/na/Tsundahri-NA1",
+     "c": "Ahri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ahri.png"
+    },
+    {
+     "n": "Mutae",
+     "h": "/lol/summoners/na/Mutae-NA1",
+     "c": "Jinx",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jinx.png"
+    },
+    {
+     "n": "Onisoul",
+     "h": "/lol/summoners/na/Onisoul-6ix",
+     "c": "Rell",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rell.png"
+    },
+    {
+     "n": "catblicky",
+     "h": "/lol/summoners/na/catblicky-%D9%82%D8%B7%D8%A9",
+     "c": "Gangplank",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Gangplank.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "slmoebob",
+     "h": "/lol/summoners/na/slmoebob-meow",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png"
+    },
+    {
+     "n": "Pooooooooooy",
+     "h": "/lol/summoners/na/Pooooooooooy-NA1",
+     "c": "Kalista",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kalista.png"
+    },
+    {
+     "n": "tubzzzz",
+     "h": "/lol/summoners/na/tubzzzz-NA1",
+     "c": "Nami",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nami.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1798087500000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "catblicky",
+        "h": "/lol/summoners/na/catblicky-%D9%82%D8%B7%D8%A9",
+        "t": "Master 1,164",
+        "op": 3.9,
+        "opr": "8th",
+        "dmg": 15933,
+        "taken": 18502,
+        "cw": 0,
+        "wards": "9 / 3"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,108",
+        "op": 7.1,
+        "opr": "4th",
+        "dmg": 24622,
+        "taken": 46275,
+        "cw": 1,
+        "wards": "3 / 2"
+       },
+       {
+        "n": "slmoebob",
+        "h": "/lol/summoners/na/slmoebob-meow",
+        "t": "Master 1,306",
+        "op": 8.5,
+        "opr": "3rd",
+        "dmg": 32094,
+        "taken": 24383,
+        "cw": 0,
+        "wards": "10 / 6"
+       },
+       {
+        "n": "Pooooooooooy",
+        "h": "/lol/summoners/na/Pooooooooooy-NA1",
+        "t": "Master 1,084",
+        "op": 9.2,
+        "opr": "MVP",
+        "dmg": 37158,
+        "taken": 28476,
+        "cw": 3,
+        "wards": "14 / 6"
+       },
+       {
+        "n": "tubzzzz",
+        "h": "/lol/summoners/na/tubzzzz-NA1",
+        "t": "Master 614",
+        "op": 8.5,
+        "opr": "2nd",
+        "dmg": 12495,
+        "taken": 20290,
+        "cw": 11,
+        "wards": "30 / 12"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "龙应该藏在云里",
+        "h": "/lol/summoners/na/%E9%BE%99%E5%BA%94%E8%AF%A5%E8%97%8F%E5%9C%A8%E4%BA%91%E9%87%8C-1111",
+        "t": "Master 356",
+        "op": 4.8,
+        "opr": "7th",
+        "dmg": 22306,
+        "taken": 33480,
+        "cw": 1,
+        "wards": "12 / 0"
+       },
+       {
+        "n": "Lanse",
+        "h": "/lol/summoners/na/Lanse-%E5%B0%8F%E8%93%9D%E5%B0%8F%E8%93%9D",
+        "t": "Master 296",
+        "op": 5.1,
+        "opr": "ACE",
+        "dmg": 23805,
+        "taken": 30902,
+        "cw": 11,
+        "wards": "17 / 2"
+       },
+       {
+        "n": "Tsundahri",
+        "h": "/lol/summoners/na/Tsundahri-NA1",
+        "t": "Master 735",
+        "op": 3.3,
+        "opr": "10th",
+        "dmg": 15183,
+        "taken": 22794,
+        "cw": 5,
+        "wards": "14 / 0"
+       },
+       {
+        "n": "Mutae",
+        "h": "/lol/summoners/na/Mutae-NA1",
+        "t": "Master 1,122",
+        "op": 4.9,
+        "opr": "6th",
+        "dmg": 29060,
+        "taken": 26024,
+        "cw": 0,
+        "wards": "8 / 5"
+       },
+       {
+        "n": "Onisoul",
+        "h": "/lol/summoners/na/Onisoul-6ix",
+        "t": "Master 543",
+        "op": 3.9,
+        "opr": "9th",
+        "dmg": 10171,
+        "taken": 32659,
+        "cw": 0,
+        "wards": "23 / 5"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 4,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 10,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 1,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 3,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798087763085,
+   "shot": "g_7eccabfb7e.jpg",
+   "lpCalc": true,
+   "roast": "7/4/12 win on Sylas. Ugly, lucky, and he'll still call it a carry."
   }
  },
  "tz": "America/Toronto"
