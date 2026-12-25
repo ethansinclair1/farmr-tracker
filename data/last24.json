@@ -1,24 +1,24 @@
 {
- "sig": "7ad8263118",
+ "sig": "5d2e12ee3d",
  "report": {
-  "roast": "4W 4L, -11 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "5W 4L, +18 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
    "Buy control wards - 0.0 a game is nothing.",
    "Losing the early game - plan the first clear and gank the winning lane.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 4,
+  "wins": 5,
   "losses": 4,
-  "k": 6.375,
-  "d": 3.25,
-  "a": 7.125,
-  "kda": 4.153846153846154,
-  "csm": 7.988766829107127,
-  "kp": 55.25,
-  "lpNet": -11,
+  "k": 7.222222222222222,
+  "d": 3.3333333333333335,
+  "a": 7.444444444444445,
+  "kda": 4.4,
+  "csm": 7.979528883903533,
+  "kp": 55.77777777777778,
+  "lpNet": 18,
   "ints": 0,
-  "games": 8
+  "games": 9
  },
  "v": 3
 }
