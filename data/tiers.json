@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T23:01:38.353Z",
+ "at": "2026-12-25T11:05:59.001Z",
  "lists": {
   "top": [
    {
@@ -38,12 +38,12 @@
     "band": 2
    },
    {
-    "id": "sett",
+    "id": "gangplank",
     "rank": 8,
     "band": 2
    },
    {
-    "id": "gangplank",
+    "id": "sett",
     "rank": 9,
     "band": 2
    },
@@ -103,12 +103,12 @@
     "band": 3
    },
    {
-    "id": "yone",
+    "id": "nasus",
     "rank": 22,
     "band": 3
    },
    {
-    "id": "nasus",
+    "id": "yone",
     "rank": 23,
     "band": 3
    },
@@ -138,12 +138,12 @@
     "band": 3
    },
    {
-    "id": "kled",
+    "id": "pantheon",
     "rank": 29,
     "band": 3
    },
    {
-    "id": "pantheon",
+    "id": "kled",
     "rank": 30,
     "band": 3
    },
@@ -173,47 +173,47 @@
     "band": 4
    },
    {
-    "id": "gragas",
+    "id": "gnar",
     "rank": 36,
     "band": 4
    },
    {
-    "id": "gnar",
+    "id": "gragas",
     "rank": 37,
     "band": 4
    },
    {
-    "id": "anivia",
+    "id": "quinn",
     "rank": 38,
     "band": 4
    },
    {
-    "id": "quinn",
+    "id": "anivia",
     "rank": 39,
     "band": 4
    },
    {
-    "id": "riven",
+    "id": "yasuo",
     "rank": 40,
     "band": 4
    },
    {
-    "id": "zed",
+    "id": "riven",
     "rank": 41,
     "band": 4
    },
    {
-    "id": "yasuo",
+    "id": "zed",
     "rank": 42,
     "band": 4
    },
    {
-    "id": "poppy",
+    "id": "yorick",
     "rank": 43,
     "band": 4
    },
    {
-    "id": "yorick",
+    "id": "poppy",
     "rank": 44,
     "band": 4
    },
@@ -233,12 +233,12 @@
     "band": 4
    },
    {
-    "id": "ryze",
+    "id": "jayce",
     "rank": 48,
     "band": 4
    },
    {
-    "id": "jayce",
+    "id": "ryze",
     "rank": 49,
     "band": 4
    },
@@ -248,12 +248,12 @@
     "band": 5
    },
    {
-    "id": "vladimir",
+    "id": "vayne",
     "rank": 51,
     "band": 5
    },
    {
-    "id": "vayne",
+    "id": "vladimir",
     "rank": 52,
     "band": 5
    },
@@ -335,12 +335,12 @@
     "band": 2
    },
    {
-    "id": "sylas",
+    "id": "shyvana",
     "rank": 12,
     "band": 2
    },
    {
-    "id": "shyvana",
+    "id": "sylas",
     "rank": 13,
     "band": 2
    },
@@ -380,22 +380,22 @@
     "band": 2
    },
    {
-    "id": "elise",
+    "id": "hecarim",
     "rank": 22,
     "band": 2
    },
    {
-    "id": "hecarim",
+    "id": "elise",
     "rank": 23,
     "band": 2
    },
    {
-    "id": "shaco",
+    "id": "masteryi",
     "rank": 24,
     "band": 2
    },
    {
-    "id": "masteryi",
+    "id": "shaco",
     "rank": 25,
     "band": 2
    },
@@ -405,24 +405,24 @@
     "band": 2
    },
    {
-    "id": "reksai",
+    "id": "briar",
     "rank": 27,
     "band": 2
    },
    {
-    "id": "vi",
+    "id": "reksai",
     "rank": 28,
     "band": 2
    },
    {
-    "id": "briar",
+    "id": "vi",
     "rank": 29,
     "band": 2
    },
    {
     "id": "zaahen",
     "rank": 30,
-    "band": 3
+    "band": 2
    },
    {
     "id": "taliyah",
@@ -445,7 +445,7 @@
     "band": 3
    },
    {
-    "id": "diana",
+    "id": "ivern",
     "rank": 35,
     "band": 3
    },
@@ -455,7 +455,7 @@
     "band": 3
    },
    {
-    "id": "ivern",
+    "id": "diana",
     "rank": 37,
     "band": 3
    },
@@ -515,12 +515,12 @@
     "band": 4
    },
    {
-    "id": "drmundo",
+    "id": "gragas",
     "rank": 49,
     "band": 4
    },
    {
-    "id": "gragas",
+    "id": "drmundo",
     "rank": 50,
     "band": 4
    },
@@ -550,7 +550,7 @@
     "band": 5
    },
    {
-    "id": "fizz",
+    "id": "jax",
     "rank": 56,
     "band": 5
    }
@@ -559,15 +559,15 @@
    {
     "id": "ahri",
     "rank": 1,
-    "band": 0
-   },
-   {
-    "id": "ekko",
-    "rank": 2,
     "band": 1
    },
    {
     "id": "fizz",
+    "rank": 2,
+    "band": 1
+   },
+   {
+    "id": "ekko",
     "rank": 3,
     "band": 1
    },
@@ -604,20 +604,20 @@
    {
     "id": "vex",
     "rank": 10,
-    "band": 1
+    "band": 2
    },
    {
     "id": "lissandra",
     "rank": 11,
-    "band": 1
-   },
-   {
-    "id": "xerath",
-    "rank": 12,
     "band": 2
    },
    {
     "id": "galio",
+    "rank": 12,
+    "band": 2
+   },
+   {
+    "id": "xerath",
     "rank": 13,
     "band": 2
    },
@@ -704,7 +704,7 @@
    {
     "id": "aurelionsol",
     "rank": 31,
-    "band": 3
+    "band": 4
    },
    {
     "id": "gwen",
@@ -757,17 +757,17 @@
     "band": 4
    },
    {
-    "id": "pantheon",
+    "id": "mel",
     "rank": 42,
     "band": 4
    },
    {
-    "id": "mel",
+    "id": "gragas",
     "rank": 43,
     "band": 4
    },
    {
-    "id": "gragas",
+    "id": "pantheon",
     "rank": 44,
     "band": 4
    },
@@ -844,12 +844,12 @@
     "band": 1
    },
    {
-    "id": "velkoz",
+    "id": "kogmaw",
     "rank": 6,
     "band": 2
    },
    {
-    "id": "kogmaw",
+    "id": "velkoz",
     "rank": 7,
     "band": 2
    },
@@ -864,12 +864,12 @@
     "band": 2
    },
    {
-    "id": "missfortune",
+    "id": "swain",
     "rank": 10,
     "band": 2
    },
    {
-    "id": "swain",
+    "id": "missfortune",
     "rank": 11,
     "band": 2
    },
@@ -879,22 +879,22 @@
     "band": 2
    },
    {
-    "id": "yasuo",
+    "id": "yunara",
     "rank": 13,
     "band": 2
    },
    {
-    "id": "hwei",
+    "id": "yasuo",
     "rank": 14,
     "band": 2
    },
    {
-    "id": "yunara",
+    "id": "sivir",
     "rank": 15,
     "band": 2
    },
    {
-    "id": "sivir",
+    "id": "hwei",
     "rank": 16,
     "band": 2
    },
@@ -909,12 +909,12 @@
     "band": 3
    },
    {
-    "id": "varus",
+    "id": "ashe",
     "rank": 19,
     "band": 3
    },
    {
-    "id": "ashe",
+    "id": "varus",
     "rank": 20,
     "band": 3
    },
@@ -924,7 +924,7 @@
     "band": 3
    },
    {
-    "id": "lucian",
+    "id": "aurelionsol",
     "rank": 23,
     "band": 3
    },
@@ -934,12 +934,12 @@
     "band": 3
    },
    {
-    "id": "aurelionsol",
+    "id": "caitlyn",
     "rank": 25,
     "band": 3
    },
    {
-    "id": "caitlyn",
+    "id": "lucian",
     "rank": 26,
     "band": 3
    },
@@ -961,30 +961,30 @@
    {
     "id": "viktor",
     "rank": 30,
-    "band": 4
+    "band": 3
    },
    {
     "id": "ezreal",
     "rank": 31,
-    "band": 4
-   },
-   {
-    "id": "veigar",
-    "rank": 32,
-    "band": 4
+    "band": 3
    },
    {
     "id": "ziggs",
-    "rank": 33,
-    "band": 4
+    "rank": 32,
+    "band": 3
    },
    {
-    "id": "katarina",
+    "id": "veigar",
+    "rank": 33,
+    "band": 3
+   },
+   {
+    "id": "lux",
     "rank": 34,
     "band": 4
    },
    {
-    "id": "lux",
+    "id": "katarina",
     "rank": 35,
     "band": 4
    },
@@ -994,29 +994,29 @@
     "band": 4
    },
    {
-    "id": "nilah",
+    "id": "xerath",
     "rank": 37,
     "band": 4
    },
    {
-    "id": "xerath",
+    "id": "nilah",
     "rank": 38,
     "band": 4
    },
    {
     "id": "taliyah",
     "rank": 39,
-    "band": 5
+    "band": 4
    },
    {
     "id": "vladimir",
     "rank": 40,
-    "band": 5
+    "band": 4
    },
    {
     "id": "syndra",
     "rank": 41,
-    "band": 5
+    "band": 4
    },
    {
     "id": "kennen",
@@ -1046,12 +1046,12 @@
     "band": 1
    },
    {
-    "id": "senna",
+    "id": "alistar",
     "rank": 5,
     "band": 1
    },
    {
-    "id": "alistar",
+    "id": "senna",
     "rank": 6,
     "band": 1
    },
@@ -1076,12 +1076,12 @@
     "band": 2
    },
    {
-    "id": "nautilus",
+    "id": "sona",
     "rank": 11,
     "band": 2
    },
    {
-    "id": "sona",
+    "id": "nautilus",
     "rank": 12,
     "band": 2
    },
@@ -1146,12 +1146,12 @@
     "band": 3
    },
    {
-    "id": "maokai",
+    "id": "poppy",
     "rank": 26,
     "band": 3
    },
    {
-    "id": "poppy",
+    "id": "maokai",
     "rank": 27,
     "band": 3
    },
@@ -1211,12 +1211,12 @@
     "band": 4
    },
    {
-    "id": "hwei",
+    "id": "pantheon",
     "rank": 39,
     "band": 4
    },
    {
-    "id": "pantheon",
+    "id": "hwei",
     "rank": 40,
     "band": 4
    },
