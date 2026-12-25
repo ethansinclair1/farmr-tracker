@@ -1,24 +1,24 @@
 {
- "sig": "ac0749674e",
+ "sig": "7ad8263118",
  "report": {
-  "roast": "4W 3L, +20 LP. Even a broken clock wins sometimes - don't get used to it.",
+  "roast": "4W 4L, -11 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
-   "Low kill participation (54%). Stop farming while your team fights.",
    "Buy control wards - 0.0 a game is nothing.",
-   "Losing the early game - plan the first clear and gank the winning lane."
+   "Losing the early game - plan the first clear and gank the winning lane.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
   "wins": 4,
-  "losses": 3,
-  "k": 6.571428571428571,
-  "d": 2.857142857142857,
-  "a": 7.285714285714286,
-  "kda": 4.85,
-  "csm": 8.046630651123115,
-  "kp": 53.857142857142854,
-  "lpNet": 20,
+  "losses": 4,
+  "k": 6.375,
+  "d": 3.25,
+  "a": 7.125,
+  "kda": 4.153846153846154,
+  "csm": 7.988766829107127,
+  "kp": 55.25,
+  "lpNet": -11,
   "ints": 0,
-  "games": 7
+  "games": 8
  },
  "v": 3
 }
