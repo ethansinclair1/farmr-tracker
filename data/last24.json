@@ -1,24 +1,24 @@
 {
- "sig": "5d2e12ee3d",
+ "sig": "9e37ef1fc0",
  "report": {
-  "roast": "5W 4L, +18 LP. Even a broken clock wins sometimes - don't get used to it.",
+  "roast": "0W 1L, -31 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
+   "Stop dying - 6.0 deaths a game. Ward before face-checking.",
    "Buy control wards - 0.0 a game is nothing.",
-   "Losing the early game - plan the first clear and gank the winning lane.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 5,
-  "losses": 4,
-  "k": 7.222222222222222,
-  "d": 3.3333333333333335,
-  "a": 7.444444444444445,
-  "kda": 4.4,
-  "csm": 7.979528883903533,
-  "kp": 55.77777777777778,
-  "lpNet": 18,
+  "wins": 0,
+  "losses": 1,
+  "k": 6,
+  "d": 6,
+  "a": 6,
+  "kda": 2,
+  "csm": 7.453833240067151,
+  "kp": 57,
+  "lpNet": -31,
   "ints": 0,
-  "games": 9
+  "games": 1
  },
  "v": 3
 }
