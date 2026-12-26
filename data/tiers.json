@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T23:10:27.861Z",
+ "at": "2026-12-26T11:14:29.648Z",
  "lists": {
   "top": [
    {
@@ -38,22 +38,22 @@
     "band": 2
    },
    {
-    "id": "darius",
+    "id": "sett",
     "rank": 8,
     "band": 2
    },
    {
-    "id": "sett",
+    "id": "darius",
     "rank": 9,
     "band": 2
    },
    {
-    "id": "ornn",
+    "id": "mordekaiser",
     "rank": 10,
     "band": 2
    },
    {
-    "id": "mordekaiser",
+    "id": "ornn",
     "rank": 11,
     "band": 2
    },
@@ -83,12 +83,12 @@
     "band": 3
    },
    {
-    "id": "sion",
+    "id": "renekton",
     "rank": 17,
     "band": 3
    },
    {
-    "id": "renekton",
+    "id": "sion",
     "rank": 18,
     "band": 3
    },
@@ -103,22 +103,22 @@
     "band": 3
    },
    {
-    "id": "nasus",
+    "id": "yone",
     "rank": 22,
     "band": 3
    },
    {
-    "id": "yone",
+    "id": "nasus",
     "rank": 23,
     "band": 3
    },
    {
-    "id": "chogath",
+    "id": "drmundo",
     "rank": 24,
     "band": 3
    },
    {
-    "id": "drmundo",
+    "id": "chogath",
     "rank": 25,
     "band": 3
    },
@@ -128,12 +128,12 @@
     "band": 3
    },
    {
-    "id": "illaoi",
+    "id": "warwick",
     "rank": 27,
     "band": 3
    },
    {
-    "id": "warwick",
+    "id": "illaoi",
     "rank": 28,
     "band": 3
    },
@@ -183,22 +183,22 @@
     "band": 4
    },
    {
-    "id": "anivia",
+    "id": "quinn",
     "rank": 38,
     "band": 4
    },
    {
-    "id": "quinn",
+    "id": "anivia",
     "rank": 39,
     "band": 4
    },
    {
-    "id": "yasuo",
+    "id": "riven",
     "rank": 40,
     "band": 4
    },
    {
-    "id": "riven",
+    "id": "yasuo",
     "rank": 41,
     "band": 4
    },
@@ -208,17 +208,17 @@
     "band": 4
    },
    {
-    "id": "poppy",
+    "id": "zac",
     "rank": 43,
     "band": 4
    },
    {
-    "id": "yorick",
+    "id": "poppy",
     "rank": 44,
     "band": 4
    },
    {
-    "id": "zac",
+    "id": "yorick",
     "rank": 45,
     "band": 4
    },
@@ -233,12 +233,12 @@
     "band": 4
    },
    {
-    "id": "jayce",
+    "id": "ryze",
     "rank": 48,
     "band": 4
    },
    {
-    "id": "ryze",
+    "id": "jayce",
     "rank": 49,
     "band": 4
    },
@@ -320,32 +320,32 @@
     "band": 2
    },
    {
-    "id": "graves",
+    "id": "belveth",
     "rank": 9,
     "band": 2
    },
    {
-    "id": "belveth",
+    "id": "graves",
     "rank": 10,
     "band": 2
    },
    {
-    "id": "naafiri",
+    "id": "sylas",
     "rank": 11,
     "band": 2
    },
    {
-    "id": "sylas",
+    "id": "shyvana",
     "rank": 12,
     "band": 2
    },
    {
-    "id": "talon",
+    "id": "naafiri",
     "rank": 13,
     "band": 2
    },
    {
-    "id": "shyvana",
+    "id": "talon",
     "rank": 14,
     "band": 2
    },
@@ -365,12 +365,12 @@
     "band": 2
    },
    {
-    "id": "zac",
+    "id": "ekko",
     "rank": 18,
     "band": 2
    },
    {
-    "id": "ekko",
+    "id": "zac",
     "rank": 19,
     "band": 2
    },
@@ -395,12 +395,12 @@
     "band": 2
    },
    {
-    "id": "kindred",
+    "id": "reksai",
     "rank": 25,
     "band": 2
    },
    {
-    "id": "reksai",
+    "id": "kindred",
     "rank": 26,
     "band": 2
    },
@@ -430,12 +430,12 @@
     "band": 3
    },
    {
-    "id": "sejuani",
+    "id": "evelynn",
     "rank": 32,
     "band": 3
    },
    {
-    "id": "evelynn",
+    "id": "sejuani",
     "rank": 33,
     "band": 3
    },
@@ -537,12 +537,12 @@
    {
     "id": "quinn",
     "rank": 53,
-    "band": 5
+    "band": 4
    },
    {
     "id": "zed",
     "rank": 54,
-    "band": 5
+    "band": 4
    },
    {
     "id": "karthus",
@@ -609,15 +609,15 @@
    {
     "id": "lissandra",
     "rank": 11,
-    "band": 1
-   },
-   {
-    "id": "galio",
-    "rank": 12,
     "band": 2
    },
    {
     "id": "xerath",
+    "rank": 12,
+    "band": 2
+   },
+   {
+    "id": "galio",
     "rank": 13,
     "band": 2
    },
@@ -677,12 +677,12 @@
     "band": 3
    },
    {
-    "id": "sylas",
+    "id": "aurora",
     "rank": 26,
     "band": 3
    },
    {
-    "id": "aurora",
+    "id": "sylas",
     "rank": 27,
     "band": 3
    },
@@ -884,17 +884,17 @@
     "band": 2
    },
    {
-    "id": "yunara",
+    "id": "sivir",
     "rank": 13,
     "band": 2
    },
    {
-    "id": "sivir",
+    "id": "yasuo",
     "rank": 14,
     "band": 2
    },
    {
-    "id": "yasuo",
+    "id": "yunara",
     "rank": 15,
     "band": 2
    },
@@ -919,37 +919,37 @@
     "band": 3
    },
    {
-    "id": "ashe",
+    "id": "tristana",
     "rank": 20,
     "band": 3
    },
    {
-    "id": "tristana",
+    "id": "ashe",
     "rank": 22,
     "band": 3
    },
    {
-    "id": "caitlyn",
+    "id": "aurelionsol",
     "rank": 23,
     "band": 3
    },
    {
-    "id": "lucian",
+    "id": "caitlyn",
     "rank": 24,
     "band": 3
    },
    {
-    "id": "draven",
+    "id": "mel",
     "rank": 25,
     "band": 3
    },
    {
-    "id": "aurelionsol",
+    "id": "lucian",
     "rank": 26,
     "band": 3
    },
    {
-    "id": "mel",
+    "id": "draven",
     "rank": 27,
     "band": 3
    },
@@ -974,12 +974,12 @@
     "band": 3
    },
    {
-    "id": "ziggs",
+    "id": "veigar",
     "rank": 32,
     "band": 3
    },
    {
-    "id": "veigar",
+    "id": "ziggs",
     "rank": 33,
     "band": 3
    },
@@ -994,12 +994,12 @@
     "band": 4
    },
    {
-    "id": "kalista",
+    "id": "xerath",
     "rank": 36,
     "band": 4
    },
    {
-    "id": "xerath",
+    "id": "kalista",
     "rank": 37,
     "band": 4
    },
@@ -1014,13 +1014,18 @@
     "band": 4
    },
    {
-    "id": "syndra",
+    "id": "vladimir",
     "rank": 40,
     "band": 4
    },
    {
-    "id": "kennen",
+    "id": "syndra",
     "rank": 41,
+    "band": 4
+   },
+   {
+    "id": "kennen",
+    "rank": 42,
     "band": 5
    }
   ],
@@ -1076,12 +1081,12 @@
     "band": 2
    },
    {
-    "id": "sona",
+    "id": "nautilus",
     "rank": 11,
     "band": 2
    },
    {
-    "id": "nautilus",
+    "id": "sona",
     "rank": 12,
     "band": 2
    },
@@ -1091,12 +1096,12 @@
     "band": 2
    },
    {
-    "id": "zilean",
+    "id": "soraka",
     "rank": 14,
     "band": 2
    },
    {
-    "id": "soraka",
+    "id": "zilean",
     "rank": 15,
     "band": 2
    },
@@ -1206,12 +1211,12 @@
     "band": 4
    },
    {
-    "id": "hwei",
+    "id": "swain",
     "rank": 38,
     "band": 4
    },
    {
-    "id": "swain",
+    "id": "hwei",
     "rank": 39,
     "band": 4
    },
@@ -1236,12 +1241,12 @@
     "band": 5
    },
    {
-    "id": "shen",
+    "id": "shaco",
     "rank": 44,
     "band": 5
    },
    {
-    "id": "shaco",
+    "id": "shen",
     "rank": 45,
     "band": 5
    },
