@@ -41077,9 +41077,302 @@
      }
     ]
    },
-   "firstSeen": 1798332522327,
+   "roast": "11 deaths. The enemy team should be paying 11 cents in rent for living in this player's jungle.",
    "shot": "g_5ffc9f5c27.jpg",
-   "roast": "11 deaths. The enemy team should be paying 11 cents in rent for living in this player's jungle."
+   "firstSeen": 1798332522327
+  },
+  "Ranked 5s|12/26/2026, 8:22 PM|Pantheon|27m 01s": {
+   "id": "Ranked 5s|12/26/2026, 8:22 PM|Pantheon|27m 01s",
+   "queue": "Ranked 5s",
+   "date": "12/26/2026, 8:22 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Pantheon",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+   },
+   "level": 17,
+   "duration": "27m 01s",
+   "minutes": 27.016666666666666,
+   "k": 10,
+   "d": 5,
+   "a": 5,
+   "kda": "3.00",
+   "kp": 65,
+   "cs": 215,
+   "csm": 8,
+   "laning": [
+    70,
+    30
+   ],
+   "avgTier": "Gold 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Doran's Blade",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1055.png"
+    },
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    },
+    {
+     "n": "Serpent's Fang",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6695.png"
+    },
+    {
+     "n": "Sundered Sky",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6610.png"
+    },
+    {
+     "n": "Voltaic Cyclosword",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6699.png"
+    },
+    {
+     "n": "Hexdrinker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3155.png"
+    },
+    {
+     "n": "Farsight Alteration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3363.png"
+    },
+    {
+     "n": "Unleashed Teleport (Top Lane Quest Reward)",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1220.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Ignite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerDot.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Press the Attack",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8005.png"
+    },
+    {
+     "n": "Resolve",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8400.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "SeChul",
+     "h": "/lol/summoners/na/SeChul-yoo",
+     "c": "Mordekaiser",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Mordekaiser.png"
+    },
+    {
+     "n": "fishstore",
+     "h": "/lol/summoners/na/fishstore-NA1",
+     "c": "Lee Sin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/LeeSin.png"
+    },
+    {
+     "n": "nutmilk",
+     "h": "/lol/summoners/na/nutmilk-mlk",
+     "c": "Hwei",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hwei.png"
+    },
+    {
+     "n": "Locron",
+     "h": "/lol/summoners/na/Locron-Penta",
+     "c": "Aphelios",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Aphelios.png"
+    },
+    {
+     "n": "dumb woman",
+     "h": "/lol/summoners/na/dumb%20woman-uwu",
+     "c": "Nami",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nami.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Pantheon",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Rengar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rengar.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Veigar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Veigar.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Kog'Maw",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/KogMaw.png"
+    },
+    {
+     "n": "Lord LongRod",
+     "h": "/lol/summoners/na/Lord%20LongRod-lllll",
+     "c": "Leona",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Leona.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1798334520000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,153",
+        "op": 6.5,
+        "opr": "ACE",
+        "dmg": 26026,
+        "taken": 27038,
+        "cw": 0,
+        "wards": "8 / 2"
+       },
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 2.5,
+        "opr": "9th",
+        "dmg": 12718,
+        "taken": 26297,
+        "cw": 0,
+        "wards": "7 / 1"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 3",
+        "op": 1.6,
+        "opr": "10th",
+        "dmg": 5294,
+        "taken": 19129,
+        "cw": 0,
+        "wards": "8 / 0"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 5.5,
+        "opr": "5th",
+        "dmg": 23961,
+        "taken": 17548,
+        "cw": 2,
+        "wards": "11 / 2"
+       },
+       {
+        "n": "Lord LongRod",
+        "h": "/lol/summoners/na/Lord%20LongRod-lllll",
+        "t": "Gold 4",
+        "op": 3.7,
+        "opr": "7th",
+        "dmg": 6018,
+        "taken": 21245,
+        "cw": 5,
+        "wards": "29 / 7"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "SeChul",
+        "h": "/lol/summoners/na/SeChul-yoo",
+        "t": "Emerald 3",
+        "op": 3.2,
+        "opr": "8th",
+        "dmg": 17913,
+        "taken": 31530,
+        "cw": 0,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "fishstore",
+        "h": "/lol/summoners/na/fishstore-NA1",
+        "t": "Gold 2",
+        "op": 4.5,
+        "opr": "6th",
+        "dmg": 8737,
+        "taken": 24410,
+        "cw": 1,
+        "wards": "9 / 2"
+       },
+       {
+        "n": "nutmilk",
+        "h": "/lol/summoners/na/nutmilk-mlk",
+        "t": "Bronze 1",
+        "op": 7.8,
+        "opr": "2nd",
+        "dmg": 28322,
+        "taken": 8846,
+        "cw": 2,
+        "wards": "12 / 0"
+       },
+       {
+        "n": "Locron",
+        "h": "/lol/summoners/na/Locron-Penta",
+        "t": "Platinum 3",
+        "op": 8,
+        "opr": "MVP",
+        "dmg": 25310,
+        "taken": 22499,
+        "cw": 1,
+        "wards": "5 / 3"
+       },
+       {
+        "n": "dumb woman",
+        "h": "/lol/summoners/na/dumb%20woman-uwu",
+        "t": "Gold 3",
+        "op": 7.5,
+        "opr": "3rd",
+        "dmg": 9340,
+        "taken": 13739,
+        "cw": 9,
+        "wards": "26 / 10"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 3,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 1,
+      "Dragon": 4,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 8,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1798334681298,
+   "shot": "g_33de78115f.jpg",
+   "roast": "A 10/5/5 loss on Pantheon. Useless. The LP doesn't care about effort and neither do we."
   }
  },
  "tz": "America/Toronto"
