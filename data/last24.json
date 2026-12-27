@@ -1,24 +1,24 @@
 {
- "sig": "d5e15454a5",
+ "sig": "84d6a445be",
  "report": {
-  "roast": "1W 1L, -2 LP - and a 6/11/6 int in there. Uninstall.",
+  "roast": "2W 1L, +56 LP - and a 6/11/6 int in there. Uninstall.",
   "fixes": [
-   "Low kill participation (53%). Stop farming while your team fights.",
-   "Stop dying - 8.5 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.0 a game is nothing."
+   "Low kill participation (46%). Stop farming while your team fights.",
+   "Stop dying - 6.3 deaths a game. Ward before face-checking.",
+   "Buy control wards - 0.3 a game is nothing."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
   "k": 6,
-  "d": 8.5,
-  "a": 6,
-  "kda": 1.411764705882353,
-  "csm": 6.6649200943149065,
-  "kp": 52.5,
-  "lpNet": -2,
+  "d": 6.333333333333333,
+  "a": 5.666666666666667,
+  "kda": 1.842105263157895,
+  "csm": 6.9296461976413175,
+  "kp": 46.333333333333336,
+  "lpNet": 56,
   "ints": 1,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }

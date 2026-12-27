@@ -41952,9 +41952,291 @@
      }
     ]
    },
-   "firstSeen": 1798340292574,
+   "roast": "19/4/2 on Pantheon, 46% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_4bf502b697.jpg",
-   "roast": "19/4/2 on Pantheon, 46% KP. Decent, but the team did half the work. Don't let it go to your head."
+   "firstSeen": 1798340292574
+  },
+  "Ranked Solo/Duo|12/26/2026, 11:03 PM|Dr. Mundo|18m 21s": {
+   "id": "Ranked Solo/Duo|12/26/2026, 11:03 PM|Dr. Mundo|18m 21s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/26/2026, 11:03 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Dr. Mundo",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/DrMundo.png"
+   },
+   "level": 13,
+   "duration": "18m 21s",
+   "minutes": 18.35,
+   "k": 6,
+   "d": 2,
+   "a": 5,
+   "kda": "5.50",
+   "kp": 34,
+   "cs": 144,
+   "csm": 7.8,
+   "laning": [
+    52,
+    48
+   ],
+   "avgTier": "Grandmaster 1,485",
+   "lp": 58,
+   "items": [
+    {
+     "n": "Dead Man's Plate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3742.png"
+    },
+    {
+     "n": "Heartsteel",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3084.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Eye of the Herald",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3513.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Fleet Footwork",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8021.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Romance",
+     "h": "/lol/summoners/na/Romance-999",
+     "c": "Riven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Riven.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Dr. Mundo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/DrMundo.png"
+    },
+    {
+     "n": "mrbleetoe",
+     "h": "/lol/summoners/na/mrbleetoe-ryann",
+     "c": "Vladimir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vladimir.png"
+    },
+    {
+     "n": "Vanguards",
+     "h": "/lol/summoners/na/Vanguards-NA1",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "xhsl",
+     "h": "/lol/summoners/na/xhsl-tj1",
+     "c": "Thresh",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Thresh.png"
+    },
+    {
+     "n": "Sovereign",
+     "h": "/lol/summoners/na/Sovereign-NA0",
+     "c": "Pantheon",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+    },
+    {
+     "n": "Kadota",
+     "h": "/lol/summoners/na/Kadota-KATSU",
+     "c": "Lee Sin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/LeeSin.png"
+    },
+    {
+     "n": "v1tal",
+     "h": "/lol/summoners/na/v1tal-LFT",
+     "c": "Akali",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Akali.png"
+    },
+    {
+     "n": "vulture",
+     "h": "/lol/summoners/na/vulture-na3",
+     "c": "Corki",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Corki.png"
+    },
+    {
+     "n": "Sakuzyo",
+     "h": "/lol/summoners/na/Sakuzyo-Skz",
+     "c": "Galio",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Galio.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798344180000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Romance",
+        "h": "/lol/summoners/na/Romance-999",
+        "t": "Grandmaster 1,467",
+        "op": 4.5,
+        "opr": "6th",
+        "dmg": 8948,
+        "taken": 13622,
+        "cw": 0,
+        "wards": "5 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,153",
+        "op": 7.8,
+        "opr": "4th",
+        "dmg": 8048,
+        "taken": 21827,
+        "cw": 1,
+        "wards": "3 / 2"
+       },
+       {
+        "n": "mrbleetoe",
+        "h": "/lol/summoners/na/mrbleetoe-ryann",
+        "t": "Grandmaster 1,821",
+        "op": 9.8,
+        "opr": "2nd",
+        "dmg": 24228,
+        "taken": 19523,
+        "cw": 1,
+        "wards": "7 / 1"
+       },
+       {
+        "n": "Vanguards",
+        "h": "/lol/summoners/na/Vanguards-NA1",
+        "t": "Master 1,389",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 16559,
+        "taken": 10445,
+        "cw": 1,
+        "wards": "3 / 1"
+       },
+       {
+        "n": "xhsl",
+        "h": "/lol/summoners/na/xhsl-tj1",
+        "t": "Grandmaster 1,735",
+        "op": 8,
+        "opr": "3rd",
+        "dmg": 5676,
+        "taken": 11435,
+        "cw": 7,
+        "wards": "22 / 5"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Sovereign",
+        "h": "/lol/summoners/na/Sovereign-NA0",
+        "t": "Master 1,108",
+        "op": 5.5,
+        "opr": "ACE",
+        "dmg": 14483,
+        "taken": 14516,
+        "cw": 0,
+        "wards": "4 / 0"
+       },
+       {
+        "n": "Kadota",
+        "h": "/lol/summoners/na/Kadota-KATSU",
+        "t": "Master 1,102",
+        "op": 4.3,
+        "opr": "7th",
+        "dmg": 8445,
+        "taken": 17151,
+        "cw": 3,
+        "wards": "10 / 1"
+       },
+       {
+        "n": "v1tal",
+        "h": "/lol/summoners/na/v1tal-LFT",
+        "t": "Master 1,047",
+        "op": 2.5,
+        "opr": "9th",
+        "dmg": 13474,
+        "taken": 18125,
+        "cw": 0,
+        "wards": "2 / 0"
+       },
+       {
+        "n": "vulture",
+        "h": "/lol/summoners/na/vulture-na3",
+        "t": "Challenger 2,082",
+        "op": 1.9,
+        "opr": "10th",
+        "dmg": 13639,
+        "taken": 16764,
+        "cw": 0,
+        "wards": "2 / 0"
+       },
+       {
+        "n": "Sakuzyo",
+        "h": "/lol/summoners/na/Sakuzyo-Skz",
+        "t": "Grandmaster 1,944",
+        "op": 3.1,
+        "opr": "8th",
+        "dmg": 6124,
+        "taken": 11517,
+        "cw": 0,
+        "wards": "10 / 1"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 3,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 1,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798344475458,
+   "shot": "g_2a7f1ad967.jpg",
+   "lpCalc": true,
+   "roast": "6/2/5 win on Dr. Mundo. Ugly, lucky, and he'll still call it a carry."
   }
  },
  "tz": "America/Toronto"
