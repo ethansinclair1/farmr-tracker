@@ -41659,9 +41659,302 @@
      }
     ]
    },
-   "firstSeen": 1798337372131,
+   "roast": "12 deaths. The enemy team should be paying 12 cents in rent for living in this player's jungle.",
    "shot": "g_6a5803948f.jpg",
-   "roast": "12 deaths. The enemy team should be paying 12 cents in rent for living in this player's jungle."
+   "firstSeen": 1798337372131
+  },
+  "Ranked 5s|12/26/2026, 9:53 PM|Pantheon|35m 21s": {
+   "id": "Ranked 5s|12/26/2026, 9:53 PM|Pantheon|35m 21s",
+   "queue": "Ranked 5s",
+   "date": "12/26/2026, 9:53 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Pantheon",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+   },
+   "level": 20,
+   "duration": "35m 21s",
+   "minutes": 35.35,
+   "k": 19,
+   "d": 4,
+   "a": 2,
+   "kda": "5.25",
+   "kp": 46,
+   "cs": 271,
+   "csm": 7.7,
+   "laning": [
+    64,
+    36
+   ],
+   "avgTier": "Platinum 3",
+   "lp": null,
+   "items": [
+    {
+     "n": "Sundered Sky",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6610.png"
+    },
+    {
+     "n": "Voltaic Cyclosword",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6699.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Serpent's Fang",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6695.png"
+    },
+    {
+     "n": "Spear of Shojin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3161.png"
+    },
+    {
+     "n": "Bastionbreaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2520.png"
+    },
+    {
+     "n": "Stealth Ward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3340.png"
+    },
+    {
+     "n": "Unleashed Teleport (Top Lane Quest Reward)",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1220.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Ignite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerDot.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Press the Attack",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8005.png"
+    },
+    {
+     "n": "Resolve",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8400.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Pantheon",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+    },
+    {
+     "n": "wyatt",
+     "h": "/lol/summoners/na/wyatt-fendt",
+     "c": "Rengar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rengar.png"
+    },
+    {
+     "n": "wyattskitten",
+     "h": "/lol/summoners/na/wyattskitten-uwu",
+     "c": "Malzahar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malzahar.png"
+    },
+    {
+     "n": "69PapiChulo",
+     "h": "/lol/summoners/na/69PapiChulo-4802",
+     "c": "Tristana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Tristana.png"
+    },
+    {
+     "n": "Lord LongRod",
+     "h": "/lol/summoners/na/Lord%20LongRod-lllll",
+     "c": "Rakan",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rakan.png"
+    },
+    {
+     "n": "Berko",
+     "h": "/lol/summoners/na/Berko-999",
+     "c": "Camille",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Camille.png"
+    },
+    {
+     "n": "alans",
+     "h": "/lol/summoners/na/alans-climb",
+     "c": "Twitch",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Twitch.png"
+    },
+    {
+     "n": "fireflyDEA",
+     "h": "/lol/summoners/na/fireflyDEA-NA1",
+     "c": "Ahri",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ahri.png"
+    },
+    {
+     "n": "Ilove3UIhat3U",
+     "h": "/lol/summoners/na/Ilove3UIhat3U-NA1",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "tonka jaharii",
+     "h": "/lol/summoners/na/tonka%20jaharii-sal",
+     "c": "Senna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Senna.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798339980000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,153",
+        "op": 8.5,
+        "opr": "MVP",
+        "dmg": 64163,
+        "taken": 37791,
+        "cw": 0,
+        "wards": "13 / 1"
+       },
+       {
+        "n": "wyatt",
+        "h": "/lol/summoners/na/wyatt-fendt",
+        "t": "Emerald 3",
+        "op": 8,
+        "opr": "2nd",
+        "dmg": 40135,
+        "taken": 35848,
+        "cw": 0,
+        "wards": "2 / 4"
+       },
+       {
+        "n": "wyattskitten",
+        "h": "/lol/summoners/na/wyattskitten-uwu",
+        "t": "Iron 3",
+        "op": 3.5,
+        "opr": "8th",
+        "dmg": 13428,
+        "taken": 22419,
+        "cw": 0,
+        "wards": "16 / 1"
+       },
+       {
+        "n": "69PapiChulo",
+        "h": "/lol/summoners/na/69PapiChulo-4802",
+        "t": "Silver 4",
+        "op": 4.2,
+        "opr": "7th",
+        "dmg": 14239,
+        "taken": 16108,
+        "cw": 3,
+        "wards": "17 / 4"
+       },
+       {
+        "n": "Lord LongRod",
+        "h": "/lol/summoners/na/Lord%20LongRod-lllll",
+        "t": "Gold 4",
+        "op": 4.9,
+        "opr": "6th",
+        "dmg": 5352,
+        "taken": 23812,
+        "cw": 5,
+        "wards": "32 / 5"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Berko",
+        "h": "/lol/summoners/na/Berko-999",
+        "t": "Emerald 1",
+        "op": 2.9,
+        "opr": "10th",
+        "dmg": 16817,
+        "taken": 46702,
+        "cw": 1,
+        "wards": "17 / 2"
+       },
+       {
+        "n": "alans",
+        "h": "/lol/summoners/na/alans-climb",
+        "t": "Diamond 4",
+        "op": 6.7,
+        "opr": "ACE",
+        "dmg": 35601,
+        "taken": 31112,
+        "cw": 1,
+        "wards": "1 / 3"
+       },
+       {
+        "n": "fireflyDEA",
+        "h": "/lol/summoners/na/fireflyDEA-NA1",
+        "t": "Platinum 3",
+        "op": 6.3,
+        "opr": "4th",
+        "dmg": 28100,
+        "taken": 25095,
+        "cw": 0,
+        "wards": "14 / 3"
+       },
+       {
+        "n": "Ilove3UIhat3U",
+        "h": "/lol/summoners/na/Ilove3UIhat3U-NA1",
+        "t": "Gold 1",
+        "op": 3.1,
+        "opr": "9th",
+        "dmg": 9803,
+        "taken": 31796,
+        "cw": 3,
+        "wards": "12 / 1"
+       },
+       {
+        "n": "tonka jaharii",
+        "h": "/lol/summoners/na/tonka%20jaharii-sal",
+        "t": "Gold 4",
+        "op": 5.1,
+        "opr": "5th",
+        "dmg": 15685,
+        "taken": 25738,
+        "cw": 5,
+        "wards": "25 / 10"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 11,
+      "Inhibitor": 3
+     },
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 2,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798340292574,
+   "shot": "g_4bf502b697.jpg",
+   "roast": "19/4/2 on Pantheon, 46% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
