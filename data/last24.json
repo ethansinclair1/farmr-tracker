@@ -1,24 +1,24 @@
 {
- "sig": "84d6a445be",
+ "sig": "299756647f",
  "report": {
-  "roast": "2W 1L, +56 LP - and a 6/11/6 int in there. Uninstall.",
+  "roast": "0W 1L, -32 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Low kill participation (46%). Stop farming while your team fights.",
-   "Stop dying - 6.3 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.3 a game is nothing."
+   "Stop dying - 5.0 deaths a game. Ward before face-checking.",
+   "Buy control wards - 0.0 a game is nothing.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 2,
+  "wins": 0,
   "losses": 1,
-  "k": 6,
-  "d": 6.333333333333333,
-  "a": 5.666666666666667,
-  "kda": 1.842105263157895,
-  "csm": 6.9296461976413175,
-  "kp": 46.333333333333336,
-  "lpNet": 56,
-  "ints": 1,
-  "games": 3
+  "k": 3,
+  "d": 5,
+  "a": 6,
+  "kda": 1.8,
+  "csm": 8.61598440545809,
+  "kp": 90,
+  "lpNet": -32,
+  "ints": 0,
+  "games": 1
  },
  "v": 3
 }
