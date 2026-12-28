@@ -43021,8 +43021,8 @@
    "team": 1,
    "ts": 1798437780000,
    "detail": null,
-   "firstSeen": 1798438033120,
-   "shot": "g_4045376a1f.jpg"
+   "shot": "g_4045376a1f.jpg",
+   "firstSeen": 1798438033120
   },
   "Normal||Diana|43m 11s": {
    "id": "Normal||Diana|43m 11s",
@@ -46307,6 +46307,152 @@
    "detail": null,
    "firstSeen": 1798438033122,
    "roast": "14/1/10 on Hecarim, 67% KP. Decent, but the team did half the work. Don't let it go to your head."
+  },
+  "Normal|12/28/2026, 2:02 PM|Pantheon|29m 22s": {
+   "id": "Normal|12/28/2026, 2:02 PM|Pantheon|29m 22s",
+   "queue": "Normal",
+   "date": "12/28/2026, 2:02 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Pantheon",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+   },
+   "level": 17,
+   "duration": "29m 22s",
+   "minutes": 29.366666666666667,
+   "k": 20,
+   "d": 7,
+   "a": 0,
+   "kda": "2.86",
+   "kp": 61,
+   "cs": 210,
+   "csm": 7.2,
+   "laning": null,
+   "avgTier": "Diamond 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Voltaic Cyclosword",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6699.png"
+    },
+    {
+     "n": "Youmuu's Ghostblade",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3142.png"
+    },
+    {
+     "n": "Chainlaced Crushers",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3173.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Serpent's Fang",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6695.png"
+    },
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Farsight Alteration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3363.png"
+    },
+    {
+     "n": "Mid Lane Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1206.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Ignite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerDot.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Press the Attack",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8005.png"
+    },
+    {
+     "n": "Sorcery",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8200.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "TJPowers",
+     "h": "/lol/summoners/na/TJPowers-NA1",
+     "c": "Sett",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sett.png"
+    },
+    {
+     "n": "Forze King",
+     "h": "/lol/summoners/na/Forze%20King-NA1",
+     "c": "Nocturne",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nocturne.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Pantheon",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png"
+    },
+    {
+     "n": "R3J MANNOROTH",
+     "h": "/lol/summoners/na/R3J%20MANNOROTH-WALAL",
+     "c": "Kai'Sa",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kaisa.png"
+    },
+    {
+     "n": "Chico nomber 1",
+     "h": "/lol/summoners/na/Chico%20nomber%201-NA1",
+     "c": "Nautilus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nautilus.png"
+    },
+    {
+     "n": "Cheezyeb",
+     "h": "/lol/summoners/na/Cheezyeb-NA1",
+     "c": "Irelia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Irelia.png"
+    },
+    {
+     "n": "Janivia",
+     "h": "/lol/summoners/na/Janivia-pika",
+     "c": "Morgana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Morgana.png"
+    },
+    {
+     "n": "七宝小宝",
+     "h": "/lol/summoners/na/%E4%B8%83%E5%AE%9D%E5%B0%8F%E5%AE%9D-%E8%BF%98%E7%88%B1%E5%B0%8F%E7%8B%97",
+     "c": "Twisted Fate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TwistedFate.png"
+    },
+    {
+     "n": "sucralose",
+     "h": "/lol/summoners/na/sucralose-6992",
+     "c": "Ezreal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ezreal.png"
+    },
+    {
+     "n": "y2k",
+     "h": "/lol/summoners/na/y2k-ssss",
+     "c": "Janna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Janna.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798484520000,
+   "detail": null,
+   "firstSeen": 1798484740510,
+   "shot": "g_987d69f9be.jpg"
   }
  },
  "tz": "America/Toronto"
