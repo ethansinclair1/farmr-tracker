@@ -44694,6 +44694,152 @@
    "roast": "9/4/11 on Sylas, 59% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_14c4adc654.jpg",
    "firstSeen": 1798505112618
+  },
+  "Normal|12/29/2026, 12:06 AM|Riven|28m 38s": {
+   "id": "Normal|12/29/2026, 12:06 AM|Riven|28m 38s",
+   "queue": "Normal",
+   "date": "12/29/2026, 12:06 AM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Riven",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Riven.png"
+   },
+   "level": 16,
+   "duration": "28m 38s",
+   "minutes": 28.633333333333333,
+   "k": 8,
+   "d": 10,
+   "a": 6,
+   "kda": "1.40",
+   "kp": 44,
+   "cs": 185,
+   "csm": 6.5,
+   "laning": null,
+   "avgTier": "Emerald 1",
+   "lp": null,
+   "items": [
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2517.png"
+    },
+    {
+     "n": "Axiom Arc",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6696.png"
+    },
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Last Whisper",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3035.png"
+    },
+    {
+     "n": "Caulfield's Warhammer",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3133.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Mongosu",
+     "h": "/lol/summoners/na/Mongosu-Xeno",
+     "c": "Zaahen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zaahen.png"
+    },
+    {
+     "n": "Maxxiv",
+     "h": "/lol/summoners/na/Maxxiv-maddy",
+     "c": "Vayne",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vayne.png"
+    },
+    {
+     "n": "ViolentChill",
+     "h": "/lol/summoners/na/ViolentChill-0019",
+     "c": "Xin Zhao",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/XinZhao.png"
+    },
+    {
+     "n": "CowCluster",
+     "h": "/lol/summoners/na/CowCluster-Moo",
+     "c": "Caitlyn",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Caitlyn.png"
+    },
+    {
+     "n": "ykooFykooD",
+     "h": "/lol/summoners/na/ykooFykooD-1423",
+     "c": "Bard",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Bard.png"
+    },
+    {
+     "n": "El Truco",
+     "h": "/lol/summoners/na/El%20Truco-8464",
+     "c": "Volibear",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Volibear.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Riven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Riven.png"
+    },
+    {
+     "n": "lea",
+     "h": "/lol/summoners/na/lea-adhd",
+     "c": "Yasuo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yasuo.png"
+    },
+    {
+     "n": "lose is improve",
+     "h": "/lol/summoners/na/lose%20is%20improve-evade",
+     "c": "Twitch",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Twitch.png"
+    },
+    {
+     "n": "Studierrrrr",
+     "h": "/lol/summoners/na/Studierrrrr-0805",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1798520760000,
+   "detail": null,
+   "firstSeen": 1798520931315,
+   "shot": "g_996cae6f1d.jpg"
   }
  },
  "tz": "America/Toronto"
