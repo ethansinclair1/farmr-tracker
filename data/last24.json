@@ -1,24 +1,24 @@
 {
- "sig": "d581173298",
+ "sig": "0bd120876f",
  "report": {
-  "roast": "1W 1L, -3 LP. Bleeding LP like it's a hobby.",
+  "roast": "2W 1L, +26 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Buy control wards - 1.0 a game is nothing.",
+   "Buy control wards - 0.7 a game is nothing.",
    "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
-  "k": 5.5,
-  "d": 3.5,
-  "a": 8,
-  "kda": 3.857142857142857,
-  "csm": 8.784801834261382,
-  "kp": 70.5,
-  "lpNet": -3,
+  "k": 6.666666666666667,
+  "d": 3.6666666666666665,
+  "a": 9,
+  "kda": 4.272727272727273,
+  "csm": 8.420636489424789,
+  "kp": 66.66666666666667,
+  "lpNet": 26,
   "ints": 0,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }
