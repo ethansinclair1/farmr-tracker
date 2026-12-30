@@ -1,22 +1,22 @@
 {
- "sig": "bcfbe079a3",
+ "sig": "88ee36389f",
  "report": {
-  "roast": "1W 0L, +29 LP. Barely acceptable for a Master player. Still more deaths than a horror movie.",
+  "roast": "0W 1L, -32 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
-   "Buy control wards - 1.0 a game is nothing.",
-   "Track objective timers and set up vision a minute early.",
-   "Play with the team, not for the highlight reel."
+   "Low kill participation (29%). Stop farming while your team fights.",
+   "Stop dying - 6.0 deaths a game. Ward before face-checking.",
+   "Buy control wards - 0.0 a game is nothing."
   ],
   "ai": false,
-  "wins": 1,
-  "losses": 0,
-  "k": 5,
-  "d": 1,
-  "a": 12,
-  "kda": 17,
-  "csm": 7.933600457927876,
-  "kp": 55,
-  "lpNet": 29,
+  "wins": 0,
+  "losses": 1,
+  "k": 2,
+  "d": 6,
+  "a": 2,
+  "kda": 0.6666666666666666,
+  "csm": 7.1171818835370235,
+  "kp": 29,
+  "lpNet": -32,
   "ints": 0,
   "games": 1
  },
