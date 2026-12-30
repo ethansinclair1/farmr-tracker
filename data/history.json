@@ -43667,6 +43667,297 @@
    "roast": "Win on Twisted Fate (8/3/5). Got carried and the 7.5 CS/min proves it.",
    "shot": "g_bb5e5dc2cb.jpg",
    "firstSeen": 1798655396119
+  },
+  "Ranked Solo/Duo|12/30/2026, 2:38 PM|Hecarim|24m 42s": {
+   "id": "Ranked Solo/Duo|12/30/2026, 2:38 PM|Hecarim|24m 42s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/30/2026, 2:38 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 17,
+   "duration": "24m 42s",
+   "minutes": 24.7,
+   "k": 19,
+   "d": 0,
+   "a": 10,
+   "kda": "",
+   "kp": 85,
+   "cs": 225,
+   "csm": 9.1,
+   "laning": null,
+   "avgTier": "Master 1,089",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2517.png"
+    },
+    {
+     "n": "Hubris",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6697.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Hexdrinker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3155.png"
+    },
+    {
+     "n": "Gluttonous Greaves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3008.png"
+    },
+    {
+     "n": "Glowing Mote",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2022.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "jesspresso",
+     "h": "/lol/summoners/na/jesspresso-omnom",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malphite.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "Owl",
+     "h": "/lol/summoners/na/Owl-JGDIF",
+     "c": "Taliyah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Taliyah.png"
+    },
+    {
+     "n": "froggie",
+     "h": "/lol/summoners/na/froggie-3333",
+     "c": "Mel",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Mel.png"
+    },
+    {
+     "n": "The Blue Owl",
+     "h": "/lol/summoners/na/The%20Blue%20Owl-NA1",
+     "c": "Nunu & Willump",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nunu.png"
+    },
+    {
+     "n": "Natsuki Subaru",
+     "h": "/lol/summoners/na/Natsuki%20Subaru-yyy",
+     "c": "Dr. Mundo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/DrMundo.png"
+    },
+    {
+     "n": "Blazed4Days",
+     "h": "/lol/summoners/na/Blazed4Days-NA1",
+     "c": "Briar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Briar.png"
+    },
+    {
+     "n": "Krozoid",
+     "h": "/lol/summoners/na/Krozoid-swag",
+     "c": "Viktor",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Viktor.png"
+    },
+    {
+     "n": "Rosicrucian",
+     "h": "/lol/summoners/na/Rosicrucian-INRI",
+     "c": "Sivir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sivir.png"
+    },
+    {
+     "n": "Choco",
+     "h": "/lol/summoners/na/Choco-001",
+     "c": "Seraphine",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Seraphine.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798659480000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "jesspresso",
+        "h": "/lol/summoners/na/jesspresso-omnom",
+        "t": "Master 617",
+        "op": 6.6,
+        "opr": "4th",
+        "dmg": 21861,
+        "taken": 20052,
+        "cw": 2,
+        "wards": "10 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,263",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 44509,
+        "taken": 27390,
+        "cw": 0,
+        "wards": "1 / 3"
+       },
+       {
+        "n": "Owl",
+        "h": "/lol/summoners/na/Owl-JGDIF",
+        "t": "Master 973",
+        "op": 8.8,
+        "opr": "2nd",
+        "dmg": 23695,
+        "taken": 13509,
+        "cw": 0,
+        "wards": "8 / 2"
+       },
+       {
+        "n": "froggie",
+        "h": "/lol/summoners/na/froggie-3333",
+        "t": "Master 863",
+        "op": 7.7,
+        "opr": "3rd",
+        "dmg": 18028,
+        "taken": 15172,
+        "cw": 0,
+        "wards": "7 / 2"
+       },
+       {
+        "n": "The Blue Owl",
+        "h": "/lol/summoners/na/The%20Blue%20Owl-NA1",
+        "t": "Master 995",
+        "op": 5.8,
+        "opr": "5th",
+        "dmg": 11372,
+        "taken": 15923,
+        "cw": 6,
+        "wards": "27 / 5"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Natsuki Subaru",
+        "h": "/lol/summoners/na/Natsuki%20Subaru-yyy",
+        "t": "Grandmaster 1,480",
+        "op": 4.2,
+        "opr": "ACE",
+        "dmg": 21847,
+        "taken": 51373,
+        "cw": 0,
+        "wards": "6 / 1"
+       },
+       {
+        "n": "Blazed4Days",
+        "h": "/lol/summoners/na/Blazed4Days-NA1",
+        "t": "Master 993",
+        "op": 3.7,
+        "opr": "7th",
+        "dmg": 16969,
+        "taken": 35830,
+        "cw": 2,
+        "wards": "2 / 4"
+       },
+       {
+        "n": "Krozoid",
+        "h": "/lol/summoners/na/Krozoid-swag",
+        "t": "Master 1,311",
+        "op": 2.4,
+        "opr": "9th",
+        "dmg": 14561,
+        "taken": 14571,
+        "cw": 0,
+        "wards": "6 / 1"
+       },
+       {
+        "n": "Rosicrucian",
+        "h": "/lol/summoners/na/Rosicrucian-INRI",
+        "t": "Master 1,197",
+        "op": 2.4,
+        "opr": "8th",
+        "dmg": 8794,
+        "taken": 17056,
+        "cw": 0,
+        "wards": "7 / 0"
+       },
+       {
+        "n": "Choco",
+        "h": "/lol/summoners/na/Choco-001",
+        "t": "Master 1,199",
+        "op": 2.2,
+        "opr": "10th",
+        "dmg": 7505,
+        "taken": 17773,
+        "cw": 10,
+        "wards": "40 / 4"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 4,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 6,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 2,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798659745543,
+   "shot": "g_7e16a18dd1.jpg",
+   "lpCalc": true,
+   "roast": "19/0/10 deathless on Hecarim. Annoyingly clean. Screenshot it, it won't happen again."
   }
  },
  "tz": "America/Toronto"

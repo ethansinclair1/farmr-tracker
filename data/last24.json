@@ -1,24 +1,24 @@
 {
- "sig": "d45233f8ad",
+ "sig": "01af89b463",
  "report": {
-  "roast": "1W 1L, -3 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "2W 1L, +26 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Low kill participation (32%). Stop farming while your team fights.",
+   "Low kill participation (50%). Stop farming while your team fights.",
    "Buy control wards - 0.0 a game is nothing.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
-  "k": 5,
-  "d": 4.5,
-  "a": 3.5,
-  "kda": 1.8888888888888888,
-  "csm": 7.335211267605633,
-  "kp": 32,
-  "lpNet": -3,
+  "k": 9.666666666666666,
+  "d": 3,
+  "a": 5.666666666666667,
+  "kda": 5.111111111111111,
+  "csm": 7.857710651828298,
+  "kp": 49.666666666666664,
+  "lpNet": 26,
   "ints": 0,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }
