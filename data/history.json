@@ -31985,7 +31985,7 @@
     },
     {
      "n": "lop7809",
-     "h": "/lol/summoners/na/lop7809-yannn",
+     "h": "/lol/summoners/na/lop7809-UTM",
      "c": "Xayah",
      "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Xayah.png"
     },
@@ -43374,10 +43374,300 @@
      }
     ]
    },
-   "firstSeen": 1798652480795,
+   "roast": "29% kill participation. Was Dr. Mundo in this game or just watching it?",
    "shot": "g_a7f38312dc.jpg",
+   "firstSeen": 1798652480795
+  },
+  "Ranked Solo/Duo|12/30/2026, 1:27 PM|Twisted Fate|35m 59s": {
+   "id": "Ranked Solo/Duo|12/30/2026, 1:27 PM|Twisted Fate|35m 59s",
+   "queue": "Ranked Solo/Duo",
+   "date": "12/30/2026, 1:27 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Twisted Fate",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TwistedFate.png"
+   },
+   "level": 18,
+   "duration": "35m 59s",
+   "minutes": 35.983333333333334,
+   "k": 8,
+   "d": 3,
+   "a": 5,
+   "kda": "4.33",
+   "kp": 35,
+   "cs": 269,
+   "csm": 7.5,
+   "laning": null,
+   "avgTier": "Master 1,420",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Rapid Firecannon",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3094.png"
+    },
+    {
+     "n": "Kraken Slayer",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6672.png"
+    },
+    {
+     "n": "Yun Tal Wildarrows",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3032.png"
+    },
+    {
+     "n": "Guinsoo's Rageblade",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3124.png"
+    },
+    {
+     "n": "Terminus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3302.png"
+    },
+    {
+     "n": "Steel Sigil",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2019.png"
+    },
+    {
+     "n": "Farsight Alteration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3363.png"
+    },
+    {
+     "n": "Berserker's Greaves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3006.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Exhaust",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerExhaust.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Lethal Tempo",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8008.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Tundle",
+     "h": "/lol/summoners/na/Tundle-NA1",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kennen.png"
+    },
+    {
+     "n": "10969taka",
+     "h": "/lol/summoners/na/10969taka-NA1",
+     "c": "Ekko",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png"
+    },
+    {
+     "n": "Choco",
+     "h": "/lol/summoners/na/Choco-001",
+     "c": "Annie",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Annie.png"
+    },
+    {
+     "n": "Mercurial",
+     "h": "/lol/summoners/na/Mercurial-NA1",
+     "c": "Sivir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sivir.png"
+    },
+    {
+     "n": "Zazyrx",
+     "h": "/lol/summoners/na/Zazyrx-NA1",
+     "c": "Senna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Senna.png"
+    },
+    {
+     "n": "Green April",
+     "h": "/lol/summoners/na/Green%20April-13S",
+     "c": "Cho'Gath",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Chogath.png"
+    },
+    {
+     "n": "Ceddanne Rafaela",
+     "h": "/lol/summoners/na/Ceddanne%20Rafaela-NA3",
+     "c": "Taliyah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Taliyah.png"
+    },
+    {
+     "n": "John Claw",
+     "h": "/lol/summoners/na/John%20Claw-Cincy",
+     "c": "Corki",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Corki.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Twisted Fate",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/TwistedFate.png"
+    },
+    {
+     "n": "MoneyLash",
+     "h": "/lol/summoners/na/MoneyLash-King",
+     "c": "Alistar",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Alistar.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1798655220000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "Green April",
+        "h": "/lol/summoners/na/Green%20April-13S",
+        "t": "Grandmaster 1,556",
+        "op": 5.3,
+        "opr": "5th",
+        "dmg": 24786,
+        "taken": 49573,
+        "cw": 1,
+        "wards": "11 / 2"
+       },
+       {
+        "n": "Ceddanne Rafaela",
+        "h": "/lol/summoners/na/Ceddanne%20Rafaela-NA3",
+        "t": "Master 1,002",
+        "op": 7.3,
+        "opr": "2nd",
+        "dmg": 30748,
+        "taken": 24617,
+        "cw": 0,
+        "wards": "2 / 7"
+       },
+       {
+        "n": "John Claw",
+        "h": "/lol/summoners/na/John%20Claw-Cincy",
+        "t": "Grandmaster 1,863",
+        "op": 7,
+        "opr": "3rd",
+        "dmg": 32147,
+        "taken": 27278,
+        "cw": 0,
+        "wards": "11 / 10"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,234",
+        "op": 5.8,
+        "opr": "4th",
+        "dmg": 17573,
+        "taken": 23654,
+        "cw": 0,
+        "wards": "13 / 5"
+       },
+       {
+        "n": "MoneyLash",
+        "h": "/lol/summoners/na/MoneyLash-King",
+        "t": "Grandmaster 1,662",
+        "op": 7.3,
+        "opr": "MVP",
+        "dmg": 15078,
+        "taken": 32240,
+        "cw": 17,
+        "wards": "66 / 18"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Tundle",
+        "h": "/lol/summoners/na/Tundle-NA1",
+        "t": "Grandmaster 1,620",
+        "op": 4.4,
+        "opr": "7th",
+        "dmg": 25956,
+        "taken": 21712,
+        "cw": 2,
+        "wards": "7 / 3"
+       },
+       {
+        "n": "10969taka",
+        "h": "/lol/summoners/na/10969taka-NA1",
+        "t": "Master 1,099",
+        "op": 3.3,
+        "opr": "8th",
+        "dmg": 17456,
+        "taken": 46914,
+        "cw": 1,
+        "wards": "2 / 13"
+       },
+       {
+        "n": "Choco",
+        "h": "/lol/summoners/na/Choco-001",
+        "t": "Master 1,263",
+        "op": 2.8,
+        "opr": "10th",
+        "dmg": 23306,
+        "taken": 32031,
+        "cw": 5,
+        "wards": "10 / 4"
+       },
+       {
+        "n": "Mercurial",
+        "h": "/lol/summoners/na/Mercurial-NA1",
+        "t": "Grandmaster 1,448",
+        "op": 3.2,
+        "opr": "9th",
+        "dmg": 26472,
+        "taken": 25612,
+        "cw": 2,
+        "wards": "15 / 3"
+       },
+       {
+        "n": "Zazyrx",
+        "h": "/lol/summoners/na/Zazyrx-NA1",
+        "t": "Master 1,455",
+        "op": 4.7,
+        "opr": "ACE",
+        "dmg": 27967,
+        "taken": 25827,
+        "cw": 10,
+        "wards": "58 / 19"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 2,
+      "Dragon": 3,
+      "Rift Herald": 0,
+      "Void Grub": 1,
+      "Tower": 11,
+      "Inhibitor": 2
+     },
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 2,
+      "Tower": 3,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798655396119,
+   "shot": "g_bb5e5dc2cb.jpg",
    "lpCalc": true,
-   "roast": "29% kill participation. Was Dr. Mundo in this game or just watching it?"
+   "roast": "Win on Twisted Fate (8/3/5). Got carried and the 7.5 CS/min proves it."
   }
  },
  "tz": "America/Toronto"

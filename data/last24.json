@@ -1,24 +1,24 @@
 {
- "sig": "88ee36389f",
+ "sig": "d45233f8ad",
  "report": {
-  "roast": "0W 1L, -32 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "1W 1L, -3 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
-   "Low kill participation (29%). Stop farming while your team fights.",
-   "Stop dying - 6.0 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.0 a game is nothing."
+   "Low kill participation (32%). Stop farming while your team fights.",
+   "Buy control wards - 0.0 a game is nothing.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 0,
+  "wins": 1,
   "losses": 1,
-  "k": 2,
-  "d": 6,
-  "a": 2,
-  "kda": 0.6666666666666666,
-  "csm": 7.1171818835370235,
-  "kp": 29,
-  "lpNet": -32,
+  "k": 5,
+  "d": 4.5,
+  "a": 3.5,
+  "kda": 1.8888888888888888,
+  "csm": 7.335211267605633,
+  "kp": 32,
+  "lpNet": -3,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
