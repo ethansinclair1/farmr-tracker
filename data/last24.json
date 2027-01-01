@@ -1,24 +1,24 @@
 {
- "sig": "bc316eceb6",
+ "sig": "921d718fc9",
  "report": {
-  "roast": "0W 1L, -32 LP. Bleeding LP like it's a hobby.",
+  "roast": "0W 2L, -32 LP. The enemy team should be paying him.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (1.0 vs 1.0 drakes a game). Be there before they spawn.",
+   "Take objectives: losing dragons/grubs (1.7 vs 1.0 drakes a game). Be there before they spawn.",
    "Stop dying - 5.0 deaths a game. Ward before face-checking.",
-   "Buy control wards - 0.5 a game is nothing."
+   "Buy control wards - 0.7 a game is nothing."
   ],
   "ai": false,
   "wins": 0,
-  "losses": 1,
-  "k": 5,
+  "losses": 2,
+  "k": 6.5,
   "d": 5,
-  "a": 4,
-  "kda": 1.8,
-  "csm": 6.486486486486487,
-  "kp": 60,
+  "a": 6.5,
+  "kda": 2.6,
+  "csm": 6.619627966645285,
+  "kp": 59.5,
   "lpNet": -32,
   "ints": 0,
-  "games": 2
+  "games": 3
  },
  "v": 3
 }
