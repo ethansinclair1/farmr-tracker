@@ -1,24 +1,24 @@
 {
- "sig": "c839d66552",
+ "sig": "2515af2ae1",
  "report": {
-  "roast": "1W 2L, -64 LP. Bleeding LP like it's a hobby.",
+  "roast": "2W 2L, -6 LP. Mid at best, and that's being generous. Uninstall energy.",
   "fixes": [
-   "Take objectives: losing dragons/grubs (1.8 vs 1.0 drakes a game). Be there before they spawn.",
-   "Buy control wards - 0.5 a game is nothing.",
-   "Farm more: 6.8 CS/min. Clear camps between fights."
+   "Buy control wards - 0.4 a game is nothing.",
+   "Track objective timers and set up vision a minute early.",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 1,
+  "wins": 2,
   "losses": 2,
-  "k": 7.333333333333333,
-  "d": 4.666666666666667,
-  "a": 7.666666666666667,
-  "kda": 3.214285714285714,
-  "csm": 6.820760664005044,
-  "kp": 56.666666666666664,
-  "lpNet": -64,
+  "k": 6.5,
+  "d": 3.75,
+  "a": 8,
+  "kda": 3.8666666666666667,
+  "csm": 7.305838243170863,
+  "kp": 57.25,
+  "lpNet": -6,
   "ints": 0,
-  "games": 4
+  "games": 5
  },
  "v": 3
 }

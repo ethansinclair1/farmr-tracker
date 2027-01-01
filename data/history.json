@@ -43522,7 +43522,7 @@
    "csm": 7.2,
    "laning": null,
    "avgTier": "Master 1,213",
-   "lp": null,
+   "lp": 29,
    "items": [
     {
      "n": "Black Cleaver",
@@ -43781,9 +43781,284 @@
      }
     ]
    },
-   "firstSeen": 1798844611448,
+   "roast": "Win on Pantheon (9/4/10). Got carried and the 7.2 CS/min proves it.",
    "shot": "g_f9541a0b9d.jpg",
-   "roast": "Win on Pantheon (9/4/10). Got carried and the 7.2 CS/min proves it."
+   "firstSeen": 1798844611448
+  },
+  "Ranked Solo/Duo|1/1/2027, 6:23 PM|Hecarim|14m 02s": {
+   "id": "Ranked Solo/Duo|1/1/2027, 6:23 PM|Hecarim|14m 02s",
+   "queue": "Ranked Solo/Duo",
+   "date": "1/1/2027, 6:23 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 11,
+   "duration": "14m 02s",
+   "minutes": 14.033333333333333,
+   "k": 4,
+   "d": 1,
+   "a": 9,
+   "kda": "13.00",
+   "kp": 59,
+   "cs": 141,
+   "csm": 10,
+   "laning": null,
+   "avgTier": "Grandmaster 1,510",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Legacy",
+     "h": "/lol/summoners/na/Legacy-ROB",
+     "c": "Vayne",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Vayne.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "Light 7me 7up",
+     "h": "/lol/summoners/na/Light%207me%207up-Korea",
+     "c": "Kassadin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kassadin.png"
+    },
+    {
+     "n": "sauce",
+     "h": "/lol/summoners/na/sauce-fazoo",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "SHOP MRBEAST",
+     "h": "/lol/summoners/na/SHOP%20MRBEAST-69420",
+     "c": "Karma",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Karma.png"
+    },
+    {
+     "n": "тı вoner",
+     "h": "/lol/summoners/na/%D1%82%C4%B1%20%D0%B2oner-ZOFPK",
+     "c": "Xin Zhao",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/XinZhao.png"
+    },
+    {
+     "n": "Rififi",
+     "h": "/lol/summoners/na/Rififi-1312",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "nooneknows14",
+     "h": "/lol/summoners/na/nooneknows14-23432",
+     "c": "Tristana",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Tristana.png"
+    },
+    {
+     "n": "GREYH0UND",
+     "h": "/lol/summoners/na/GREYH0UND-NA1",
+     "c": "Kalista",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kalista.png"
+    },
+    {
+     "n": "helo kity",
+     "h": "/lol/summoners/na/helo%20kity-meow",
+     "c": "Sona",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sona.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798845780000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Legacy",
+        "h": "/lol/summoners/na/Legacy-ROB",
+        "t": "Master 1,198",
+        "op": 5.2,
+        "opr": "5th",
+        "dmg": 7634,
+        "taken": 7139,
+        "cw": 3,
+        "wards": "8 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,257",
+        "op": 10,
+        "opr": "MVP",
+        "dmg": 9050,
+        "taken": 11004,
+        "cw": 0,
+        "wards": "3 / 0"
+       },
+       {
+        "n": "Light 7me 7up",
+        "h": "/lol/summoners/na/Light%207me%207up-Korea",
+        "t": "Grandmaster 1,727",
+        "op": 8.8,
+        "opr": "3rd",
+        "dmg": 10601,
+        "taken": 10822,
+        "cw": 0,
+        "wards": "3 / 0"
+       },
+       {
+        "n": "sauce",
+        "h": "/lol/summoners/na/sauce-fazoo",
+        "t": "Grandmaster 1,580",
+        "op": 9.6,
+        "opr": "2nd",
+        "dmg": 9920,
+        "taken": 6947,
+        "cw": 0,
+        "wards": "4 / 1"
+       },
+       {
+        "n": "SHOP MRBEAST",
+        "h": "/lol/summoners/na/SHOP%20MRBEAST-69420",
+        "t": "Grandmaster 1,913",
+        "op": 6.9,
+        "opr": "4th",
+        "dmg": 4256,
+        "taken": 8238,
+        "cw": 8,
+        "wards": "12 / 4"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "тı вoner",
+        "h": "/lol/summoners/na/%D1%82%C4%B1%20%D0%B2oner-ZOFPK",
+        "t": "Grandmaster 1,586",
+        "op": 2.8,
+        "opr": "9th",
+        "dmg": 4461,
+        "taken": 12344,
+        "cw": 0,
+        "wards": "5 / 3"
+       },
+       {
+        "n": "Rififi",
+        "h": "/lol/summoners/na/Rififi-1312",
+        "t": "Master 1,175",
+        "op": 2.4,
+        "opr": "10th",
+        "dmg": 4206,
+        "taken": 10848,
+        "cw": 0,
+        "wards": "2 / 1"
+       },
+       {
+        "n": "nooneknows14",
+        "h": "/lol/summoners/na/nooneknows14-23432",
+        "t": "Grandmaster 1,942",
+        "op": 4.8,
+        "opr": "ACE",
+        "dmg": 9573,
+        "taken": 9606,
+        "cw": 0,
+        "wards": "5 / 0"
+       },
+       {
+        "n": "GREYH0UND",
+        "h": "/lol/summoners/na/GREYH0UND-NA1",
+        "t": "Master 961",
+        "op": 3.5,
+        "opr": "8th",
+        "dmg": 7392,
+        "taken": 8187,
+        "cw": 0,
+        "wards": "4 / 0"
+       },
+       {
+        "n": "helo kity",
+        "h": "/lol/summoners/na/helo%20kity-meow",
+        "t": "Grandmaster 1,761",
+        "op": 3.7,
+        "opr": "7th",
+        "dmg": 2251,
+        "taken": 8156,
+        "cw": 0,
+        "wards": "12 / 2"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 1,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 0,
+      "Dragon": 0,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 0,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798846094777,
+   "shot": "g_ed37d372a4.jpg",
+   "lpCalc": true,
+   "roast": "Win on Hecarim (4/1/9). Got carried and the 10 CS/min proves it."
   }
  },
  "tz": "America/Toronto"
