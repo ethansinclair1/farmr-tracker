@@ -1,24 +1,24 @@
 {
- "sig": "01af89b463",
+ "sig": "cb6ab467cb",
  "report": {
-  "roast": "2W 1L, +26 LP. Even a broken clock wins sometimes - don't get used to it.",
+  "roast": "0W 0L, +0 LP. Hours of queueing to go absolutely nowhere. Painful to watch.",
   "fixes": [
-   "Low kill participation (50%). Stop farming while your team fights.",
+   "Low kill participation (0%). Stop farming while your team fights.",
    "Buy control wards - 0.0 a game is nothing.",
-   "Play with the team, not for the highlight reel."
+   "Farm more: 0.0 CS/min. Clear camps between fights."
   ],
   "ai": false,
-  "wins": 2,
-  "losses": 1,
-  "k": 9.666666666666666,
-  "d": 3,
-  "a": 5.666666666666667,
-  "kda": 5.111111111111111,
-  "csm": 7.857710651828298,
-  "kp": 49.666666666666664,
-  "lpNet": 26,
+  "wins": 0,
+  "losses": 0,
+  "k": 0,
+  "d": 0,
+  "a": 0,
+  "kda": 0,
+  "csm": 0,
+  "kp": 0,
+  "lpNet": 0,
   "ints": 0,
-  "games": 3
+  "games": 1
  },
  "v": 3
 }

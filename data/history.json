@@ -43090,6 +43090,259 @@
    "roast": "19/0/10 deathless on Hecarim. Annoyingly clean. Screenshot it, it won't happen again.",
    "shot": "g_7e16a18dd1.jpg",
    "firstSeen": 1798659745543
+  },
+  "Ranked Solo/Duo|1/1/2027, 2:39 PM|Hecarim|1m 06s": {
+   "id": "Ranked Solo/Duo|1/1/2027, 2:39 PM|Hecarim|1m 06s",
+   "queue": "Ranked Solo/Duo",
+   "date": "1/1/2027, 2:39 PM",
+   "result": "Remake",
+   "win": false,
+   "remake": true,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 1,
+   "duration": "1m 06s",
+   "minutes": 1.1,
+   "k": 0,
+   "d": 0,
+   "a": 0,
+   "kda": "0.00",
+   "kp": 0,
+   "cs": 0,
+   "csm": 0,
+   "laning": null,
+   "avgTier": "Grandmaster 1,722",
+   "lp": null,
+   "items": [
+    {
+     "n": "Gustwalker Hatchling",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1102.png"
+    },
+    {
+     "n": "Stealth Ward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3340.png"
+    },
+    {
+     "n": "Jungle Quest",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1204.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Barry",
+     "h": "/lol/summoners/na/Barry-GAP",
+     "c": "Sett",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sett.png"
+    },
+    {
+     "n": "Jouzef",
+     "h": "/lol/summoners/na/Jouzef-NA1",
+     "c": "Graves",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Graves.png"
+    },
+    {
+     "n": "Yordleswaggins",
+     "h": "/lol/summoners/na/Yordleswaggins-NA1",
+     "c": "Volibear",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Volibear.png"
+    },
+    {
+     "n": "claymore",
+     "h": "/lol/summoners/na/claymore-%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%BC",
+     "c": "Karthus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Karthus.png"
+    },
+    {
+     "n": "UBER EATS GOD",
+     "h": "/lol/summoners/na/UBER%20EATS%20GOD-NOTIP",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "GassyNA",
+     "h": "/lol/summoners/na/GassyNA-TROLL",
+     "c": "Singed",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Singed.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "Hypha",
+     "h": "/lol/summoners/na/Hypha-muse",
+     "c": "Zilean",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Zilean.png"
+    },
+    {
+     "n": "DavesHotChicken",
+     "h": "/lol/summoners/na/DavesHotChicken-Daves",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yone.png"
+    },
+    {
+     "n": "ToLoToLo",
+     "h": "/lol/summoners/na/ToLoToLo-tolo",
+     "c": "Senna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Senna.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1798832340000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "GassyNA",
+        "h": "/lol/summoners/na/GassyNA-TROLL",
+        "t": "Challenger 2,231",
+        "op": 0,
+        "opr": "",
+        "dmg": 715,
+        "taken": 913,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,292",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 112,
+        "cw": 0,
+        "wards": "1 / 0"
+       },
+       {
+        "n": "Hypha",
+        "h": "/lol/summoners/na/Hypha-muse",
+        "t": "Challenger 2,143",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 0,
+        "cw": 0,
+        "wards": "1 / 0"
+       },
+       {
+        "n": "DavesHotChicken",
+        "h": "/lol/summoners/na/DavesHotChicken-Daves",
+        "t": "Grandmaster 1,926",
+        "op": 0,
+        "opr": "",
+        "dmg": 347,
+        "taken": 268,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "ToLoToLo",
+        "h": "/lol/summoners/na/ToLoToLo-tolo",
+        "t": "Master 1,371",
+        "op": 0,
+        "opr": "",
+        "dmg": 324,
+        "taken": 790,
+        "cw": 0,
+        "wards": "1 / 0"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Barry",
+        "h": "/lol/summoners/na/Barry-GAP",
+        "t": "Grandmaster 1,771",
+        "op": 0,
+        "opr": "",
+        "dmg": 857,
+        "taken": 715,
+        "cw": 0,
+        "wards": "1 / 0"
+       },
+       {
+        "n": "Jouzef",
+        "h": "/lol/summoners/na/Jouzef-NA1",
+        "t": "Master 1,211",
+        "op": 0,
+        "opr": "",
+        "dmg": 0,
+        "taken": 0,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "Yordleswaggins",
+        "h": "/lol/summoners/na/Yordleswaggins-NA1",
+        "t": "Grandmaster 1,452",
+        "op": 0,
+        "opr": "",
+        "dmg": 55,
+        "taken": 0,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "claymore",
+        "h": "/lol/summoners/na/claymore-%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%BC%E3%83%BC",
+        "t": "Challenger 2,469",
+        "op": 0,
+        "opr": "",
+        "dmg": 571,
+        "taken": 745,
+        "cw": 0,
+        "wards": "0 / 0"
+       },
+       {
+        "n": "UBER EATS GOD",
+        "h": "/lol/summoners/na/UBER%20EATS%20GOD-NOTIP",
+        "t": "Master 1,355",
+        "op": 0,
+        "opr": "",
+        "dmg": 487,
+        "taken": 720,
+        "cw": 0,
+        "wards": "0 / 0"
+       }
+      ]
+     }
+    ],
+    "obj": []
+   },
+   "firstSeen": 1798832695367,
+   "shot": "g_5059694615.jpg",
+   "roast": "Remake. Even the game gave up on this one."
   }
  },
  "tz": "America/Toronto"
