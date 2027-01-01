@@ -43657,7 +43657,7 @@
    "csm": 6.7,
    "laning": null,
    "avgTier": "Master 797",
-   "lp": null,
+   "lp": -32,
    "items": [
     {
      "n": "Riftmaker",
@@ -43920,9 +43920,9 @@
      }
     ]
    },
-   "firstSeen": 1798836806486,
+   "roast": "A 8/5/9 loss on Sylas. Useless. The LP doesn't care about effort and neither do we.",
    "shot": "g_8acd68d209.jpg",
-   "roast": "A 8/5/9 loss on Sylas. Useless. The LP doesn't care about effort and neither do we."
+   "firstSeen": 1798836806486
   }
  },
  "tz": "America/Toronto"
