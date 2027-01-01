@@ -43340,9 +43340,300 @@
     ],
     "obj": []
    },
-   "firstSeen": 1798832695367,
+   "roast": "Remake. Even the game gave up on this one.",
    "shot": "g_5059694615.jpg",
-   "roast": "Remake. Even the game gave up on this one."
+   "firstSeen": 1798832695367
+  },
+  "Ranked Solo/Duo|1/1/2027, 3:13 PM|Sylas|23m 26s": {
+   "id": "Ranked Solo/Duo|1/1/2027, 3:13 PM|Sylas|23m 26s",
+   "queue": "Ranked Solo/Duo",
+   "date": "1/1/2027, 3:13 PM",
+   "result": "Defeat",
+   "win": false,
+   "remake": false,
+   "champ": {
+    "n": "Sylas",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+   },
+   "level": 13,
+   "duration": "23m 26s",
+   "minutes": 23.433333333333334,
+   "k": 5,
+   "d": 5,
+   "a": 4,
+   "kda": "1.80",
+   "kp": 60,
+   "cs": 152,
+   "csm": 6.5,
+   "laning": null,
+   "avgTier": "Master 1,000",
+   "lp": -32,
+   "items": [
+    {
+     "n": "Riftmaker",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/4633.png"
+    },
+    {
+     "n": "Hextech Rocketbelt",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3152.png"
+    },
+    {
+     "n": "Haunting Guise",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3147.png"
+    },
+    {
+     "n": "Dark Seal",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1082.png"
+    },
+    {
+     "n": "Fiendish Codex",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3108.png"
+    },
+    {
+     "n": "Ionian Boots of Lucidity",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3158.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Flash",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerFlash.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Conqueror",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8010.png"
+    },
+    {
+     "n": "Inspiration",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8300.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "hahahaigh",
+     "h": "/lol/summoners/na/hahahaigh-NA1",
+     "c": "Kennen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kennen.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Sylas",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sylas.png"
+    },
+    {
+     "n": "Paehyzhe",
+     "h": "/lol/summoners/na/Paehyzhe-NA1",
+     "c": "Riven",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Riven.png"
+    },
+    {
+     "n": "yuukue",
+     "h": "/lol/summoners/na/yuukue-yuuki",
+     "c": "Jhin",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Jhin.png"
+    },
+    {
+     "n": "CappuBean",
+     "h": "/lol/summoners/na/CappuBean-mewdy",
+     "c": "Poppy",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Poppy.png"
+    },
+    {
+     "n": "没办法剑姬",
+     "h": "/lol/summoners/na/%E6%B2%A1%E5%8A%9E%E6%B3%95%E5%89%91%E5%A7%AC-%E6%9C%89%E5%8A%9E%E6%B3%95%E5%90%97",
+     "c": "Irelia",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Irelia.png"
+    },
+    {
+     "n": "Tenura",
+     "h": "/lol/summoners/na/Tenura-93751",
+     "c": "Kindred",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Kindred.png"
+    },
+    {
+     "n": "katawolff1",
+     "h": "/lol/summoners/na/katawolff1-99999",
+     "c": "Katarina",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Katarina.png"
+    },
+    {
+     "n": "SkyBori",
+     "h": "/lol/summoners/na/SkyBori-Bori",
+     "c": "Viktor",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Viktor.png"
+    },
+    {
+     "n": "TTV AspenHugs",
+     "h": "/lol/summoners/na/TTV%20AspenHugs-mott",
+     "c": "Bard",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Bard.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798834380000,
+   "detail": {
+    "teams": [
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "hahahaigh",
+        "h": "/lol/summoners/na/hahahaigh-NA1",
+        "t": "Master 648",
+        "op": 1.8,
+        "opr": "10th",
+        "dmg": 12278,
+        "taken": 18827,
+        "cw": 0,
+        "wards": "8 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,292",
+        "op": 4.3,
+        "opr": "7th",
+        "dmg": 11042,
+        "taken": 23097,
+        "cw": 1,
+        "wards": "2 / 2"
+       },
+       {
+        "n": "Paehyzhe",
+        "h": "/lol/summoners/na/Paehyzhe-NA1",
+        "t": "Master 1,148",
+        "op": 2.2,
+        "opr": "9th",
+        "dmg": 7239,
+        "taken": 14662,
+        "cw": 0,
+        "wards": "6 / 1"
+       },
+       {
+        "n": "yuukue",
+        "h": "/lol/summoners/na/yuukue-yuuki",
+        "t": "Master 1,240",
+        "op": 2.9,
+        "opr": "8th",
+        "dmg": 10562,
+        "taken": 13323,
+        "cw": 0,
+        "wards": "8 / 2"
+       },
+       {
+        "n": "CappuBean",
+        "h": "/lol/summoners/na/CappuBean-mewdy",
+        "t": "Master 987",
+        "op": 4.3,
+        "opr": "ACE",
+        "dmg": 9900,
+        "taken": 16491,
+        "cw": 2,
+        "wards": "31 / 2"
+       }
+      ]
+     },
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "没办法剑姬",
+        "h": "/lol/summoners/na/%E6%B2%A1%E5%8A%9E%E6%B3%95%E5%89%91%E5%A7%AC-%E6%9C%89%E5%8A%9E%E6%B3%95%E5%90%97",
+        "t": "Master 672",
+        "op": 5.9,
+        "opr": "4th",
+        "dmg": 11990,
+        "taken": 19513,
+        "cw": 0,
+        "wards": "7 / 1"
+       },
+       {
+        "n": "Tenura",
+        "h": "/lol/summoners/na/Tenura-93751",
+        "t": "Master 1,233",
+        "op": 6.3,
+        "opr": "3rd",
+        "dmg": 11290,
+        "taken": 18718,
+        "cw": 1,
+        "wards": "10 / 3"
+       },
+       {
+        "n": "katawolff1",
+        "h": "/lol/summoners/na/katawolff1-99999",
+        "t": "Master 1,187",
+        "op": 8.7,
+        "opr": "MVP",
+        "dmg": 22232,
+        "taken": 21966,
+        "cw": 1,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "SkyBori",
+        "h": "/lol/summoners/na/SkyBori-Bori",
+        "t": "Master 275",
+        "op": 5.7,
+        "opr": "5th",
+        "dmg": 17314,
+        "taken": 9512,
+        "cw": 0,
+        "wards": "9 / 0"
+       },
+       {
+        "n": "TTV AspenHugs",
+        "h": "/lol/summoners/na/TTV%20AspenHugs-mott",
+        "t": "Master 1,321",
+        "op": 7,
+        "opr": "2nd",
+        "dmg": 4966,
+        "taken": 13975,
+        "cw": 3,
+        "wards": "15 / 7"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 0,
+      "Tower": 1,
+      "Inhibitor": 0
+     },
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 3,
+      "Tower": 7,
+      "Inhibitor": 1
+     }
+    ]
+   },
+   "firstSeen": 1798834613479,
+   "shot": "g_73e284817e.jpg",
+   "lpCalc": true,
+   "roast": "Lost on Sylas (5/5/4). He'll blame the team. The op.gg says otherwise."
   }
  },
  "tz": "America/Toronto"

@@ -1,24 +1,24 @@
 {
- "sig": "cb6ab467cb",
+ "sig": "bc316eceb6",
  "report": {
-  "roast": "0W 0L, +0 LP. Hours of queueing to go absolutely nowhere. Painful to watch.",
+  "roast": "0W 1L, -32 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Low kill participation (0%). Stop farming while your team fights.",
-   "Buy control wards - 0.0 a game is nothing.",
-   "Farm more: 0.0 CS/min. Clear camps between fights."
+   "Take objectives: losing dragons/grubs (1.0 vs 1.0 drakes a game). Be there before they spawn.",
+   "Stop dying - 5.0 deaths a game. Ward before face-checking.",
+   "Buy control wards - 0.5 a game is nothing."
   ],
   "ai": false,
   "wins": 0,
-  "losses": 0,
-  "k": 0,
-  "d": 0,
-  "a": 0,
-  "kda": 0,
-  "csm": 0,
-  "kp": 0,
-  "lpNet": 0,
+  "losses": 1,
+  "k": 5,
+  "d": 5,
+  "a": 4,
+  "kda": 1.8,
+  "csm": 6.486486486486487,
+  "kp": 60,
+  "lpNet": -32,
   "ints": 0,
-  "games": 1
+  "games": 2
  },
  "v": 3
 }
