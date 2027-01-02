@@ -44925,6 +44925,293 @@
    "roast": "Win on Fizz (14/5/4). Got carried and the 8.3 CS/min proves it.",
    "shot": "g_1591277575.jpg",
    "firstSeen": 1798856286349
+  },
+  "Ranked Solo/Duo|1/1/2027, 11:16 PM|Hecarim|27m 41s": {
+   "id": "Ranked Solo/Duo|1/1/2027, 11:16 PM|Hecarim|27m 41s",
+   "queue": "Ranked Solo/Duo",
+   "date": "1/1/2027, 11:16 PM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 16,
+   "duration": "27m 41s",
+   "minutes": 27.683333333333334,
+   "k": 8,
+   "d": 4,
+   "a": 12,
+   "kda": "5.00",
+   "kp": 67,
+   "cs": 223,
+   "csm": 8.1,
+   "laning": null,
+   "avgTier": "Master 1,110",
+   "lp": 9,
+   "items": [
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Randuin's Omen",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3143.png"
+    },
+    {
+     "n": "Plated Steelcaps",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3047.png"
+    },
+    {
+     "n": "Null-Magic Mantle",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1033.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "Zacian",
+     "h": "/lol/summoners/na/Zacian-Nasus",
+     "c": "Nasus",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Nasus.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "maximos",
+     "h": "/lol/summoners/na/maximos-cpp",
+     "c": "Orianna",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Orianna.png"
+    },
+    {
+     "n": "Jameeb",
+     "h": "/lol/summoners/na/Jameeb-NA1",
+     "c": "Mel",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Mel.png"
+    },
+    {
+     "n": "Stephen Curry",
+     "h": "/lol/summoners/na/Stephen%20Curry-TROX",
+     "c": "Rakan",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rakan.png"
+    },
+    {
+     "n": "Soodthedude19",
+     "h": "/lol/summoners/na/Soodthedude19-MissU",
+     "c": "Aatrox",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Aatrox.png"
+    },
+    {
+     "n": "Leaf",
+     "h": "/lol/summoners/na/Leaf-nah",
+     "c": "Viego",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Viego.png"
+    },
+    {
+     "n": "adib is wat",
+     "h": "/lol/summoners/na/adib%20is%20wat-pog",
+     "c": "Gangplank",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Gangplank.png"
+    },
+    {
+     "n": "BobaBoy",
+     "h": "/lol/summoners/na/BobaBoy-boba",
+     "c": "Taliyah",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Taliyah.png"
+    },
+    {
+     "n": "Talkedgull",
+     "h": "/lol/summoners/na/Talkedgull-0000",
+     "c": "Rell",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Rell.png"
+    }
+   ],
+   "team": 0,
+   "ts": 1798863360000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "blue",
+      "players": [
+       {
+        "n": "Zacian",
+        "h": "/lol/summoners/na/Zacian-Nasus",
+        "t": "Master 744",
+        "op": 7,
+        "opr": "MVP",
+        "dmg": 27056,
+        "taken": 31378,
+        "cw": 0,
+        "wards": "11 / 2"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,204",
+        "op": 6.7,
+        "opr": "2nd",
+        "dmg": 19084,
+        "taken": 33477,
+        "cw": 0,
+        "wards": "4 / 3"
+       },
+       {
+        "n": "maximos",
+        "h": "/lol/summoners/na/maximos-cpp",
+        "t": "Master 1,226",
+        "op": 5,
+        "opr": "6th",
+        "dmg": 26902,
+        "taken": 18861,
+        "cw": 0,
+        "wards": "9 / 0"
+       },
+       {
+        "n": "Jameeb",
+        "h": "/lol/summoners/na/Jameeb-NA1",
+        "t": "Master 741",
+        "op": 4.5,
+        "opr": "7th",
+        "dmg": 15442,
+        "taken": 18604,
+        "cw": 0,
+        "wards": "10 / 2"
+       },
+       {
+        "n": "Stephen Curry",
+        "h": "/lol/summoners/na/Stephen%20Curry-TROX",
+        "t": "Master 1,182",
+        "op": 5.5,
+        "opr": "4th",
+        "dmg": 4745,
+        "taken": 17004,
+        "cw": 16,
+        "wards": "44 / 5"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "red",
+      "players": [
+       {
+        "n": "Soodthedude19",
+        "h": "/lol/summoners/na/Soodthedude19-MissU",
+        "t": "Grandmaster 1,559",
+        "op": 1.4,
+        "opr": "10th",
+        "dmg": 18141,
+        "taken": 30733,
+        "cw": 0,
+        "wards": "9 / 0"
+       },
+       {
+        "n": "Leaf",
+        "h": "/lol/summoners/na/Leaf-nah",
+        "t": "Master 992",
+        "op": 4,
+        "opr": "9th",
+        "dmg": 15474,
+        "taken": 27112,
+        "cw": 1,
+        "wards": "2 / 6"
+       },
+       {
+        "n": "adib is wat",
+        "h": "/lol/summoners/na/adib%20is%20wat-pog",
+        "t": "Master 1,269",
+        "op": 5,
+        "opr": "5th",
+        "dmg": 21993,
+        "taken": 23410,
+        "cw": 0,
+        "wards": "8 / 1"
+       },
+       {
+        "n": "BobaBoy",
+        "h": "/lol/summoners/na/BobaBoy-boba",
+        "t": "Grandmaster 1,476",
+        "op": 5.9,
+        "opr": "ACE",
+        "dmg": 29014,
+        "taken": 16096,
+        "cw": 2,
+        "wards": "10 / 2"
+       },
+       {
+        "n": "Talkedgull",
+        "h": "/lol/summoners/na/Talkedgull-0000",
+        "t": "Master 708",
+        "op": 4.4,
+        "opr": "8th",
+        "dmg": 8574,
+        "taken": 22045,
+        "cw": 4,
+        "wards": "28 / 9"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 1,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 8,
+      "Inhibitor": 1
+     },
+     {
+      "Baron": 0,
+      "Dragon": 2,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 3,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798863531993,
+   "shot": "g_f1d9d67e82.jpg",
+   "lpCalc": true,
+   "roast": "8/4/12 on Hecarim, 67% KP. Decent, but the team did half the work. Don't let it go to your head."
   }
  },
  "tz": "America/Toronto"
