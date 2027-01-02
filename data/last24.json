@@ -1,24 +1,24 @@
 {
- "sig": "2515af2ae1",
+ "sig": "15b8aa7dbb",
  "report": {
-  "roast": "2W 2L, -6 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "2W 3L, -37 LP. Bleeding LP like it's a hobby.",
   "fixes": [
-   "Buy control wards - 0.4 a game is nothing.",
-   "Track objective timers and set up vision a minute early.",
-   "Play with the team, not for the highlight reel."
+   "Low kill participation (52%). Stop farming while your team fights.",
+   "Buy control wards - 0.3 a game is nothing.",
+   "Two losses in a row = log off, not \"one more\"."
   ],
   "ai": false,
   "wins": 2,
-  "losses": 2,
-  "k": 6.5,
-  "d": 3.75,
-  "a": 8,
-  "kda": 3.8666666666666667,
-  "csm": 7.305838243170863,
-  "kp": 57.25,
-  "lpNet": -6,
+  "losses": 3,
+  "k": 5.2,
+  "d": 3.6,
+  "a": 6.6,
+  "kda": 3.2777777777777777,
+  "csm": 7.290640394088671,
+  "kp": 52.4,
+  "lpNet": -37,
   "ints": 0,
-  "games": 5
+  "games": 6
  },
  "v": 3
 }
