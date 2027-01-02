@@ -1,24 +1,24 @@
 {
- "sig": "15b8aa7dbb",
+ "sig": "292ecbe231",
  "report": {
-  "roast": "2W 3L, -37 LP. Bleeding LP like it's a hobby.",
+  "roast": "2W 4L, -68 LP. Not doing good today. Uninstall.",
   "fixes": [
-   "Low kill participation (52%). Stop farming while your team fights.",
    "Buy control wards - 0.3 a game is nothing.",
-   "Two losses in a row = log off, not \"one more\"."
+   "Two losses in a row = log off, not \"one more\".",
+   "Play with the team, not for the highlight reel."
   ],
   "ai": false,
   "wins": 2,
-  "losses": 3,
-  "k": 5.2,
-  "d": 3.6,
-  "a": 6.6,
-  "kda": 3.2777777777777777,
-  "csm": 7.290640394088671,
-  "kp": 52.4,
-  "lpNet": -37,
+  "losses": 4,
+  "k": 6.5,
+  "d": 3.6666666666666665,
+  "a": 5.833333333333333,
+  "kda": 3.3636363636363633,
+  "csm": 7.58612689943162,
+  "kp": 56.166666666666664,
+  "lpNet": -68,
   "ints": 0,
-  "games": 6
+  "games": 7
  },
  "v": 3
 }
