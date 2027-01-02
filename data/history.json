@@ -44918,6 +44918,293 @@
    "roast": "8/4/12 on Hecarim, 67% KP. Decent, but the team did half the work. Don't let it go to your head.",
    "shot": "g_f1d9d67e82.jpg",
    "firstSeen": 1798863531993
+  },
+  "Ranked Solo/Duo|1/2/2027, 12:20 AM|Hecarim|33m 44s": {
+   "id": "Ranked Solo/Duo|1/2/2027, 12:20 AM|Hecarim|33m 44s",
+   "queue": "Ranked Solo/Duo",
+   "date": "1/2/2027, 12:20 AM",
+   "result": "Victory",
+   "win": true,
+   "remake": false,
+   "champ": {
+    "n": "Hecarim",
+    "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+   },
+   "level": 18,
+   "duration": "33m 44s",
+   "minutes": 33.733333333333334,
+   "k": 6,
+   "d": 3,
+   "a": 12,
+   "kda": "6.00",
+   "kp": 72,
+   "cs": 281,
+   "csm": 8.3,
+   "laning": null,
+   "avgTier": "Master 910",
+   "lp": 29,
+   "items": [
+    {
+     "n": "Death's Dance",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6333.png"
+    },
+    {
+     "n": "Black Cleaver",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3071.png"
+    },
+    {
+     "n": "Endless Hunger",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/2517.png"
+    },
+    {
+     "n": "Serpent's Fang",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/6695.png"
+    },
+    {
+     "n": "Mercury's Treads",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3111.png"
+    },
+    {
+     "n": "Oracle Lens",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/3364.png"
+    },
+    {
+     "n": "Jungle Quest Reward",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/item/1209.png"
+    }
+   ],
+   "spells": [
+    {
+     "n": "Smite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerSmite.png"
+    },
+    {
+     "n": "Ghost",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/spell/SummonerHaste.png"
+    }
+   ],
+   "runes": [
+    {
+     "n": "Stormraider's Surge",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perk/8230.png"
+    },
+    {
+     "n": "Precision",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/perkStyle/8000.png"
+    }
+   ],
+   "players": [
+    {
+     "n": "cartnitex",
+     "h": "/lol/summoners/na/cartnitex-NA1",
+     "c": "Malphite",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Malphite.png"
+    },
+    {
+     "n": "Let try again",
+     "h": "/lol/summoners/na/Let%20try%20again-NA888",
+     "c": "Rek'Sai",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/RekSai.png"
+    },
+    {
+     "n": "Lil Mecca",
+     "h": "/lol/summoners/na/Lil%20Mecca-BOT",
+     "c": "Ryze",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ryze.png"
+    },
+    {
+     "n": "Ganna",
+     "h": "/lol/summoners/na/Ganna-MVDP",
+     "c": "Sivir",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Sivir.png"
+    },
+    {
+     "n": "Bread and Butter",
+     "h": "/lol/summoners/na/Bread%20and%20Butter-NANA",
+     "c": "Yuumi",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yuumi.png"
+    },
+    {
+     "n": "Popryling",
+     "h": "/lol/summoners/na/Popryling-NA1",
+     "c": "Yone",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Yone.png"
+    },
+    {
+     "n": "FullClearDeluxe",
+     "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+     "c": "Hecarim",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Hecarim.png"
+    },
+    {
+     "n": "BigOneEight",
+     "h": "/lol/summoners/na/BigOneEight-NA1",
+     "c": "Brand",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Brand.png"
+    },
+    {
+     "n": "Xtreme",
+     "h": "/lol/summoners/na/Xtreme-BPN2",
+     "c": "Aphelios",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Aphelios.png"
+    },
+    {
+     "n": "Nivhay",
+     "h": "/lol/summoners/na/Nivhay-NA1",
+     "c": "Maokai",
+     "u": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Maokai.png"
+    }
+   ],
+   "team": 1,
+   "ts": 1798867200000,
+   "detail": {
+    "teams": [
+     {
+      "win": true,
+      "side": "red",
+      "players": [
+       {
+        "n": "Popryling",
+        "h": "/lol/summoners/na/Popryling-NA1",
+        "t": "Grandmaster 1,507",
+        "op": 5.1,
+        "opr": "4th",
+        "dmg": 26795,
+        "taken": 32265,
+        "cw": 2,
+        "wards": "14 / 0"
+       },
+       {
+        "n": "FullClearDeluxe",
+        "h": "/lol/summoners/na/FullClearDeluxe-FarmR",
+        "t": "Master 1,233",
+        "op": 7.5,
+        "opr": "MVP",
+        "dmg": 18797,
+        "taken": 38200,
+        "cw": 1,
+        "wards": "3 / 5"
+       },
+       {
+        "n": "BigOneEight",
+        "h": "/lol/summoners/na/BigOneEight-NA1",
+        "t": "Master 741",
+        "op": 6.6,
+        "opr": "3rd",
+        "dmg": 23293,
+        "taken": 18561,
+        "cw": 1,
+        "wards": "11 / 1"
+       },
+       {
+        "n": "Xtreme",
+        "h": "/lol/summoners/na/Xtreme-BPN2",
+        "t": "Master 1,303",
+        "op": 4,
+        "opr": "9th",
+        "dmg": 27189,
+        "taken": 24556,
+        "cw": 1,
+        "wards": "13 / 7"
+       },
+       {
+        "n": "Nivhay",
+        "h": "/lol/summoners/na/Nivhay-NA1",
+        "t": "Master 714",
+        "op": 5,
+        "opr": "5th",
+        "dmg": 12724,
+        "taken": 27682,
+        "cw": 9,
+        "wards": "47 / 15"
+       }
+      ]
+     },
+     {
+      "win": false,
+      "side": "blue",
+      "players": [
+       {
+        "n": "cartnitex",
+        "h": "/lol/summoners/na/cartnitex-NA1",
+        "t": "Master 791",
+        "op": 2.8,
+        "opr": "10th",
+        "dmg": 19669,
+        "taken": 27337,
+        "cw": 0,
+        "wards": "12 / 1"
+       },
+       {
+        "n": "Let try again",
+        "h": "/lol/summoners/na/Let%20try%20again-NA888",
+        "t": "Master 1,012",
+        "op": 4.9,
+        "opr": "7th",
+        "dmg": 21332,
+        "taken": 39034,
+        "cw": 2,
+        "wards": "9 / 7"
+       },
+       {
+        "n": "Lil Mecca",
+        "h": "/lol/summoners/na/Lil%20Mecca-BOT",
+        "t": "Master 679",
+        "op": 6.7,
+        "opr": "ACE",
+        "dmg": 32348,
+        "taken": 28214,
+        "cw": 0,
+        "wards": "10 / 2"
+       },
+       {
+        "n": "Ganna",
+        "h": "/lol/summoners/na/Ganna-MVDP",
+        "t": "Master 473",
+        "op": 4.7,
+        "opr": "8th",
+        "dmg": 28816,
+        "taken": 27232,
+        "cw": 0,
+        "wards": "11 / 9"
+       },
+       {
+        "n": "Bread and Butter",
+        "h": "/lol/summoners/na/Bread%20and%20Butter-NANA",
+        "t": "Master 642",
+        "op": 5,
+        "opr": "6th",
+        "dmg": 5285,
+        "taken": 8626,
+        "cw": 14,
+        "wards": "39 / 0"
+       }
+      ]
+     }
+    ],
+    "obj": [
+     {
+      "Baron": 0,
+      "Dragon": 3,
+      "Rift Herald": 1,
+      "Void Grub": 0,
+      "Tower": 11,
+      "Inhibitor": 2
+     },
+     {
+      "Baron": 2,
+      "Dragon": 2,
+      "Rift Herald": 0,
+      "Void Grub": 3,
+      "Tower": 4,
+      "Inhibitor": 0
+     }
+    ]
+   },
+   "firstSeen": 1798867697382,
+   "shot": "g_3ab58603f1.jpg",
+   "lpCalc": true,
+   "roast": "6/3/12 win on Hecarim. Ugly, lucky, and he'll still call it a carry."
   }
  },
  "tz": "America/Toronto"

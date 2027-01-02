@@ -1,24 +1,24 @@
 {
- "sig": "f2c44ba334",
+ "sig": "0d9182dec0",
  "report": {
-  "roast": "3W 4L, -59 LP. Mid at best, and that's being generous. Uninstall energy.",
+  "roast": "1W 0L, +29 LP. Even a broken clock wins sometimes - don't get used to it.",
   "fixes": [
-   "Buy control wards - 0.3 a game is nothing.",
-   "Two losses in a row = log off, not \"one more\".",
+   "Buy control wards - 1.0 a game is nothing.",
+   "Track objective timers and set up vision a minute early.",
    "Play with the team, not for the highlight reel."
   ],
   "ai": false,
-  "wins": 3,
-  "losses": 4,
-  "k": 6.714285714285714,
-  "d": 3.7142857142857144,
-  "a": 6.714285714285714,
-  "kda": 3.6153846153846154,
-  "csm": 7.661933475977436,
-  "kp": 57.714285714285715,
-  "lpNet": -59,
+  "wins": 1,
+  "losses": 0,
+  "k": 6,
+  "d": 3,
+  "a": 12,
+  "kda": 6,
+  "csm": 8.3300395256917,
+  "kp": 72,
+  "lpNet": 29,
   "ints": 0,
-  "games": 8
+  "games": 1
  },
  "v": 3
 }
